@@ -12,6 +12,38 @@ tags:
 
 **This page showcases images from various events in which Semantic Climate has either participated or organized.**
 
+### National Climate Conclave 2026 (From Dialogue to Implementation) | 26 - 27 November 2026 | The Leela Palace New Delhi
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}' width="500" height="300">
+    </td>
+  </tr>   
+</table>
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}' width="500" height="300">
+    </td>
+    <td>
+      <img src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}' width="500" height="300">
+    </td>
+  </tr>   
+</table>
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/ncc2026_p4.jpg" | url }}' width="500" height="300">
+    </td>
+    <td>
+      <img src='{{ "/static/img/events2026/ncc2026_p5.jpg" | url }}' width="500" height="300">
+    </td>
+  </tr>   
+</table>
+
 ### InCoB-ISCB-APAC 2026 | 14–17 September 2026 | Penang, Malaysia | [Read about event](https://semanticclimate.github.io/p/en/events/InCoB2026/)
 
 <table>
