@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-11-23T09:58:05Z</updated>
+	<updated>2026-11-30T10:36:59Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -6828,6 +6828,34 @@ cd myproject
 		<updated>2024-02-29T00:00:00Z</updated>
 		<id>/p/en/posts/event_photo/</id>
 		<content type="html">&lt;p&gt;&lt;strong&gt;This page showcases images from various events in which Semantic Climate has either participated or organized.&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;National Climate Conclave 2026 (From Dialogue to Implementation) | 26 - 27 November 2026 | The Leela Palace New Delhi&lt;/h3&gt;
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/ncc2026_p1.png&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;   
+&lt;/table&gt;
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/ncc2026_p2.jpg&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/ncc2026_p3.jpg&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;   
+&lt;/table&gt;
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/ncc2026_p4.jpg&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/ncc2026_p5.jpg&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;   
+&lt;/table&gt;
 &lt;h3&gt;InCoB-ISCB-APAC 2026 | 14–17 September 2026 | Penang, Malaysia | &lt;a href=&quot;https://semanticclimate.github.io/p/en/events/InCoB2026/&quot;&gt;Read about event&lt;/a&gt;&lt;/h3&gt;
 &lt;table&gt;
   &lt;tr&gt;
