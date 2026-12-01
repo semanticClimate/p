@@ -98,8 +98,6 @@ India's National Action Plan on Climate Change (NAPCC) is put into practice thro
   </tr>   
 </table>
 
----
-
 ### Day 2 | 27 November 2026 | District action, technology and resilience
 
 #### List of Speakers
@@ -154,8 +152,6 @@ Day 2 opened with reflections on Day 1 and a preview of the day. Speakers recall
   </tr>   
 </table>
 
----
-
 ### From Plan to Practice: Tracking the Karnataka State Action Plan on Climate Change
 
 #### (How a shared monitoring dashboard connects departments, budgets and outcomes)
@@ -175,8 +171,6 @@ During a 2021–2023 study of how the plan was working, the partners found that 
 - Secure department logins with department-level and overall analytics.
 - Real-time monitoring with a feedback loop.
 - A public-facing climate interface explaining the state action plan.
-
----
 
 ### Bringing Climate Action Down to the District
 
@@ -210,8 +204,6 @@ Panellists shared several practical lessons:
 - **Make recommendations ready to use:** Short, crisp documents with clear targets and potential work better than thick reports.
 - **Invest in capacity building:** Decision-makers need to understand the problem. One organisation trains new civil-service recruits each year.
 - **Bridge science and policy:** Include existing policies in greenhouse gas inventory projections so that future scenarios reflect what policies will actually do.
-
----
 
 ### Climate-Smart Agriculture: Does Technology Reach the Farmer?
 
