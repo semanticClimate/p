@@ -1,0 +1,68 @@
+---
+title: ClimateKG | A Launch Workshop
+date: 2026-12-07
+featured: true
+description: An online workshop on the Climate Knowledge Graph (ClimateKG)
+image: /static/img/events2026/climateKG-flyer.png  
+tags:
+  - semanticclimate
+  - outreach
+---
+
+# About the workshop
+
+Join us for a fast-paced tour of ClimateKG, followed by a Q&A. You will see how the project data can be accessed or contributed to, and how scientific corpora can be structured with Wikibase.
+
+ClimateKG is a year-long research project supported by the TIB Innovation Fund and carried out in partnership with #semanticClimate, a global-south-led open research group of young scientists. The result is a knowledge graph of the IPCC AR6, a report of around 10,000 pages covering the physical science basis of climate change, climate pathways for the coming century, and policy options for mitigation and adaptation. The graph includes the full text and the figures.
+
+Built on Wikibase, ClimateKG gives policy makers, scientists and citizen scientists a structured way into the report. It supports document distribution, metadata enrichment and a data workbench.
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/climateKG-flyer.png" | url }}' width="500" height="300">
+    </td>
+  </tr>   
+</table>
+
+## What it will cover
+
+- The resources and features built for ClimateKG
+- Citizen science projects that use the graph
+- A walkthrough of how the Wikibase knowledge graph was constructed
+- A moderated discussion and Q&A
+
+## Event Details
+
+| | |
+|---|---|
+| **Date** | Monday, 7 December 2026 |
+| **Time** | 10:00 CET (09:00 UTC · 14:30 IST) |
+| **Duration** | 45 minutes |
+| **Mode** | Online |
+| **Moderator** | Lambert Heller |
+| **Presenters** | Laura Oldenbourg, Simon Worthington |
+
+### [Details & Registration](https://climatekg.tibwiki.io/wiki/Events) 
+
+## The data
+
+ClimateKG combines the full text and figures of AR6 with five datasets, intended as a foundation for communities to annotate climate literature further:
+
+1. Corpus structure
+2. Bibliographic information
+3. Glossary terms
+4. Acronyms
+5. Authors
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/climatekg-p2.png" | url }}' width="500" height="300">
+    </td>
+  </tr>   
+</table>
+
+
+
+
