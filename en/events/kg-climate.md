@@ -43,7 +43,7 @@ Built on Wikibase, ClimateKG gives policy makers, scientists and citizen scienti
 | **Moderator** | Lambert Heller |
 | **Presenters** | Laura Oldenbourg, Simon Worthington |
 
-### [Details & Registration](https://climatekg.tibwiki.io/wiki/Events) 
+### [Click Here for Details & Registration](https://climatekg.tibwiki.io/wiki/Events) 
 
 ## The data
 
@@ -62,6 +62,8 @@ ClimateKG combines the full text and figures of AR6 with five datasets, intended
     </td>
   </tr>   
 </table>
+
+## [Explore ClimateKG](https://climatekg.tibwiki.io/wiki/Main_Page)
 
 
 
