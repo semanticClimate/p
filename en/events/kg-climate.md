@@ -9,9 +9,9 @@ tags:
   - outreach
 ---
 
-# About the workshop
+## About the workshop
 
-Join us for a fast-paced tour of ClimateKG, followed by a Q&A. You will see how the project data can be accessed or contributed to, and how scientific corpora can be structured with Wikibase.
+Join us for a brief tour of ClimateKG, followed by a Q&A. You will see how the project data can be accessed or contributed to, and how scientific corpora can be structured with Wikibase.
 
 ClimateKG is a year-long research project supported by the TIB Innovation Fund and carried out in partnership with #semanticClimate, a global-south-led open research group of young scientists. The result is a knowledge graph of the IPCC AR6, a report of around 10,000 pages covering the physical science basis of climate change, climate pathways for the coming century, and policy options for mitigation and adaptation. The graph includes the full text and the figures.
 
