@@ -65,6 +65,67 @@ ClimateKG combines the full text and figures of AR6 with five datasets, intended
 
 ## [Explore ClimateKG](https://climatekg.tibwiki.io/wiki/Main_Page)
 
+### Organizations We Thank
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;align-items:start;">
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/codata_logo.png" | url }}'
+           alt="CODATA"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>CODATA (Committee on Data of the International Science Council)</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/TIB_logo.png" | url }}'
+           alt="TIB"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>TIB (Technische Informationsbibliothek, Hanover, Germany)</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/MediaWiki.jpg" | url }}'
+           alt="MediaWiki"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>MediaWiki</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/WD_logo.png" | url }}'
+           alt="WIKIDATA"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>WIKIDATA</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/semantic_logo.png" | url }}'
+           alt="semanticClimate"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>semanticClimate</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/NIPGR-logo.png" | url }}'
+           alt="BRIC-NIPGR"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>BRIC- National Institute of Plant Genome Research (BRIC-NIPGR), India</p>
+  </div>
+
+</div>
+
+
 
 
 
