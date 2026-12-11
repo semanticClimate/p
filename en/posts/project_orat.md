@@ -73,7 +73,7 @@ To build a global ecosystem of open, interoperable, and trustworthy tools that e
 
 ## Three Complementary Pillers of OT-ViRARe
 
-### Open Tool for Responsible Research Assessment
+### 1. Open Tool for Responsible Research Assessment
 
 #### [Explore GitHub Repository](https://github.com/semanticClimate/RAISE)
 
@@ -108,7 +108,7 @@ A useful system must:
   </tr>
 </table>
 
-### Visitation-enabled AI Demonstrators (Climate & Biodiversity)
+### 2. Visitation-enabled AI Demonstrators (Climate & Biodiversity)
 
 #### Pollen Data as a Pilot Demonstrator [Read More](https://semanticclimate.github.io/p/en/posts/pollen/)
 
@@ -128,7 +128,7 @@ Pollen Study provides a bridge between biological research, digital imaging, bio
 
 The goal is not simply to store pollen images, but to make pollen observations discoverable, interoperable, and reusable as biodiversity knowledge.
 
-### Climate Academy Semantic Chatbot (CABot)
+### 3. Climate Academy Semantic Chatbot (CABot)
 
 Built on a curated set of authoritative climate resources, it answers questions with accurate, source-cited responses in the language of your choice. It is based on Climate Academy: The Student Guide, written by Matthew Pye. The project was supported by Open Knowledge Foundation (OKFN), as a part of OKFN's AI Learning Labs initiative.
 
@@ -139,6 +139,8 @@ Built on a curated set of authoritative climate resources, it answers questions 
     </td>
   </tr>
 </table>
+
+#### [Explore CABot](https://cabot-semanticclimate.org/)
 
 ---
 
@@ -205,12 +207,17 @@ Built on a curated set of authoritative climate resources, it answers questions 
 
 ### List of workshops/ conferences organized by semanticClimate and BRIC-NIPGR
 
+#### 2025
+
 - June 9-10, 2025 | [The Research AI Summit | Bridging Innovation & Open Science](https://semanticclimate.github.io/p/en/past-events/ALR_June25/)
 - July 22-24, 2025 | [FSCI 2025 | E01_AI-Assisted Literature Review on Open Access Repositories](https://semanticclimate.github.io/p/en/past-events/FSCI2025/)
 - August 22, 2025 | [Climate in Crisis | What Students Need to Know?](https://semanticclimate.github.io/p/en/past-events/climate_DU/)
 - August 25-26, 2025 | [A Fun Science Demonstration for School Students](https://semanticclimate.github.io/p/en/past-events/school_edu/)
 - August 27, 2025 | [Climate Quest | Building Balance Together](https://semanticclimate.github.io/p/en/past-events/climate_school/)
 - August 29, 2025 | [National Conclave on Climate Education and Data Custodianship](https://semanticclimate.github.io/p/en/past-events/climateEducation_conclave/)
+
+#### 2026
+
 - January 16, 2026 | [BIF-DD-2026 | 13th Workshop on Bioinformatics and Drug Design](https://semanticclimate.github.io/p/en/posts/BIFDD_report/)
 - January 28 and FEB 4-5, 2026 | [BRIC-NIPGR & CODATA INDIA Hands-on Workshop FAIR and Reproducible Structural Biology](https://semanticclimate.github.io/p/en/posts/structuralBio_AI/)
 - March 24-27, 2026 | [CODATA India Workshop on Liberation, Extraction & Reuse of Data](https://semanticclimate.github.io/p/en/posts/reportBiodiv/)
@@ -219,7 +226,9 @@ Built on a curated set of authoritative climate resources, it answers questions 
 - July 27-31, 2026 | [FSCI 2026 | E01_AI-Assisted Literature Review](https://semanticclimate.github.io/p/en/events/FSCI2026/)
 - August 31-September 04, 2026 | [European Conference on Computational Biology, ECCB 2026](https://semanticclimate.github.io/p/en/events/ECCB-bio/)
 - September 14-17, 2026 | [International Conference on Bioinformatics 2026](https://semanticclimate.github.io/p/en/events/InCoB2026/)
-
+- November 13, 2026| [semanticClimate at the UK Knowledge Graphs Symposium 2026](https://semanticclimate.github.io/p/en/events/UK-KG2026/)
+- November 26-27, 2026 | [National Climate Conclave 2026](https://semanticclimate.github.io/p/en/posts/NCC2026_report/)
+- December 07, 2026 | [ClimateKG | A Launch Workshop](https://semanticclimate.github.io/p/en/events/kg-climate/)
 
 ## January 16, 2026
 
