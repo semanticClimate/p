@@ -21,6 +21,8 @@ This includes:
 
 ### Publications
 
+- Worthington, S., & Oldenbourg, L. (2026, December 7). ClimateKG: A Launch Workshop. TIB. [https://doi.org/10.5281/zenodo.24933103](https://doi.org/10.5281/zenodo.24933103)
+
 - Hegde, S. N., Kumari, R., Beni, L., Kumar, N., Peter, A. H., Anusha, Murray-Rust, P., Worthington, S., & Yadav, G. (2026). Rapid Scoping Review of Climate Literature using Encyclopedia and KGs (Version v1) [Graphic]. Zenodo. 5th Symposium of the UK Interest Group on Knowledge Graphs, City St George's, University of London. [https://doi.org/10.5281/zenodo.24184481](https://doi.org/10.5281/zenodo.24184481)
 
 - Worthington, S., Oldenbourg, L., & Murray-Rust, P. (2026). Climate Knowledge Graph — A Knowledge Graph for the Intergovernmental Panel on Climate Change's (IPCC) Sixth Assessment Report (AR6) [Graphic]. ClimateKG. 5th Symposium of the UK Interest Group on Knowledge Graphs, City St George's, University of London. [https://doi.org/10.5281/zenodo.24146044](https://doi.org/10.5281/zenodo.24146044)
