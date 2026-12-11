@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-11T09:41:14Z</updated>
+	<updated>2026-12-11T10:24:53Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -336,6 +336,27 @@
     &lt;p&gt;&lt;strong&gt;Dr. Renu Kumari&lt;/strong&gt;&lt;br /&gt;#semanticClimate; BRIC-National Institute of Plant Genome Research (BRIC-NIPGR), New Delhi, India&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;  
+&lt;h3&gt;Organizations We Thank&lt;/h3&gt;
+&lt;div style=&quot;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;align-items:start;&quot;&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/codata_logo.png&quot; alt=&quot;CODATA&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;CODATA (Committee on Data of the International Science Council)&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/semantic_logo.png&quot; alt=&quot;semanticClimate&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;semanticClimate&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/NIPGR-logo.png&quot; alt=&quot;BRIC-NIPGR&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;BRIC- National Institute of Plant Genome Research (BRIC-NIPGR), India&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
 </content>
 	</entry>
 	
@@ -746,7 +767,7 @@
 &lt;li&gt;Presentation of outputs to the CODATA Community&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2&gt;Three Complementary Pillers of OT-ViRARe&lt;/h2&gt;
-&lt;h3&gt;Open Tool for Responsible Research Assessment&lt;/h3&gt;
+&lt;h3&gt;1. Open Tool for Responsible Research Assessment&lt;/h3&gt;
 &lt;h4&gt;&lt;a href=&quot;https://github.com/semanticClimate/RAISE&quot;&gt;Explore GitHub Repository&lt;/a&gt;&lt;/h4&gt;
 &lt;p&gt;Making large academic and institutional reports searchable, connected and verifiable.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;RETRIEVAL OBSTACLES&lt;/strong&gt;&lt;/p&gt;
@@ -774,7 +795,7 @@
     &lt;/td&gt;
   &lt;/tr&gt;
 &lt;/table&gt;
-&lt;h3&gt;Visitation-enabled AI Demonstrators (Climate &amp;amp; Biodiversity)&lt;/h3&gt;
+&lt;h3&gt;2. Visitation-enabled AI Demonstrators (Climate &amp;amp; Biodiversity)&lt;/h3&gt;
 &lt;h4&gt;Pollen Data as a Pilot Demonstrator &lt;a href=&quot;https://semanticclimate.github.io/p/en/posts/pollen/&quot;&gt;Read More&lt;/a&gt;&lt;/h4&gt;
 &lt;p&gt;Pollen Study provides a bridge between biological research, digital imaging, biodiversity data, and responsible AI.&lt;/p&gt;
 &lt;ul&gt;
@@ -790,7 +811,7 @@
   &lt;/tr&gt;
 &lt;/table&gt;
 &lt;p&gt;The goal is not simply to store pollen images, but to make pollen observations discoverable, interoperable, and reusable as biodiversity knowledge.&lt;/p&gt;
-&lt;h3&gt;Climate Academy Semantic Chatbot (CABot)&lt;/h3&gt;
+&lt;h3&gt;3. Climate Academy Semantic Chatbot (CABot)&lt;/h3&gt;
 &lt;p&gt;Built on a curated set of authoritative climate resources, it answers questions with accurate, source-cited responses in the language of your choice. It is based on Climate Academy: The Student Guide, written by Matthew Pye. The project was supported by Open Knowledge Foundation (OKFN), as a part of OKFN&#39;s AI Learning Labs initiative.&lt;/p&gt;
 &lt;table&gt;
   &lt;tr&gt;
@@ -799,6 +820,7 @@
     &lt;/td&gt;
   &lt;/tr&gt;
 &lt;/table&gt;
+&lt;h4&gt;&lt;a href=&quot;https://cabot-semanticclimate.org/&quot;&gt;Explore CABot&lt;/a&gt;&lt;/h4&gt;
 &lt;hr /&gt;
 &lt;h3&gt;Co-chairs:&lt;/h3&gt;
 &lt;div style=&quot;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;&quot;&gt;
@@ -834,6 +856,7 @@
 &lt;hr /&gt;
 &lt;h4&gt;Event Participation: Dr. Adrianna Baravalle | &lt;a href=&quot;../../posts/orat_event/&quot;&gt;CLICK HERE&lt;/a&gt;&lt;/h4&gt;
 &lt;h3&gt;List of workshops/ conferences organized by semanticClimate and BRIC-NIPGR&lt;/h3&gt;
+&lt;h4&gt;2025&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;June 9-10, 2025 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/past-events/ALR_June25/&quot;&gt;The Research AI Summit | Bridging Innovation &amp;amp; Open Science&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;July 22-24, 2025 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/past-events/FSCI2025/&quot;&gt;FSCI 2025 | E01_AI-Assisted Literature Review on Open Access Repositories&lt;/a&gt;&lt;/li&gt;
@@ -841,6 +864,9 @@
 &lt;li&gt;August 25-26, 2025 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/past-events/school_edu/&quot;&gt;A Fun Science Demonstration for School Students&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;August 27, 2025 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/past-events/climate_school/&quot;&gt;Climate Quest | Building Balance Together&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;August 29, 2025 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/past-events/climateEducation_conclave/&quot;&gt;National Conclave on Climate Education and Data Custodianship&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;2026&lt;/h4&gt;
+&lt;ul&gt;
 &lt;li&gt;January 16, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/posts/BIFDD_report/&quot;&gt;BIF-DD-2026 | 13th Workshop on Bioinformatics and Drug Design&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;January 28 and FEB 4-5, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/posts/structuralBio_AI/&quot;&gt;BRIC-NIPGR &amp;amp; CODATA INDIA Hands-on Workshop FAIR and Reproducible Structural Biology&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;March 24-27, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/posts/reportBiodiv/&quot;&gt;CODATA India Workshop on Liberation, Extraction &amp;amp; Reuse of Data&lt;/a&gt;&lt;/li&gt;
@@ -849,6 +875,9 @@
 &lt;li&gt;July 27-31, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/events/FSCI2026/&quot;&gt;FSCI 2026 | E01_AI-Assisted Literature Review&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;August 31-September 04, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/events/ECCB-bio/&quot;&gt;European Conference on Computational Biology, ECCB 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;September 14-17, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/events/InCoB2026/&quot;&gt;International Conference on Bioinformatics 2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;November 13, 2026| &lt;a href=&quot;https://semanticclimate.github.io/p/en/events/UK-KG2026/&quot;&gt;semanticClimate at the UK Knowledge Graphs Symposium 2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;November 26-27, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/posts/NCC2026_report/&quot;&gt;National Climate Conclave 2026&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;December 07, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/events/kg-climate/&quot;&gt;ClimateKG | A Launch Workshop&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2&gt;January 16, 2026&lt;/h2&gt;
 &lt;ul&gt;
