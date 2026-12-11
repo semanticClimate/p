@@ -1,15 +1,13 @@
 ---
 title: CODATA TG OT-ViRARe
 date: 2026-06-12
-featured: true
 description: Open Tools and Visitation Frameworks for Global Research Assessment Reform
-image: /static/img/events2026/orat_p1.png  
+image: /static/img/events2026/orat_p1.png
+author: Renu Kumari  
 tags:
   - semanticclimate
   - outreach
-  - hackathon
 ---
-
 
 The Open Tools and Visitation Frameworks for Global Research Assessment Reform [OT-ViRARe](https://codata.org/initiatives/task-groups/open-tools-and-visitation-frameworks-for-global-research-assessment-reform-ot-virare/) is an international Task Group of the Committee on Data (CODATA) of the International Science Council (ISC).
 
@@ -72,6 +70,75 @@ To build a global ecosystem of open, interoperable, and trustworthy tools that e
 - Joint symposium with CODATA, RDA, GOSC, DSJ and national committees on integrating visitation into RRA
 - Final report and open repositories of tools, schemas, demonstrators, training materials
 - Presentation of outputs to the CODATA Community 
+
+## Three Complementary Pillers of OT-ViRARe
+
+### Open Tool for Responsible Research Assessment
+
+#### [Explore GitHub Repository](https://github.com/semanticClimate/RAISE)
+
+Making large academic and institutional reports searchable, connected and verifiable.
+
+**RETRIEVAL OBSTACLES**
+
+Complex Document Nature: Academic and institutional reports present unique challenges for information retrieval.
+- Often hundreds of pages long
+- Rich in tables & numerical information
+- Distributed across various departments
+- Complex non-obvious relationships
+
+**SYSTEM REQUIREMENTS**
+
+Beyond Simple Search
+
+The core design problem is not simply "search."
+
+A useful system must:
+
+- Find relevant evidence
+- Connect related information
+- Handle structured numbers & tables
+- Explicitly show answer provenance
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/CODATA-tG_p1.png" | url }}' width="500" height="100">
+    </td>
+  </tr>
+</table>
+
+### Visitation-enabled AI Demonstrators (Climate & Biodiversity)
+
+#### Pollen Data as a Pilot Demonstrator [Read More](https://semanticclimate.github.io/p/en/posts/pollen/)
+
+Pollen Study provides a bridge between biological research, digital imaging, biodiversity data, and responsible AI. 
+
+- A Single Workflow for Multi-species Pollen Data Digitisation
+- Digital Holographic Microscopy (DHM) as a novel technique for label-free, quantitative imaging of pollen. 
+- Reconstructed holographic images analysed to generate quantitative pollen descriptors.
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/CODATA-tG_p2.png" | url }}' width="500" height="100">
+    </td>
+  </tr>
+</table>
+
+The goal is not simply to store pollen images, but to make pollen observations discoverable, interoperable, and reusable as biodiversity knowledge.
+
+### Climate Academy Semantic Chatbot (CABot)
+
+Built on a curated set of authoritative climate resources, it answers questions with accurate, source-cited responses in the language of your choice. It is based on Climate Academy: The Student Guide, written by Matthew Pye. The project was supported by Open Knowledge Foundation (OKFN), as a part of OKFN's AI Learning Labs initiative.
+
+<table>
+  <tr>
+    <td>
+      <img src='{{ "/static/img/events2026/interface_p1.png" | url }}' width="500" height="100">
+    </td>
+  </tr>
+</table>
 
 ---
 
