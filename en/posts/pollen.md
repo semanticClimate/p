@@ -1,6 +1,6 @@
 ---
-title: FAIR Pollen data for Biodiversity Research
-date: 2025-12-11
+title: FAIR Pollen Data for Biodiversity Research
+date: 2026-12-11
 description: Enabling Knowledge Discovery through Linked and FAIR Pollen Data
 image: /static/img/events2026/pollen_p3.png
 author: Parth Kadam and Renu Kumari
@@ -96,14 +96,14 @@ The longer-term vision is to connect these different dimensions of pollen resear
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;">
 
   <div>
-    <img src='{{ "/static/img/events2026/Parth_pic.jpg" | url }}'
+    <img src='{{ "/static/img/events2026/parth_p1.png" | url }}'
          alt="Mr. Parth Kadam"
          style="width:140px;height:140px;border-radius:50%;object-fit:cover;">
     <p><strong>Mr. Parth Kadam</strong><br>Intern at semanticClimate and affiliated with Bhaskaracharya College of Applied Sciences, University of Delhi</p>
   </div>
 
   <div>
-    <img src='{{ "/static/img/events2026/Renu_pic_2.jpg" | url }}'
+    <img src='{{ "/static/img/events2026/renu_p1.png" | url }}'
          alt="RK"
          style="width:140px;height:140px;border-radius:50%;object-fit:cover;">
     <p><strong>Dr. Renu Kumari</strong><br>#semanticClimate; BRIC-National Institute of Plant Genome Research (BRIC-NIPGR), New Delhi, India</p>
