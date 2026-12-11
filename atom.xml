@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-11T07:24:08Z</updated>
+	<updated>2026-12-11T08:13:06Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -549,7 +549,46 @@
     &lt;img src=&quot;/p/static/img/events2026/renu_pic1.jpg&quot; alt=&quot;RK&quot; style=&quot;width:140px;height:140px;border-radius:50%;object-fit:cover;&quot; /&gt;
     &lt;p&gt;&lt;strong&gt;Dr. Renu Kumari&lt;/strong&gt;&lt;br /&gt;#semanticClimate; BRIC-National Institute of Plant Genome Research (BRIC-NIPGR), New Delhi, India&lt;/p&gt;
   &lt;/div&gt;
-&lt;/div&gt;  </content>
+&lt;/div&gt;  
+&lt;h3&gt;Organizations We Thank&lt;/h3&gt;
+&lt;div style=&quot;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;align-items:start;&quot;&gt;
+   &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/logo_OKFN.jpg&quot; alt=&quot;OKFN&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;Open Konwledge Foundation (OKFN)&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/logo-CA.jpg&quot; alt=&quot;CA&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;Climate Academy&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/PMJF_Logo.png&quot; alt=&quot;PMJF&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;Patrick J. McGovern Foundation (PJMF)&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/codata_logo.png&quot; alt=&quot;CODATA&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;CODATA (Committee on Data of the International Science Council)&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/semantic_logo.png&quot; alt=&quot;semanticClimate&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;semanticClimate&lt;/p&gt;
+  &lt;/div&gt;
+   &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/NIPGR-logo.png&quot; alt=&quot;BRIC-NIPGR&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;BRIC- National Institute of Plant Genome Research (BRIC-NIPGR), India&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</content>
 	</entry>
 	
 	<entry>
@@ -1617,7 +1656,29 @@ event, hosted under the aegis of the #semanticClimate community. The workshop co
     &lt;img src=&quot;/p/static/img/events2026/Renu_pic_2.jpg&quot; alt=&quot;RK&quot; style=&quot;width:140px;height:140px;border-radius:50%;object-fit:cover;&quot; /&gt;
     &lt;p&gt;&lt;strong&gt;Dr. Renu Kumari&lt;/strong&gt;&lt;br /&gt;#semanticClimate; BRIC-National Institute of Plant Genome Research (BRIC-NIPGR), New Delhi, India&lt;/p&gt;
   &lt;/div&gt;
-&lt;/div&gt;  </content>
+&lt;/div&gt;  
+&lt;h3&gt;Organizations We Thank&lt;/h3&gt;
+&lt;div style=&quot;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;align-items:start;&quot;&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/codata_logo.png&quot; alt=&quot;CODATA&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;CODATA (Committee on Data of the International Science Council)&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/semantic_logo.png&quot; alt=&quot;semanticClimate&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;semanticClimate&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;div style=&quot;height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;&quot;&gt;
+      &lt;img src=&quot;/p/static/img/events2026/NIPGR-logo.png&quot; alt=&quot;BRIC-NIPGR&quot; style=&quot;max-width:100%;max-height:100%;object-fit:contain;&quot; /&gt;
+    &lt;/div&gt;
+    &lt;p&gt;BRIC- National Institute of Plant Genome Research (BRIC-NIPGR), India&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</content>
 	</entry>
 	
 	<entry>
