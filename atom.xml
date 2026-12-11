@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-08T05:08:19Z</updated>
+	<updated>2026-12-11T07:24:08Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -1543,6 +1543,81 @@ event, hosted under the aegis of the #semanticClimate community. The workshop co
 &lt;td&gt;&lt;img src=&quot;/p/static/img/events_all/ACBR_ALR-18.jpg&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;&lt;/td&gt;
 &lt;/tr&gt;   
 &lt;/table&gt;</content>
+	</entry>
+	
+	<entry>
+		<title>FAIR Pollen data for Biodiversity Research</title>
+		<link href="/p/en/posts/pollen/"/>
+		<updated>2025-12-11T00:00:00Z</updated>
+		<id>/p/en/posts/pollen/</id>
+		<content type="html">&lt;h2&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;Pollen data provide valuable insights into plant diversity, vegetation composition, ecosystem dynamics and environmental changes across different spatial and temporal scales. As an important source of biological and environmental evidence, pollen information supports diverse research areas, including plant reproductive biology, palaeoecology, biodiversity assessment etc.&lt;/p&gt;
+&lt;p&gt;Pollen grains play a fundamental role in plant reproduction, agricultural productivity, and the maintenance of floral biodiversity. Their morphological characteristics, internal organisation, and physiological behaviour provide important insights into plant reproductive mechanisms. Understanding pollen development and germination requires investigating the dynamic cellular and structural changes that occur during these processes. Conventional pollen assessments commonly rely on germination assays and viability staining techniques to evaluate pollen quality and reproductive potential.&lt;/p&gt;
+&lt;p&gt;Beyond their biological significance, pollen records serve as valuable evidence for reconstructing past vegetation patterns, understanding ecosystem responses to environmental change, and investigating relationships between biodiversity and climate. However, the full research potential of pollen information depends on its accessibility, standardisation, interoperability, and long-term reusability.&lt;/p&gt;
+&lt;p&gt;Applying the FAIR (Findable, Accessible, Interoperable, and Reusable) data principles to pollen research offers an opportunity to address these challenges through standardised metadata, persistent identifiers, machine-readable data formats, controlled vocabularies, and interoperable data structures. Integrating open data practices with semantic interoperability and knowledge representation can further connect heterogeneous pollen datasets with complementary biodiversity and environmental information.&lt;/p&gt;
+&lt;p&gt;Developing FAIR pollen data resources can therefore contribute to a more connected, discoverable, and reusable biodiversity research ecosystem. Such resources can facilitate interdisciplinary data integration, support knowledge discovery, improve data reuse, and enable new opportunities for understanding biodiversity patterns, reconstructing environmental histories, and investigating ecosystem responses to climate change.&lt;/p&gt;
+&lt;h2&gt;Generating Quantitative Pollen Data Using Digital Holographic Microscopy&lt;/h2&gt;
+&lt;p&gt;There is a need for non-invasive, label-free, and quantitative approaches to investigate the complex biophysical behaviour of pollen grains while preserving their natural physiological state. To address this, our ongoing research at the Biodiversity Informatics Lab, BRIC-NIPGR, explores the application of Digital Holographic Microscopy (DHM) for quantitative pollen analysis.&lt;/p&gt;
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/pollen_p3.png&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;   
+&lt;/table&gt;
+&lt;h3&gt;From Optical Interference to Quantitative Biological Information&lt;/h3&gt;
+&lt;p&gt;Digital Holographic Microscopy (DHM) is a label-free optical imaging technique that captures the interference patterns of light waves interacting with a biological sample. The resulting holograms are computationally reconstructed to retrieve quantitative phase information, generating phase maps that reveal variations in the optical path length across individual pollen grains.&lt;/p&gt;
+&lt;p&gt;From these phase maps a variety of descriptors including grain area, perimeter and statistical characteristics of the phase distribution can be extracted as quantitative pollen data. This creates an opportunity to move beyond qualitative visual observations towards reproducible quantitative descriptions of pollen.&lt;/p&gt;
+&lt;p&gt;This approach provides an opportunity to move beyond qualitative microscopic observations towards reproducible, quantitative, and potentially reusable pollen datasets, supporting further applications in plant reproductive biology, biodiversity research, and FAIR data development.&lt;/p&gt;
+&lt;p&gt;quantitative microscopy → structured pollen data → FAIR data resources → biodiversity knowledge integration&lt;/p&gt;
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/pollen_p1.png&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;   
+&lt;/table&gt;
+&lt;h3&gt;Time-Resolved Characterisation of Pollen Germination Dynamics**&lt;/h3&gt;
+&lt;p&gt;An important component of this research is the temporal observation and quantitative characterisation of individual pollen grains throughout the germination process. Using &lt;em&gt;Catharanthus roseus&lt;/em&gt; as an initial experimental model, we have established a time-resolved imaging workflow to monitor individual pollen grains across successive stages of germination. This approach enables the investigation of dynamic changes in pollen morphology and quantitative phase characteristics over time, providing an opportunity to capture germination-related changes at the single-grain level.&lt;/p&gt;
+&lt;p&gt;The present investigation builds upon previous work from our laboratory, which demonstrated the potential of Digital Holographic Microscopy (DHM)-based quantitative phase measurements for pollen viability assessment in Lantana camara (Kumar et al., 2023).&lt;/p&gt;
+&lt;p&gt;We are further extending this approach to a range of horticultural and crop species to investigate its broader applicability. Working across different plant species introduces experimental challenges associated with species-specific in vitro germination requirements, incubation periods, pollen morphology, and sample stability during time-resolved observations.&lt;/p&gt;
+&lt;p&gt;Comparative investigations across diverse plant species are therefore essential to evaluate the robustness, reproducibility, and transferability of DHM-based pollen characterisation. Ultimately, this work aims to establish a versatile quantitative imaging framework for studying pollen viability and germination dynamics across different plant systems.&lt;/p&gt;
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;
+      &lt;img src=&quot;/p/static/img/events2026/pollen_p2.png&quot; width=&quot;500&quot; height=&quot;300&quot; /&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;   
+&lt;/table&gt;
+&lt;h3&gt;FAIR pollen data&lt;/h3&gt;
+&lt;p&gt;Each observation from our experiments can be associated with a taxonomic identity, collection information, experimental conditions, imaging parameters, reconstructed phase data and subsequent biological outcomes. However, without standardised organisation &amp;amp; metadata, these datasets can remain difficult to interpret, compare or reuse beyond the laboratory in which they were generated.&lt;/p&gt;
+&lt;p&gt;This is where the FAIR principles — Findable, Accessible, Interoperable and Reusable — become relevant.&lt;/p&gt;
+&lt;p&gt;We aim to develop a structured pollen-data resource that brings together all the information and could allow researchers to compare pollen characteristics across species, examine the influence of experimental conditions on germination, and potentially develop more novel computational approaches for identifying patterns in pollen morphology and behaviour.&lt;/p&gt;
+&lt;p&gt;Existing initiatives show the value of making pollen imaging data openly available. For instance, the 3D Pollen Project (Oliver J. Wilson, 2023) provides three-dimensional pollen resources for research and education, while a 2025 Scientific Data (Erb et al., 2025) publication released holographic and fluorescence measurements across 37 pollen species to support future identification and pollen monitoring research.&lt;/p&gt;
+&lt;p&gt;The longer-term vision is to connect these different dimensions of pollen research through structured, machine-readable and reusable data. Standardised datasets could also provide a foundation for future computational analysis and AI-assisted approaches.&lt;/p&gt;
+&lt;h3&gt;References&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Oliver J. Wilson (2023) The 3D Pollen Project: An open repository of three-dimensional data for outreach, education and research. Review of Palaeobotany and Palynology 312: 104860. &lt;a href=&quot;https://doi.org/10.1016/j.revpalbo.2023.104860&quot;&gt;https://doi.org/10.1016/j.revpalbo.2023.104860&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Erb S, Berne A, Clot B et al. (2025) Pollen holographic images and light-induced fluorescence measurements at the species level. Sci Data 12: 786. &lt;a href=&quot;https://doi.org/10.1038/s41597-025-05139-w&quot;&gt;https://doi.org/10.1038/s41597-025-05139-w&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Schneider CA, Rasband WS, &amp;amp; Eliceiri KW (2012) NIH Image to ImageJ: 25 years of image analysis. Nature Methods, 9(7), 671–675. doi:10.1038/nmeth.2089&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Blog written by:&lt;/h4&gt;
+&lt;div style=&quot;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;&quot;&gt;
+  &lt;div&gt;
+    &lt;img src=&quot;/p/static/img/events2026/Parth_pic.jpg&quot; alt=&quot;Mr. Parth Kadam&quot; style=&quot;width:140px;height:140px;border-radius:50%;object-fit:cover;&quot; /&gt;
+    &lt;p&gt;&lt;strong&gt;Mr. Parth Kadam&lt;/strong&gt;&lt;br /&gt;Intern at semanticClimate and affiliated with Bhaskaracharya College of Applied Sciences, University of Delhi&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div&gt;
+    &lt;img src=&quot;/p/static/img/events2026/Renu_pic_2.jpg&quot; alt=&quot;RK&quot; style=&quot;width:140px;height:140px;border-radius:50%;object-fit:cover;&quot; /&gt;
+    &lt;p&gt;&lt;strong&gt;Dr. Renu Kumari&lt;/strong&gt;&lt;br /&gt;#semanticClimate; BRIC-National Institute of Plant Genome Research (BRIC-NIPGR), New Delhi, India&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;  </content>
 	</entry>
 	
 	<entry>
@@ -3657,6 +3732,9 @@ which are labeled. So the nodes are labeled and the edge is labled.&lt;/p&gt;
 &lt;/ul&gt;
 &lt;h3&gt;Publications&lt;/h3&gt;
 &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Worthington, S., &amp;amp; Oldenbourg, L. (2026, December 7). ClimateKG: A Launch Workshop. TIB. &lt;a href=&quot;https://doi.org/10.5281/zenodo.24933103&quot;&gt;https://doi.org/10.5281/zenodo.24933103&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Hegde, S. N., Kumari, R., Beni, L., Kumar, N., Peter, A. H., Anusha, Murray-Rust, P., Worthington, S., &amp;amp; Yadav, G. (2026). Rapid Scoping Review of Climate Literature using Encyclopedia and KGs (Version v1) [Graphic]. Zenodo. 5th Symposium of the UK Interest Group on Knowledge Graphs, City St George&#39;s, University of London. &lt;a href=&quot;https://doi.org/10.5281/zenodo.24184481&quot;&gt;https://doi.org/10.5281/zenodo.24184481&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
