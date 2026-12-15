@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Assessment Intelligence &amp; Semantic Extraction | RAISE | #semanticClimate</title>
+  <meta name="description" content="Transforming Institutional Annual Reports into Research Knowledge">
+
+  <link rel="shortcut icon" href="/p/static/img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/p/static/css/main.css" media="all">
+  <link rel="stylesheet" href="/p/static/css/overrides.css" media="all">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+  <style>
+    .hero {background: url(/p/static/img/hero-background.jpg)
+    no-repeat}
+  </style>
+</head>
+<body>
+  
+<nav class="navbar">
+  <div class="navbar__inner">
+    <a class="navbar__logo" href="/p/">
+    <img src='/p/static/img/logo.png' alt="#semanticClimate Logo" />
+    </a>
+
+    <div class="navbar__mobile-options">
+      
+      <button class="navbar__button navbar__hamburger" aria-expanded="false" aria-label="toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#333333">
+          <path d="M0 0h24v24H0z" fill="none"/>
+          <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="navbar__links">
+      
+        <a class="text-[#0088be] navbar__link " href="/p/en/">
+          Home
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/about/">
+          About
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/events/">
+          Events
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/posts/">
+          Blog
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/team/">
+          Team
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/tools/">
+          Tools
+        </a>
+      <a class="text-[#0088be] navbar__link" href='/p/en/posts/resources/'>Resources</a>
+      <a class="text-[#0088be] navbar__link" href='/p/en/posts/event_photo/'>Gallery</a>
+      <a class="text-[#0088be] navbar__link" style="font-weight: bold" href='/p/en/posts/volunteers-wanted'>Join!</a>
+
+
+    </div>
+  </div>
+
+  <div class="navbar__mobile-links">
+    
+      <a class="navbar__mobile-link " href="/p/en/">
+        Home
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/about/">
+        About
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/events/">
+        Events
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/posts/">
+        Blog
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/team/">
+        Team
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/tools/">
+        Tools
+      </a>
+      <a class="navbar__mobile-link" href='/p/en/posts/resources/'>Resources</a>
+      <a class="navbar__mobile-link" href='/p/en/posts/event_photo/'>Gallery</a>
+      <a class="navbar__mobile-link" style="font-weight: bold" href='/p/en/posts/volunteers-wanted'>Join!</a>
+  </div>
+
+</nav>
+
+  
+<div class="container">
+  <h1>Research Assessment Intelligence &amp; Semantic Extraction | RAISE</h1>
+  
+    
+      <div class="post-meta">
+        <time>15 Dec, 2026</time>
+        <span class="post-author">by Renu Kumari</span>
+      </div>
+    
+  
+    
+  
+    
+  
+
+  <h2>Introduction</h2>
+<p>Institutional annual reports are valuable sources of information about an organisation's research activities, scientific achievements, infrastructure, funding, publications, collaborations and societal contributions. Universities and research institutions regularly produce these reports to document their progress, communicate achievements and provide an overview of their research landscape.</p>
+<p>However, extracting meaningful information from these documents is not always straightforward. Annual reports frequently contain hundreds of pages of narrative text, complex tables, financial statements, scanned documents, figures and appendices. Information about a particular research project, its principal investigator, funding agency and resulting publications may be distributed across different sections or even different reporting years.</p>
+<p>Conventional document search and basic Retrieval-Augmented Generation (RAG) systems can retrieve relevant passages, but they often struggle with complex document structures, exact numerical information and questions that require connecting evidence from distant sections.</p>
+<p>For example, answering the question &quot;Which research projects received institutional funding, who led them, and what research infrastructure was acquired to support these activities?&quot; may require connecting information from project descriptions, financial statements and infrastructure reports.</p>
+<p>How can we move beyond searching individual passages and enable systems to understand relationships across an entire institutional report?</p>
+<table>
+  <tr>
+    <td>
+      <img src='/p/static/img/events2026/CODATA-tG_p1.png' width="500" height="300">
+    </td>
+  </tr>   
+</table>
+<p>To explore this challenge, semanticClimate is developing RAISE (Research Assessment Intelligence &amp; Semantic Extraction), an open-source GraphRAG pipeline designed to transform documents into searchable, structured and interconnected research knowledge.</p>
+<p>RAISE combines document intelligence, semantic processing, knowledge graphs, hybrid information retrieval and evidence verification to support more reliable exploration of institutional information.</p>
+<h2>Why Conventional RAG Is Not Enough</h2>
+<p>A conventional RAG pipeline typically divides documents into smaller text chunks, converts them into vector embeddings and retrieves semantically similar passages in response to a user query.</p>
+<p>While this approach works well for many question-answering tasks, institutional annual reports introduce additional challenges.</p>
+<p><strong>Loss of document structure:</strong> Fixed-size chunking can separate table values from their column headings or split financial schedules across different chunks.</p>
+<p><strong>Difficulty with exact information:</strong> Dense vector embeddings are useful for conceptual similarity but may not reliably retrieve exact project identifiers, grant numbers, dates or monetary values.</p>
+<p><strong>Disconnected evidence:</strong> Information required to answer a complex question may be distributed across different pages, sections or documents.</p>
+<p><strong>Incomplete relationship discovery:</strong> Finding individual passages does not necessarily establish connections between researchers, projects, funding agencies, departments and institutional outputs.</p>
+<p><strong>Unverified generated responses:</strong> Language models may produce fluent answers containing unsupported figures, incorrect attributions or fabricated relationships.</p>
+<p>RAISE addresses these limitations through a more comprehensive architecture in which document processing, knowledge representation, retrieval and answer verification are treated as interconnected stages.</p>
+<h2>RAISE Architecture: From Document Ingestion to Evidence-Grounded Answers</h2>
+<table>
+  <tr>
+    <td>
+      <img src='/p/static/img/events2026/RAISE_p2.png' width="500" height="300">
+    </td>
+  </tr>   
+</table>
+<p>RAISE separates document ingestion from query execution through a modular backend architecture.</p>
+<p>Its React 19 and TypeScript frontend communicates with a FastAPI backend through REST APIs and Server-Sent Events (SSE). The backend manages document processing, retrieval, graph storage, model inference and answer generation.</p>
+<p>The architecture integrates several technologies:</p>
+<ul>
+<li><strong>PostgreSQL:</strong> Persistent session and metadata storage.</li>
+<li><strong>Redis:</strong> Caching and supporting application state.</li>
+<li><strong>ChromaDB:</strong> Dense semantic vector storage and retrieval.</li>
+<li><strong>Neo4j:</strong> Knowledge graph storage, with Kuzu as an embedded graph fallback.</li>
+<li><strong>LangGraph:</strong> Stateful orchestration of the query-processing workflow.</li>
+<li><strong>Local and configurable language models:</strong> Inference through vLLM or Ollama, with optional cloud model providers.</li>
+</ul>
+<p>This separation allows the frontend to interact with a consistent API while backend components such as embedding models, rerankers and graph stores can be configured independently.</p>
+<p>The RAISE pipeline operates through two major workflows: offline document ingestion and online query processing.</p>
+<h2>How does RAISE work?</h2>
+<p>The pipeline brings together three major stages.</p>
+<h3>1.Intelligent document ingestion</h3>
+<p>RAISE processes PDF documents using tools such as Docling, PyMuPDF and EasyOCR. Its Graph-Guided Adaptive Hierarchical Chunking (GGAHC) approach organises document content while preserving structural relationships.</p>
+<p>Tables, figures and related text are handled with attention to document structure. The extracted content is then indexed in three complementary systems:</p>
+<ul>
+<li><strong>ChromaDB:</strong> semantic vector search.</li>
+<li><strong>BM25:</strong> keyword-based retrieval.</li>
+<li><strong>Neo4j/Kuzu:</strong> knowledge graph storage and relationship discovery.</li>
+</ul>
+<h3>2.Hybrid retrieval and multi-hop reasoning</h3>
+<p>When a user submits a query, RAISE combines semantic, lexical and graph-based retrieval. Reciprocal Rank Fusion (RRF) merges the results, followed by cross-encoder reranking to prioritise relevant evidence.</p>
+<p>The LangGraph-based workflow supports different retrieval strategies, including multi-hop reasoning, community-based retrieval and Text-to-Cypher queries. This helps connect information distributed across different sections of a report.</p>
+<h3>3.Claim verification and evidence-grounded answers</h3>
+<p>RAISE includes a verification stage to reduce unsupported or inaccurate responses. It checks generated claims through numerical and OCR validation, lexical matching, entailment-based verification where available, and citation validation.</p>
+<p>If the retrieved evidence is insufficient, the workflow can retry retrieval, provide an advisory warning or decline to produce an unsupported answer. Responses can include references to the relevant source pages.</p>
+<h3>Why does this matter?</h3>
+<p>For institutional annual reports, RAISE offers a way to move beyond document-level search towards connected research information. It can help users explore questions such as:</p>
+<ul>
+<li>Which research projects are associated with a particular department?</li>
+<li>What funding and infrastructure support specific research activities?</li>
+<li>Which researchers, institutions and projects are connected?</li>
+<li>How can information distributed across different sections of a report be brought together?</li>
+</ul>
+<p>These capabilities can support research assessment, institutional knowledge management and evidence-based analysis.</p>
+<h2>Building open research knowledge</h2>
+<p>RAISE demonstrates how document processing, semantic technologies, knowledge graphs and hybrid retrieval can work together to make institutional information more accessible and useful.</p>
+<p>By connecting information across documents and validating generated answers against source evidence, RAISE takes a step towards more transparent and reliable research knowledge discovery.</p>
+<p>The broader vision aligns with semanticClimate's commitment to open-source tools that help transform scientific and institutional information into structured, reusable knowledge.</p>
+
+
+  
+    <div class="card__tags">
+      
+        
+      
+        
+          <a href="/p/en/tags/semanticclimate"/>semanticclimate</a>
+        
+      
+        
+          <a href="/p/en/tags/outreach"/>outreach</a>
+        
+      
+    </div>
+  
+  <br>
+  <a href="javascript:history.back()">&larr; Back</a>
+</div>
+  <footer class="footer">
+  <p>
+    <a href=/p/en/gdpr/>Privacy Policy & GDPR</a> | 
+    <a href=/p/en/imprint/>Imprint</a> | 
+    <a href=/p/en/about/>About</a> | 
+    <a target="_blank" href="https://semanticclimate.github.io/p/en/about/">Contact</a> | 
+    <a target="_blank" href="https://github.com/petermr/semanticClimate/blob/main/LICENSE">Licensing - Apache License 2.0</a> | 
+    Follow us on <a target="_blank" href = "https://github.com/semanticClimate"> GitHub </a> |
+    <a target="_blank" href = "https://x.com/semanticClimate"> X (Twitter) </a> |
+    <a target="_blank" href="https://www.linkedin.com/company/semanticclimate/"> LinkedIn </a>
+
+    </p>
+</footer>
+
+  <script>
+    const ham = document.querySelector('.navbar__hamburger')
+    const menu = document.querySelector('.navbar__mobile-links')
+    const darkToggleButtons = document.querySelectorAll('.dark-toggle')
+
+    function changeDarkToggleBtnIcon () {
+      darkToggleButtons.forEach(btn => {
+        if (btn.querySelector('img').src.indexOf('/static/img/moon.svg') !== -1) {
+          btn.querySelector('img').src = "/p/static/img/sun.svg"
+        } else {
+          btn.querySelector('img').src = "/p/static/img/moon.svg"
+        }
+      })
+    }
+
+    if (
+      localStorage.prefsDark === 'true' || 
+      (
+        window.matchMedia && 
+        window.matchMedia('(prefers-color-scheme: dark)').matches && 
+        localStorage.prefsDark !== 'false')
+      ) {
+      document.body.classList.add('dark')
+      changeDarkToggleBtnIcon()
+    }
+
+    ham.addEventListener('click', () => {
+      menu.classList.toggle('navbar__mobile-links--open')
+
+      let prevState = JSON.parse(ham.getAttribute('aria-expanded'))
+      ham.setAttribute('aria-expanded', !prevState)
+    })
+
+    darkToggleButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        changeDarkToggleBtnIcon()
+
+        if (document.body.classList.contains('dark')) {
+          document.body.classList.remove('dark')
+          localStorage.prefsDark = 'false'
+        } else {
+          document.body.classList.add('dark')
+          localStorage.prefsDark = 'true'
+        }
+
+      })
+    })
+  </script>
+</body>
+</html>
