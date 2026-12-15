@@ -39,12 +39,6 @@ The presentation will also highlight the contributions of early-career researche
 
 **Peter Murray-Rust** is co-founder of semanticClimate and Reader Emeritus at the University of Cambridge. He is an advocate of open science, open-source tools and making scientific knowledge accessible and reusable.
 
-## Join the Event
-
-Registration and livestream details: [https://luma.com/irzpof4k?tk=WD50Fh](https://luma.com/irzpof4k?tk=WD50Fh)
-
-**Organised by:** Knowledge Graph Community (KGC) and UK Knowledge Graphs Interest Group.
-
 ### Speaker: 
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;">
@@ -56,6 +50,12 @@ Registration and livestream details: [https://luma.com/irzpof4k?tk=WD50Fh](https
     <p><strong>Prof. Peter Murray-Rust</strong><br>CoFounder semanticClimate | Reader Emeritus (University of Cambridge)</p>
   </div>
 </div>  
+
+## Join the Event
+
+Registration and livestream details: [https://luma.com/irzpof4k?tk=WD50Fh](https://luma.com/irzpof4k?tk=WD50Fh)
+
+**Organised by:** KGC and UK Knowledge Graphs.
 
 ### Acknowledgements
 
