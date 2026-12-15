@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-15T10:57:11Z</updated>
+	<updated>2026-12-15T11:20:08Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -189,7 +189,7 @@
 &lt;p&gt;Schneider CA, Rasband WS, &amp;amp; Eliceiri KW (2012) NIH Image to ImageJ: 25 years of image analysis. Nature Methods, 9(7), 671–675. doi:10.1038/nmeth.2089&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;h4&gt;Blog written by:&lt;/h4&gt;
+&lt;h3&gt;Blog written by:&lt;/h3&gt;
 &lt;div style=&quot;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;&quot;&gt;
   &lt;div&gt;
     &lt;img src=&quot;/p/static/img/events2026/parth_p1.png&quot; alt=&quot;Mr. Parth Kadam&quot; style=&quot;width:140px;height:140px;border-radius:50%;object-fit:cover;&quot; /&gt;
