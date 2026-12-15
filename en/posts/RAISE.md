@@ -3,7 +3,7 @@ title: Research Assessment Intelligence & Semantic Extraction | RAISE
 date: 2026-12-15
 description: Transforming Institutional Annual Reports into Research Knowledge
 image: /static/img/events2026/CODATA-tG_p1.png
-author: Renu Kumari  
+author: Siddharth Tripathi and Renu Kumari  
 tags:
   - semanticclimate
   - outreach
@@ -123,6 +123,58 @@ By connecting information across documents and validating generated answers agai
 
 The broader vision aligns with semanticClimate's commitment to open-source tools that help transform scientific and institutional information into structured, reusable knowledge.
 
+### [GitHub Repository](https://github.com/semanticClimate/RAISE)
+
+### Blog written by: 
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;">
+
+  <div>
+    <img src='{{ "/static/img/members/Siddharth.jpg" | url }}'
+         alt="Mr. Siddharth Tripathi"
+         style="width:140px;height:140px;border-radius:50%;object-fit:cover;">
+    <p><strong>Mr. Siddharth Tripathi</strong><br>Intern at semanticClimate and affiliated with Punjab University, Chandigarh</p>
+  </div>
+
+  <div>
+    <img src='{{ "/static/img/events2026/renu_p1.png" | url }}'
+         alt="RK"
+         style="width:140px;height:140px;border-radius:50%;object-fit:cover;">
+    <p><strong>Dr. Renu Kumari</strong><br>#semanticClimate; BRIC-National Institute of Plant Genome Research (BRIC-NIPGR), New Delhi, India</p>
+  </div>
+</div>  
+
+### Acknowledgements
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;align-items:start;">
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/codata_logo.png" | url }}'
+           alt="CODATA"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>CODATA (Committee on Data of the International Science Council)</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/semantic_logo.png" | url }}'
+           alt="semanticClimate"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>semanticClimate</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/NIPGR-logo.png" | url }}'
+           alt="BRIC-NIPGR"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>BRIC- National Institute of Plant Genome Research (BRIC-NIPGR), India</p>
+  </div>
+</div>
 
 
 
