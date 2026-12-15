@@ -91,7 +91,7 @@ The longer-term vision is to connect these different dimensions of pollen resear
 
 - Schneider CA, Rasband WS, & Eliceiri KW (2012) NIH Image to ImageJ: 25 years of image analysis. Nature Methods, 9(7), 671–675. doi:10.1038/nmeth.2089
 
-#### Blog written by: 
+### Blog written by: 
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;">
 
