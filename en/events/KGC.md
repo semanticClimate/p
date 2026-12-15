@@ -81,6 +81,15 @@ Registration and livestream details: [https://luma.com/irzpof4k?tk=WD50Fh](https
 
   <div>
     <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='{{ "/static/img/events2026/KGC-logo.png" | url }}'
+           alt="KGC"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>KGC | Knowledge Graph Conference</p>
+  </div>
+
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
       <img src='{{ "/static/img/events2026/NIPGR-logo.png" | url }}'
            alt="BRIC-NIPGR"
            style="max-width:100%;max-height:100%;object-fit:contain;">
