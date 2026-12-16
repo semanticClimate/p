@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-16T07:21:54Z</updated>
+	<updated>2026-12-16T08:11:24Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -598,8 +598,8 @@
 
 .content-card img {
   width: 100%;
-  height: 190px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   display: block;
 }
 
@@ -630,11 +630,8 @@
   }
 }
 &lt;/style&gt;
-&lt;h2&gt;Access the Course and Resources&lt;/h2&gt;
+&lt;h2&gt;Resources&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://schoolofdata.org/courses/how-to-build-a-responsible-ai-chatbot-using-open-technologies/&quot;&gt;link to the Course in English&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;a href=&quot;https://blog.okfn.org/2026/10/21/new-course-how-to-build-a-responsible-ai-chatbot-using-open-technologies/&quot;&gt;Read the announcement&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
