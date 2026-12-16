@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-15T11:35:26Z</updated>
+	<updated>2026-12-16T07:21:54Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -21,7 +21,7 @@
 &lt;p&gt;Institutional annual reports are valuable sources of information about an organisation&#39;s research activities, scientific achievements, infrastructure, funding, publications, collaborations and societal contributions. Universities and research institutions regularly produce these reports to document their progress, communicate achievements and provide an overview of their research landscape.&lt;/p&gt;
 &lt;p&gt;However, extracting meaningful information from these documents is not always straightforward. Annual reports frequently contain hundreds of pages of narrative text, complex tables, financial statements, scanned documents, figures and appendices. Information about a particular research project, its principal investigator, funding agency and resulting publications may be distributed across different sections or even different reporting years.&lt;/p&gt;
 &lt;p&gt;Conventional document search and basic Retrieval-Augmented Generation (RAG) systems can retrieve relevant passages, but they often struggle with complex document structures, exact numerical information and questions that require connecting evidence from distant sections.&lt;/p&gt;
-&lt;p&gt;For example, answering the question &amp;quot;Which research projects received institutional funding, who led them, and what research infrastructure was acquired to support these activities?&amp;quot; may require connecting information from project descriptions, financial statements and infrastructure reports.&lt;/p&gt;
+&lt;p&gt;For example, answering the question &amp;quot;&lt;em&gt;Which research projects received institutional funding, who led them&lt;/em&gt;, and &lt;em&gt;what research infrastructure was acquired to support these activities?&lt;/em&gt;&amp;quot; may require connecting information from project descriptions, financial statements and infrastructure reports.&lt;/p&gt;
 &lt;p&gt;How can we move beyond searching individual passages and enable systems to understand relationships across an entire institutional report?&lt;/p&gt;
 &lt;table&gt;
   &lt;tr&gt;
@@ -30,7 +30,7 @@
     &lt;/td&gt;
   &lt;/tr&gt;   
 &lt;/table&gt;
-&lt;p&gt;To explore this challenge, semanticClimate is developing RAISE (Research Assessment Intelligence &amp;amp; Semantic Extraction), an open-source GraphRAG pipeline designed to transform documents into searchable, structured and interconnected research knowledge.&lt;/p&gt;
+&lt;p&gt;To explore this challenge, semanticClimate is developing &lt;strong&gt;RAISE (Research Assessment Intelligence &amp;amp; Semantic Extraction)&lt;/strong&gt;, an open-source GraphRAG pipeline designed to transform documents into searchable, structured and interconnected research knowledge.&lt;/p&gt;
 &lt;p&gt;RAISE combines document intelligence, semantic processing, knowledge graphs, hybrid information retrieval and evidence verification to support more reliable exploration of institutional information.&lt;/p&gt;
 &lt;h2&gt;Why Conventional RAG Is Not Enough&lt;/h2&gt;
 &lt;p&gt;A conventional RAG pipeline typically divides documents into smaller text chunks, converts them into vector embeddings and retrieves semantically similar passages in response to a user query.&lt;/p&gt;
@@ -537,10 +537,103 @@
 &lt;p&gt;Open knowledge communities, NGOs, libraries and capacity-building organisations.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
+&lt;h2&gt;Explore the CABot Course in Multiple Languages&lt;/h2&gt;
+&lt;div class=&quot;related-content&quot;&gt;
+  &lt;a href=&quot;https://schoolofdata.org/courses/%e0%a4%93%e0%a4%aa%e0%a4%a8-%e0%a4%9f%e0%a5%87%e0%a4%95%e0%a5%8d%e0%a4%a8%e0%a5%8b%e0%a4%b2%e0%a5%89%e0%a4%9c%e0%a5%80%e0%a4%9c%e0%a4%bc-open-technologies-%e0%a4%95%e0%a4%be-%e0%a4%87%e0%a4%b8/&quot; class=&quot;content-card&quot;&gt;
+    &lt;img src=&quot;/p/static/img/events2026/CABot_Hindi.png&quot; alt=&quot;CABot&quot; /&gt;
+    &lt;div class=&quot;content-card-body&quot;&gt;
+      &lt;h3&gt;Course in Hindi&lt;/h3&gt;
+      &lt;p&gt;ओपन टेक्नोलॉजीज़ (Open Technologies) का इस्तेमाल करके ज़िम्मेदार AI चैटबॉट (Responsible AI Chatbot) कैसे बनाएँ.&lt;/p&gt;
+      &lt;span&gt;Explore the Course →&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://schoolofdata.org/courses/%e0%a6%95%e0%a7%80%e0%a6%ad%e0%a6%be%e0%a6%ac%e0%a7%87-%e0%a6%93%e0%a6%aa%e0%a7%87%e0%a6%a8-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%af%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%ac%e0%a7%8d/&quot; class=&quot;content-card&quot;&gt;
+    &lt;img src=&quot;/p/static/img/events2026/CABot_Bengali.png&quot; alt=&quot;CABot&quot; /&gt;
+    &lt;div class=&quot;content-card-body&quot;&gt;
+      &lt;h3&gt;Course in Bengali&lt;/h3&gt;
+      &lt;p&gt;কীভাবে ওপেন প্রযুক্তি ব্যবহার করে একটি দায়িত্বশীল এআই চ্যাটবট তৈরি করবেন&lt;/p&gt;
+      &lt;span&gt;Explore the Course →&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://schoolofdata.org/courses/%e0%ae%a4%e0%ae%bf%e0%ae%b1%e0%ae%a8%e0%af%8d%e0%ae%a4-%e0%ae%a4%e0%af%8a%e0%ae%b4%e0%ae%bf%e0%ae%b2%e0%af%8d%e0%ae%a8%e0%af%81%e0%ae%9f%e0%af%8d%e0%ae%aa%e0%ae%99%e0%af%8d%e0%ae%95%e0%ae%b3%e0%af%88/&quot; class=&quot;content-card&quot;&gt;
+    &lt;img src=&quot;/p/static/img/events2026/CABot_Tamil.png&quot; alt=&quot;CABot&quot; /&gt;
+    &lt;div class=&quot;content-card-body&quot;&gt;
+      &lt;h3&gt;Course in Tamil&lt;/h3&gt;
+      &lt;p&gt;திறந்த தொழில்நுட்பங்களைப் பயன்படுத்தி பொறுப்பான செயற்கை நுண்ணறிவு உரையாடல் உதவியாளரை உருவாக்குவது எப்படி&lt;/p&gt;
+      &lt;span&gt;Explore the Course →&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://schoolofdata.org/courses/%e0%b0%ac%e0%b0%b9%e0%b0%bf%e0%b0%b0%e0%b0%82%e0%b0%97-%e0%b0%b8%e0%b0%be%e0%b0%82%e0%b0%95%e0%b1%87%e0%b0%a4%e0%b0%bf%e0%b0%95%e0%b0%a4%e0%b0%b2%e0%b0%a8%e0%b1%81-%e0%b0%89%e0%b0%aa%e0%b0%af%e0%b1%8b/&quot; class=&quot;content-card&quot;&gt;
+    &lt;img src=&quot;/p/static/img/events2026/CABot_Telugu.png&quot; alt=&quot;CABot&quot; /&gt;
+    &lt;div class=&quot;content-card-body&quot;&gt;
+      &lt;h3&gt;Course in Telugu&lt;/h3&gt;
+      &lt;p&gt;బహిరంగ సాంకేతికతలను ఉపయోగించి బాధ్యతాయుతమైన కృత్రిమ మేధస్సు సంభాషణ సహాయకాన్ని ఎలా రూపొందించాలి&lt;/p&gt;
+      &lt;span&gt;Explore the Course →&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.related-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.content-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.content-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.content-card-body {
+  padding: 18px;
+}
+
+.content-card-body h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.content-card-body p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.content-card-body span {
+  font-weight: 600;
+  color: #004c6d;
+}
+
+@media (max-width: 768px) {
+  .related-content {
+    grid-template-columns: 1fr;
+  }
+}
+&lt;/style&gt;
 &lt;h2&gt;Access the Course and Resources&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://schoolofdata.org/courses/how-to-build-a-responsible-ai-chatbot-using-open-technologies/&quot;&gt;link to the Course&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://schoolofdata.org/courses/how-to-build-a-responsible-ai-chatbot-using-open-technologies/&quot;&gt;link to the Course in English&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;a href=&quot;https://blog.okfn.org/2026/10/21/new-course-how-to-build-a-responsible-ai-chatbot-using-open-technologies/&quot;&gt;Read the announcement&lt;/a&gt;&lt;/p&gt;
@@ -882,7 +975,7 @@
 &lt;li&gt;Presentation of outputs to the CODATA Community&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2&gt;Three Complementary Pillers of OT-ViRARe&lt;/h2&gt;
-&lt;h3&gt;1-Open Tool for Responsible Research Assessment&lt;/h3&gt;
+&lt;h3&gt;1-Open Tool for Responsible Research Assessment | &lt;a href=&quot;https://semanticclimate.github.io/p/en/posts/RAISE/&quot;&gt;Read more&lt;/a&gt;&lt;/h3&gt;
 &lt;h4&gt;&lt;a href=&quot;https://github.com/semanticClimate/RAISE&quot;&gt;Explore GitHub Repository&lt;/a&gt;&lt;/h4&gt;
 &lt;p&gt;Making large academic and institutional reports searchable, connected and verifiable.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;RETRIEVAL OBSTACLES&lt;/strong&gt;&lt;/p&gt;
@@ -926,7 +1019,7 @@
   &lt;/tr&gt;
 &lt;/table&gt;
 &lt;p&gt;The goal is not simply to store pollen images, but to make pollen observations discoverable, interoperable, and reusable as biodiversity knowledge.&lt;/p&gt;
-&lt;h3&gt;3-Climate Academy Semantic Chatbot (CABot)&lt;/h3&gt;
+&lt;h3&gt;3-Climate Academy Semantic Chatbot (CABot) | &lt;a href=&quot;https://semanticclimate.github.io/p/en/past-events/climate_chatbot/&quot;&gt;Read more&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;Built on a curated set of authoritative climate resources, it answers questions with accurate, source-cited responses in the language of your choice. It is based on Climate Academy: The Student Guide, written by Matthew Pye. The project was supported by Open Knowledge Foundation (OKFN), as a part of OKFN&#39;s AI Learning Labs initiative.&lt;/p&gt;
 &lt;table&gt;
   &lt;tr&gt;
