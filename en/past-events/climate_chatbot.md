@@ -233,7 +233,7 @@ The discussions will examine how climate AI systems can better support education
 
 ### [Read more about Climate Academy Chatbot Course](../../posts/cabot-course/)
 
-## Related Content
+### Related Content
 
 <div class="related-content">
 

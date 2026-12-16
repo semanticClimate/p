@@ -17,7 +17,7 @@ However, extracting meaningful information from these documents is not always st
 
 Conventional document search and basic Retrieval-Augmented Generation (RAG) systems can retrieve relevant passages, but they often struggle with complex document structures, exact numerical information and questions that require connecting evidence from distant sections.
 
-For example, answering the question "Which research projects received institutional funding, who led them, and what research infrastructure was acquired to support these activities?" may require connecting information from project descriptions, financial statements and infrastructure reports.
+For example, answering the question "*Which research projects received institutional funding, who led them*, and *what research infrastructure was acquired to support these activities?*" may require connecting information from project descriptions, financial statements and infrastructure reports.
 
 How can we move beyond searching individual passages and enable systems to understand relationships across an entire institutional report?
 
@@ -29,7 +29,7 @@ How can we move beyond searching individual passages and enable systems to under
   </tr>   
 </table>
 
-To explore this challenge, semanticClimate is developing RAISE (Research Assessment Intelligence & Semantic Extraction), an open-source GraphRAG pipeline designed to transform documents into searchable, structured and interconnected research knowledge.
+To explore this challenge, semanticClimate is developing **RAISE (Research Assessment Intelligence & Semantic Extraction)**, an open-source GraphRAG pipeline designed to transform documents into searchable, structured and interconnected research knowledge.
 
 RAISE combines document intelligence, semantic processing, knowledge graphs, hybrid information retrieval and evidence verification to support more reliable exploration of institutional information.
 

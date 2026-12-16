@@ -66,9 +66,115 @@ The course is suitable for:
 
 - Open knowledge communities, NGOs, libraries and capacity-building organisations.
 
+
+## Explore the CABot Course in Multiple Languages
+
+<div class="related-content">
+
+  <a href="https://schoolofdata.org/courses/%e0%a4%93%e0%a4%aa%e0%a4%a8-%e0%a4%9f%e0%a5%87%e0%a4%95%e0%a5%8d%e0%a4%a8%e0%a5%8b%e0%a4%b2%e0%a5%89%e0%a4%9c%e0%a5%80%e0%a4%9c%e0%a4%bc-open-technologies-%e0%a4%95%e0%a4%be-%e0%a4%87%e0%a4%b8/" class="content-card">
+    <img src='{{ "/static/img/events2026/CABot_Hindi.png" | url }}'
+         alt="CABot">
+    <div class="content-card-body">
+      <h3>Course in Hindi</h3>
+      <p>ओपन टेक्नोलॉजीज़ (Open Technologies) का इस्तेमाल करके ज़िम्मेदार AI चैटबॉट (Responsible AI Chatbot) कैसे बनाएँ.</p>
+      <span>Explore the Course →</span>
+    </div>
+  </a>
+  
+  <a href="https://schoolofdata.org/courses/%e0%a6%95%e0%a7%80%e0%a6%ad%e0%a6%be%e0%a6%ac%e0%a7%87-%e0%a6%93%e0%a6%aa%e0%a7%87%e0%a6%a8-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%af%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%ac%e0%a7%8d/" class="content-card">
+    <img src='{{ "/static/img/events2026/CABot_Bengali.png" | url }}'
+         alt="CABot">
+    <div class="content-card-body">
+      <h3>Course in Bengali</h3>
+      <p>কীভাবে ওপেন প্রযুক্তি ব্যবহার করে একটি দায়িত্বশীল এআই চ্যাটবট তৈরি করবেন</p>
+      <span>Explore the Course →</span>
+    </div>
+  </a>
+
+  <a href="https://schoolofdata.org/courses/%e0%ae%a4%e0%ae%bf%e0%ae%b1%e0%ae%a8%e0%af%8d%e0%ae%a4-%e0%ae%a4%e0%af%8a%e0%ae%b4%e0%ae%bf%e0%ae%b2%e0%af%8d%e0%ae%a8%e0%af%81%e0%ae%9f%e0%af%8d%e0%ae%aa%e0%ae%99%e0%af%8d%e0%ae%95%e0%ae%b3%e0%af%88/" class="content-card">
+    <img src='{{ "/static/img/events2026/CABot_Tamil.png" | url }}'
+         alt="CABot">
+    <div class="content-card-body">
+      <h3>Course in Tamil</h3>
+      <p>திறந்த தொழில்நுட்பங்களைப் பயன்படுத்தி பொறுப்பான செயற்கை நுண்ணறிவு உரையாடல் உதவியாளரை உருவாக்குவது எப்படி</p>
+      <span>Explore the Course →</span>
+    </div>
+  </a>
+
+  <a href="https://schoolofdata.org/courses/%e0%b0%ac%e0%b0%b9%e0%b0%bf%e0%b0%b0%e0%b0%82%e0%b0%97-%e0%b0%b8%e0%b0%be%e0%b0%82%e0%b0%95%e0%b1%87%e0%b0%a4%e0%b0%bf%e0%b0%95%e0%b0%a4%e0%b0%b2%e0%b0%a8%e0%b1%81-%e0%b0%89%e0%b0%aa%e0%b0%af%e0%b1%8b/" class="content-card">
+    <img src='{{ "/static/img/events2026/CABot_Telugu.png" | url }}'
+         alt="CABot">
+    <div class="content-card-body">
+      <h3>Course in Telugu</h3>
+      <p>బహిరంగ సాంకేతికతలను ఉపయోగించి బాధ్యతాయుతమైన కృత్రిమ మేధస్సు సంభాషణ సహాయకాన్ని ఎలా రూపొందించాలి</p>
+      <span>Explore the Course →</span>
+    </div>
+  </a>
+
+</div>
+
+<style>
+.related-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.content-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.content-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.content-card-body {
+  padding: 18px;
+}
+
+.content-card-body h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.content-card-body p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.content-card-body span {
+  font-weight: 600;
+  color: #004c6d;
+}
+
+@media (max-width: 768px) {
+  .related-content {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
 ## Access the Course and Resources
 
-- **[link to the Course](https://schoolofdata.org/courses/how-to-build-a-responsible-ai-chatbot-using-open-technologies/)**
+- **[link to the Course in English](https://schoolofdata.org/courses/how-to-build-a-responsible-ai-chatbot-using-open-technologies/)**
 
 - [Read the announcement](https://blog.okfn.org/2026/10/21/new-course-how-to-build-a-responsible-ai-chatbot-using-open-technologies/)
 

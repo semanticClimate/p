@@ -73,7 +73,7 @@ To build a global ecosystem of open, interoperable, and trustworthy tools that e
 
 ## Three Complementary Pillers of OT-ViRARe
 
-### 1-Open Tool for Responsible Research Assessment
+### 1-Open Tool for Responsible Research Assessment | [Read more](https://semanticclimate.github.io/p/en/posts/RAISE/)
 
 #### [Explore GitHub Repository](https://github.com/semanticClimate/RAISE)
 
@@ -128,7 +128,7 @@ Pollen Study provides a bridge between biological research, digital imaging, bio
 
 The goal is not simply to store pollen images, but to make pollen observations discoverable, interoperable, and reusable as biodiversity knowledge.
 
-### 3-Climate Academy Semantic Chatbot (CABot)
+### 3-Climate Academy Semantic Chatbot (CABot) | [Read more](https://semanticclimate.github.io/p/en/past-events/climate_chatbot/)
 
 Built on a curated set of authoritative climate resources, it answers questions with accurate, source-cited responses in the language of your choice. It is based on Climate Academy: The Student Guide, written by Matthew Pye. The project was supported by Open Knowledge Foundation (OKFN), as a part of OKFN's AI Learning Labs initiative.
 
