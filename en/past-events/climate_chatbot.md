@@ -314,7 +314,7 @@ The discussions will examine how climate AI systems can better support education
   min-width: 0;
   text-decoration: none;
   color: inherit;
-  background: #cef5fa;
+  background: #daf8fc;
   border: 1px solid #e5e5e5;
   border-radius: 10px;
   overflow: hidden;

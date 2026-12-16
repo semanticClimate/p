@@ -128,7 +128,7 @@ The course is suitable for:
   min-width: 0;
   text-decoration: none;
   color: inherit;
-  background: #fff;
+  background: #e5d7f1;
   border: 1px solid #e5e5e5;
   border-radius: 10px;
   overflow: hidden;
@@ -146,7 +146,7 @@ The course is suitable for:
   object-fit: contain;
   object-position: center;
   display: block;
-  background: #f5f5f5;
+  background: #e5d7f1;
   padding: 5px;
   box-sizing: border-box;
 }
