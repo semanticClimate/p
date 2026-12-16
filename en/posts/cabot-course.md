@@ -139,8 +139,8 @@ The course is suitable for:
 
 .content-card img {
   width: 100%;
-  height: 190px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   display: block;
 }
 
@@ -172,9 +172,7 @@ The course is suitable for:
 }
 </style>
 
-## Access the Course and Resources
-
-- **[link to the Course in English](https://schoolofdata.org/courses/how-to-build-a-responsible-ai-chatbot-using-open-technologies/)**
+## Resources
 
 - [Read the announcement](https://blog.okfn.org/2026/10/21/new-course-how-to-build-a-responsible-ai-chatbot-using-open-technologies/)
 

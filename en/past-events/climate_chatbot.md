@@ -325,8 +325,8 @@ The discussions will examine how climate AI systems can better support education
 
 .content-card img {
   width: 100%;
-  height: 190px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   display: block;
 }
 
