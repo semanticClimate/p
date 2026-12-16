@@ -305,10 +305,13 @@ The discussions will examine how climate AI systems can better support education
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   margin-top: 20px;
+  align-items: stretch;
 }
 
 .content-card {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
   text-decoration: none;
   color: inherit;
   background: #fff;
@@ -325,39 +328,63 @@ The discussions will examine how climate AI systems can better support education
 
 .content-card img {
   width: 100%;
-  height: auto;
+  height: 200px;
   object-fit: contain;
+  object-position: center;
   display: block;
+  background: #f5f5f5;
+  padding: 5px;
+  box-sizing: border-box;
 }
 
 .content-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
   padding: 18px;
 }
 
 .content-card-body h3 {
-  margin-top: 0;
-  margin-bottom: 10px;
+  margin: 0 0 10px;
   font-size: 1.1rem;
+  line-height: 1.4;
 }
 
 .content-card-body p {
   font-size: 0.95rem;
   line-height: 1.5;
-  margin-bottom: 15px;
+  margin: 0 0 15px;
+  flex-grow: 1;
 }
 
 .content-card-body span {
+  display: block;
+  margin-top: auto;
   font-weight: 600;
   color: #004c6d;
 }
+
 
 @media (max-width: 768px) {
   .related-content {
     grid-template-columns: 1fr;
   }
 }
-</style>
 
+/* Tablet */
+@media (max-width: 900px) {
+  .related-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .related-content {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 
 ### Organizations We Thank
 
