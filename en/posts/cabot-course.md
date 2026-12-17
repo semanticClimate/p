@@ -146,7 +146,7 @@ The course is suitable for:
   object-fit: contain;
   object-position: center;
   display: block;
-  background: #e5d7f1;
+  background: #f5f5f5;
   padding: 5px;
   box-sizing: border-box;
 }
