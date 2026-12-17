@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-17T09:00:49Z</updated>
+	<updated>2026-12-17T09:59:49Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -7736,109 +7736,125 @@ cd myproject
 		<updated>2024-02-29T00:00:00Z</updated>
 		<id>/p/en/posts/event_photo/</id>
 		<content type="html">&lt;p&gt;&lt;strong&gt;This page showcases images from various events in which Semantic Climate has either participated or organized.&lt;/strong&gt;&lt;/p&gt;
-&lt;link rel=&quot;stylesheet&quot; href=&quot;/p/css/event-highlights.css&quot; /&gt;
-&lt;div class=&quot;event-highlights-page&quot;&gt;
-  &lt;!-- HERO SECTION --&gt;
-  &lt;section class=&quot;eh-hero&quot;&gt;
-    &lt;span class=&quot;eh-eyebrow&quot;&gt;SEMANTICCLIMATE COMMUNITY&lt;/span&gt;
-&lt;p&gt;&lt;/p&gt;&lt;h1&gt;Events &amp;amp; Highlights&lt;/h1&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p&gt;
-Connecting people, sharing knowledge and advancing open science
-through conferences, workshops, hackathons and community engagement.
-&lt;/p&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div class=&quot;eh-hero-tags&quot;&gt;
-&lt;span&gt;Conferences&lt;/span&gt;
-&lt;span&gt;Workshops&lt;/span&gt;
-&lt;span&gt;Hackathons&lt;/span&gt;
-&lt;span&gt;Outreach&lt;/span&gt;
-&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-  &lt;/section&gt;
-  &lt;!-- INTRODUCTION --&gt;
-  &lt;section class=&quot;eh-intro&quot;&gt;
-    &lt;p&gt;
-      Explore moments from events in which semanticClimate has participated,
-      organised or contributed to, bringing together researchers,
-      developers and communities working towards open and accessible science.
-    &lt;/p&gt;
-  &lt;/section&gt;
-  &lt;!-- 2026 EVENTS --&gt;
-  &lt;!-- EVENT 1: NATIONAL CLIMATE CONCLAVE --&gt;
-  &lt;section class=&quot;eh-event&quot;&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div class=&quot;eh-event-header&quot;&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div&gt;
-&lt;span class=&quot;eh-category&quot;&gt;CONFERENCE&lt;/span&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;h2&gt;National Climate Conclave 2026&lt;/h2&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;p class=&quot;eh-event-subtitle&quot;&gt;
-From Dialogue to Implementation
-&lt;/p&gt;
-&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div class=&quot;eh-event-meta&quot;&gt;
-&lt;span&gt;26–27 November 2026&lt;/span&gt;
-&lt;span&gt;New Delhi, India&lt;/span&gt;
-&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div class=&quot;eh-gallery eh-gallery-featured&quot;&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;figure class=&quot;eh-photo eh-photo-main&quot;&gt;
-&lt;img src=&quot;/p/static/img/events2026/ncc2026_p1.png&quot; alt=&quot;National Climate Conclave 2026&quot; loading=&quot;lazy&quot; /&gt;
-&lt;/figure&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;figure class=&quot;eh-photo&quot;&gt;
-&lt;img src=&quot;/p/static/img/events2026/ncc2026_p2.jpg&quot; alt=&quot;Participants at National Climate Conclave 2026&quot; loading=&quot;lazy&quot; /&gt;
-&lt;/figure&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;figure class=&quot;eh-photo&quot;&gt;
-&lt;img src=&quot;/p/static/img/events2026/ncc2026_p3.jpg&quot; alt=&quot;National Climate Conclave 2026 event highlights&quot; loading=&quot;lazy&quot; /&gt;
-&lt;/figure&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-  &lt;/section&gt;
-  &lt;!-- =========================================
-       TEMPLATE FOR ADDING MORE EVENTS
-
-  &lt;section class=&quot;eh-event&quot;&gt;
-
-    &lt;div class=&quot;eh-event-header&quot;&gt;
-
-      &lt;div&gt;
-        &lt;span class=&quot;eh-category&quot;&gt;WORKSHOP&lt;/span&gt;
-        &lt;h2&gt;Event Name 2026&lt;/h2&gt;
-        &lt;p class=&quot;eh-event-subtitle&quot;&gt;
-          Short event description
-        &lt;/p&gt;
-      &lt;/div&gt;
-
-      &lt;div class=&quot;eh-event-meta&quot;&gt;
-        &lt;span&gt;Event dates&lt;/span&gt;
-        &lt;span&gt;City, Country&lt;/span&gt;
-      &lt;/div&gt;
-
-    &lt;/div&gt;
-
-    &lt;div class=&quot;eh-gallery eh-gallery-featured&quot;&gt;
-
-      &lt;figure class=&quot;eh-photo eh-photo-main&quot;&gt;
-        &lt;img
-          src=&#39;/p/static/img/events2026/photo1.jpg&#39;
-          alt=&quot;Event photograph&quot;
-          loading=&quot;lazy&quot;&gt;
-      &lt;/figure&gt;
-
-      &lt;figure class=&quot;eh-photo&quot;&gt;
-        &lt;img
-          src=&#39;/p/static/img/events2026/photo2.jpg&#39;
-          alt=&quot;Event participants&quot;
-          loading=&quot;lazy&quot;&gt;
-      &lt;/figure&gt;
-
-      &lt;figure class=&quot;eh-photo&quot;&gt;
-        &lt;img
-          src=&#39;/p/static/img/events2026/photo3.jpg&#39;
-          alt=&quot;Event activities&quot;
-          loading=&quot;lazy&quot;&gt;
-      &lt;/figure&gt;
-
-    &lt;/div&gt;
-
-  &lt;/section&gt;
-
-  ========================================= --&gt;
+&lt;div class=&quot;event-gallery&quot;&gt;
+&lt;style&gt;
+.event-gallery { --eg-accent: #1b7f5c; --eg-border: rgba(128,128,128,.25); --eg-muted: rgba(128,128,128,.9); margin: 1.5rem 0; }
+.event-gallery .eg-intro { font-size: 1.05rem; line-height: 1.6; padding: 1rem 1.25rem; border-left: 4px solid var(--eg-accent); background: rgba(27,127,92,.07); border-radius: 0 8px 8px 0; margin-bottom: 1.75rem; }
+.event-gallery .eg-toolbar { display: flex; align-items: center; gap: .75rem; margin-bottom: 2rem; }
+.event-gallery .eg-toolbar[hidden] { display: none; }
+.event-gallery .eg-toolbar label { font-weight: 600; }
+.event-gallery .eg-toolbar select { font: inherit; min-width: 9rem; padding: .5rem 1rem; border-radius: 10px; border: 1px solid var(--eg-border); background: Canvas; color: CanvasText; cursor: pointer; }
+.event-gallery .eg-toolbar select:focus-visible { outline: 2px solid var(--eg-accent); outline-offset: 2px; }
+.event-gallery .eg-year { margin-bottom: 3rem; }
+.event-gallery .eg-year[hidden] { display: none; }
+.event-gallery .eg-year &gt; h2 { display: inline-block; margin: 0 0 1.25rem; padding: 0 0 .3rem; font-size: 1.8rem; border: 0; border-bottom: 3px solid var(--eg-accent); }
+.event-gallery .eg-carousel { position: relative; }
+.event-gallery .eg-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; border: 1px solid var(--eg-border); border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+.event-gallery .eg-track::-webkit-scrollbar { display: none; }
+.event-gallery .eg-slide { flex: 0 0 100%; scroll-snap-align: center; margin: 0; }
+.event-gallery .eg-slide img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; cursor: zoom-in; }
+.event-gallery .eg-slide figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: .75rem 1rem; border-top: 1px solid var(--eg-border); font-size: .95rem; }
+.event-gallery .eg-badge { font-size: .8rem; padding: .15rem .65rem; border-radius: 999px; border: 1px solid var(--eg-border); color: var(--eg-muted); white-space: nowrap; }
+.event-gallery .eg-badge.eg-date { background: var(--eg-accent); border-color: var(--eg-accent); color: #fff; }
+.event-gallery .eg-btn { position: absolute; top: 40%; transform: translateY(-50%); width: 38px; height: 38px; padding: 0; border: 0; border-radius: 50%; background: rgba(0,0,0,.55); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background .2s, opacity .2s; }
+.event-gallery .eg-btn:hover, .event-gallery .eg-btn:focus-visible { background: var(--eg-accent); }
+.event-gallery .eg-btn:disabled { opacity: .25; pointer-events: none; }
+.event-gallery .eg-prev { left: .75rem; }
+.event-gallery .eg-next { right: .75rem; }
+.event-gallery .eg-count { position: absolute; top: .75rem; right: .75rem; font-size: .8rem; padding: .15rem .65rem; border-radius: 999px; background: rgba(0,0,0,.55); color: #fff; }
+.event-gallery .eg-single .eg-btn { display: none; }
+.event-gallery .eg-lightbox { border: 0; padding: 0; background: transparent; max-width: 95vw; max-height: 95vh; }
+.event-gallery .eg-lightbox::backdrop { background: rgba(0,0,0,.85); }
+.event-gallery .eg-lightbox img { max-width: 95vw; max-height: 90vh; border-radius: 8px; display: block; margin: auto; }
+@media (max-width: 600px) { .event-gallery .eg-slide img { aspect-ratio: 4 / 3; } .event-gallery .eg-btn { width: 34px; height: 34px; top: 36%; } }
+&lt;/style&gt;
+&lt;p class=&quot;eg-intro&quot;&gt;This page showcases images from various events in which &lt;strong&gt;Semantic Climate&lt;/strong&gt; has either participated or organized.&lt;/p&gt;
+&lt;div class=&quot;eg-toolbar&quot; hidden=&quot;&quot;&gt;
+&lt;label for=&quot;eg-year-select&quot;&gt;Year&lt;/label&gt;
+&lt;select id=&quot;eg-year-select&quot; class=&quot;eg-year-select&quot;&gt;&lt;/select&gt;
+&lt;/div&gt;
+&lt;section class=&quot;eg-year&quot; data-year=&quot;2026&quot;&gt;
+&lt;h2&gt;2026&lt;/h2&gt;
+&lt;div class=&quot;eg-carousel&quot;&gt;
+&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;2026 event pictures&quot;&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026&quot; src=&quot;/p/static/img/events2026/ncc2026_p1.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026: From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 session&quot; src=&quot;/p/static/img/events2026/ncc2026_p2.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026: From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p3.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026: From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/div&gt;
+&lt;span class=&quot;eg-count&quot;&gt;&lt;/span&gt;
+&lt;button class=&quot;eg-btn eg-prev&quot; type=&quot;button&quot; aria-label=&quot;Previous picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M15 6l-6 6 6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;button class=&quot;eg-btn eg-next&quot; type=&quot;button&quot; aria-label=&quot;Next picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M9 6l6 6-6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;!-- TEMPLATE: copy this block for a new year
+&lt;section class=&quot;eg-year&quot; data-year=&quot;2025&quot;&gt;
+&lt;h2&gt;2025&lt;/h2&gt;
+&lt;div class=&quot;eg-carousel&quot;&gt;
+&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;2025 event pictures&quot;&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;Describe the photo&quot; src=&#39;/p/static/img/events2025/photo1.jpg&#39;&gt;&lt;figcaption&gt;&lt;strong&gt;Event name&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;Month 2025&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 Venue, City&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;Describe the photo&quot; src=&#39;/p/static/img/events2025/photo2.jpg&#39;&gt;&lt;figcaption&gt;&lt;strong&gt;Event name&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;Month 2025&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 Venue, City&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/div&gt;
+&lt;span class=&quot;eg-count&quot;&gt;&lt;/span&gt;
+&lt;button class=&quot;eg-btn eg-prev&quot; type=&quot;button&quot; aria-label=&quot;Previous picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M15 6l-6 6 6 6&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;button class=&quot;eg-btn eg-next&quot; type=&quot;button&quot; aria-label=&quot;Next picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M9 6l6 6-6 6&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+--&gt;
+&lt;dialog class=&quot;eg-lightbox&quot;&gt;&lt;img alt=&quot;&quot; /&gt;&lt;/dialog&gt;
+&lt;script&gt;
+(function () {
+  var root = document.querySelector(&#39;.event-gallery&#39;);
+  var toolbar = root.querySelector(&#39;.eg-toolbar&#39;);
+  var sel = root.querySelector(&#39;.eg-year-select&#39;);
+  var years = root.querySelectorAll(&#39;.eg-year&#39;);
+&lt;p&gt;var carousels = root.querySelectorAll(&#39;.eg-carousel&#39;);
+carousels.forEach(function (c) {
+var track = c.querySelector(&#39;.eg-track&#39;);
+var n = track.children.length;
+var prev = c.querySelector(&#39;.eg-prev&#39;);
+var next = c.querySelector(&#39;.eg-next&#39;);
+var count = c.querySelector(&#39;.eg-count&#39;);
+if (n &amp;lt; 2) { c.classList.add(&#39;eg-single&#39;); count.hidden = true; }
+function update() {
+var w = track.clientWidth || 1;
+var i = Math.round(track.scrollLeft / w);
+count.textContent = (i + 1) + &#39; / &#39; + n;
+prev.disabled = i &amp;lt;= 0;
+next.disabled = i &amp;gt;= n - 1;
+}
+prev.addEventListener(&#39;click&#39;, function () { track.scrollBy({ left: -track.clientWidth }); });
+next.addEventListener(&#39;click&#39;, function () { track.scrollBy({ left: track.clientWidth }); });
+track.addEventListener(&#39;scroll&#39;, update, { passive: true });
+c._update = update;
+update();
+});
+window.addEventListener(&#39;resize&#39;, function () { carousels.forEach(function (c) { c._update(); }); });&lt;/p&gt;
+&lt;p&gt;var list = [];
+years.forEach(function (y) { list.push(y.getAttribute(&#39;data-year&#39;)); });
+list.sort().reverse();
+list.concat([&#39;all&#39;]).forEach(function (v) {
+var o = document.createElement(&#39;option&#39;);
+o.value = v; o.textContent = v === &#39;all&#39; ? &#39;All years&#39; : v;
+sel.appendChild(o);
+});
+function show(v) {
+years.forEach(function (y) {
+y.hidden = !(v === &#39;all&#39; || y.getAttribute(&#39;data-year&#39;) === v);
+if (!y.hidden) y.querySelectorAll(&#39;.eg-carousel&#39;).forEach(function (c) { c._update(); });
+});
+}
+sel.value = list[0];
+show(sel.value);
+toolbar.hidden = false;
+sel.addEventListener(&#39;change&#39;, function () { show(sel.value); });&lt;/p&gt;
+&lt;p&gt;var box = root.querySelector(&#39;.eg-lightbox&#39;);
+var big = box.querySelector(&#39;img&#39;);
+root.querySelectorAll(&#39;.eg-slide img&#39;).forEach(function (img) {
+img.addEventListener(&#39;click&#39;, function () { big.src = img.src; big.alt = img.alt; box.showModal(); });
+});
+box.addEventListener(&#39;click&#39;, function () { box.close(); });
+})();
+&lt;/script&gt;&lt;p&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;p&gt;&lt;strong&gt;This page showcases images from various events in which Semantic Climate has either participated or organized.&lt;/strong&gt;&lt;/p&gt;
 &lt;h3&gt;National Climate Conclave 2026 (From Dialogue to Implementation) | 26 - 27 November 2026 | The Leela Palace New Delhi&lt;/h3&gt;
