@@ -52,18 +52,18 @@
 .post-card {
   display: flex;
   flex-direction: column;
-  background: #FDF2E9;
-  border: 1px solid #F0DFD1;
+  background: #F3F0FA;
+  border: 1px solid #DDD3EB;
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 2px 6px rgba(73, 55, 45, 0.06);
+  box-shadow: 0 2px 6px rgba(53, 43, 80, 0.06);
   transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
 }
 
 .post-card:hover {
-  background: #F9E9DC;
-  border-color: #DFC2AD;
-  box-shadow: 0 6px 16px rgba(73, 55, 45, 0.12);
+  background: #EAE4F5;
+  border-color: #C9B9E0;
+  box-shadow: 0 6px 16px rgba(53, 43, 80, 0.12);
   transform: translateY(-3px);
 }
 
@@ -105,7 +105,7 @@
   font-size: 1.15rem;
   line-height: 1.3;
   font-weight: 700;
-  color: #49372D;
+  color: #352B50;
 }
 
 .post-card__title a {
@@ -115,7 +115,7 @@
 }
 
 .post-card__title a:hover {
-  color: #B66A43;
+  color: #7154A3;
   text-decoration: underline;
 }
 
@@ -127,13 +127,13 @@
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  color: #705B50;
+  color: #655B73;
 }
 
 .post-card__meta {
   margin: 0 0 0.5rem;
   font-size: 0.8rem;
-  color: #947E70;
+  color: #8A8199;
 }
 
 .post-card__tags {
@@ -146,8 +146,8 @@
 
 .post-card__tag {
   font-size: 0.75rem;
-  color: #965333;
-  background: #F4E1D2;
+  color: #60468E;
+  background: #E9E1F5;
   padding: 3px 10px;
   border-radius: 12px;
   text-decoration: none;
@@ -155,7 +155,7 @@
 
 .post-card__tag:hover {
   color: #FFFFFF;
-  background: #B66A43;
+  background: #7154A3;
   text-decoration: none;
 }
 
@@ -180,22 +180,24 @@
   padding: 0.4rem 0.7rem;
   font: inherit;
   font-size: 0.9rem;
-  color: #397451;
-  background: #fff;
-  border: 1px solid #C5D8C5;
+  color: #7154A3;
+  background: #FFFFFF;
+  border: 1px solid #D9CDEB;
   border-radius: 6px;
   cursor: pointer;
+  transition: all 0.2s ease;
 }
 
 .post-pager button:hover:not(:disabled) {
-  border-color: #397451;
-  background: #E8F0E8;
+  color: #FFFFFF;
+  background: #7154A3;
+  border-color: #7154A3;
 }
 
 .post-pager button[aria-current="page"] {
-  background: #397451;
-  border-color: #397451;
-  color: #fff;
+  background: #563B85;
+  border-color: #563B85;
+  color: #FFFFFF;
   font-weight: 700;
 }
 
