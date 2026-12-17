@@ -25,7 +25,7 @@ tags:
 .event-gallery .eg-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; border: 1px solid var(--eg-border); border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
 .event-gallery .eg-track::-webkit-scrollbar { display: none; }
 .event-gallery .eg-slide { flex: 0 0 100%; scroll-snap-align: center; margin: 0; }
-.event-gallery .eg-slide img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; cursor: zoom-in; }
+.event-gallery .eg-slide img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: rgba(128,128,128,.12); cursor: zoom-in; }
 .event-gallery .eg-slide figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: .75rem 1rem; border-top: 1px solid var(--eg-border); font-size: .95rem; }
 .event-gallery .eg-badge { font-size: .8rem; padding: .15rem .65rem; border-radius: 999px; border: 1px solid var(--eg-border); color: var(--eg-muted); white-space: nowrap; }
 .event-gallery .eg-badge.eg-date { background: var(--eg-accent); border-color: var(--eg-accent); color: #fff; }
@@ -40,6 +40,12 @@ tags:
 .event-gallery .eg-lightbox { border: 0; padding: 0; background: transparent; max-width: 95vw; max-height: 95vh; }
 .event-gallery .eg-lightbox::backdrop { background: rgba(0,0,0,.85); }
 .event-gallery .eg-lightbox img { max-width: 95vw; max-height: 90vh; border-radius: 8px; display: block; margin: auto; }
+.event-gallery .eg-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .85rem; }
+.event-gallery .eg-head strong { flex: 1 0 100%; font-size: 1.25rem; line-height: 1.3; }
+.event-gallery .eg-headed .eg-slide figcaption { display: none; }
+.event-gallery .eg-headed .eg-btn { top: 50%; }
+.event-gallery .eg-more { margin-left: auto; font-size: .85rem; font-weight: 600; color: var(--eg-accent); text-decoration: none; white-space: nowrap; }
+.event-gallery .eg-more:hover { text-decoration: underline; }
 @media (max-width: 600px) { .event-gallery .eg-slide img { aspect-ratio: 4 / 3; } .event-gallery .eg-btn { width: 34px; height: 34px; top: 36%; } }
 </style>
 <p class="eg-intro">This page showcases images from various events in which <strong>Semantic Climate</strong> has either participated or organized.</p>
@@ -49,11 +55,34 @@ tags:
 </div>
 <section class="eg-year" data-year="2026">
 <h2>2026</h2>
+<div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
 <div class="eg-track" tabindex="0" aria-label="2026 event pictures">
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026: From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">📍 The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026: From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">📍 The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026: From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">📍 The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/InCoB2026/" target="_blank" rel="noopener">Read more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p4.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p5.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</section>
+<section class="eg-year" data-year="2025">
+<h2>2025</h2>
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="2026 event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026" src='{{ "/static/img/events2026/InCoB2026_pic1.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/InCoB2026_pic8.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic3.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic4.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic5.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic7.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic2.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic9.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
 </div>
 <span class="eg-count"></span>
 <button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>

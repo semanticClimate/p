@@ -8,17 +8,28 @@
 
   carousels.forEach(function (c) {
     var track = c.querySelector('.eg-track');
-    var n = track.children.length;
+    var slides = track.children;
+    var n = slides.length;
     var prev = c.querySelector('.eg-prev');
     var next = c.querySelector('.eg-next');
     var count = c.querySelector('.eg-count');
+    var head = c.parentNode.querySelector('.eg-head');
+    var last = -1;
+    if (head) c.classList.add('eg-headed');
     if (n < 2) { c.classList.add('eg-single'); count.hidden = true; }
     function update() {
       var w = track.clientWidth || 1;
       var i = Math.round(track.scrollLeft / w);
+      if (i < 0) i = 0;
+      if (i > n - 1) i = n - 1;
       count.textContent = (i + 1) + ' / ' + n;
       prev.disabled = i <= 0;
       next.disabled = i >= n - 1;
+      if (head && i !== last) {
+        var cap = slides[i].querySelector('figcaption');
+        if (cap) head.innerHTML = cap.innerHTML;
+        last = i;
+      }
     }
     prev.addEventListener('click', function () { track.scrollBy({ left: -track.clientWidth }); });
     next.addEventListener('click', function () { track.scrollBy({ left: track.clientWidth }); });
