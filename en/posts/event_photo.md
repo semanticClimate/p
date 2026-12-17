@@ -9,8 +9,6 @@ tags:
   - hackathon
 ---
 
-**This page showcases images from various events in which Semantic Climate has either participated or organized.**
-
 <div class="event-gallery">
 <style>
 .event-gallery { --eg-accent: #1b7f5c; --eg-border: rgba(128,128,128,.25); --eg-muted: rgba(128,128,128,.9); margin: 1.5rem 0; }
@@ -48,7 +46,6 @@ tags:
 <label for="eg-year-select">Year</label>
 <select id="eg-year-select" class="eg-year-select"></select>
 </div>
-
 <section class="eg-year" data-year="2026">
 <h2>2026</h2>
 <div class="eg-carousel">
@@ -62,8 +59,8 @@ tags:
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 </section>
-
 <!-- TEMPLATE: copy this block for a new year
+
 <section class="eg-year" data-year="2025">
 <h2>2025</h2>
 <div class="eg-carousel">
@@ -76,8 +73,8 @@ tags:
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 </section>
--->
 
+-->
 <dialog class="eg-lightbox"><img alt=""></dialog>
 <script>
 (function () {
@@ -85,7 +82,6 @@ tags:
   var toolbar = root.querySelector('.eg-toolbar');
   var sel = root.querySelector('.eg-year-select');
   var years = root.querySelectorAll('.eg-year');
-
   var carousels = root.querySelectorAll('.eg-carousel');
   carousels.forEach(function (c) {
     var track = c.querySelector('.eg-track');
@@ -108,7 +104,6 @@ tags:
     update();
   });
   window.addEventListener('resize', function () { carousels.forEach(function (c) { c._update(); }); });
-
   var list = [];
   years.forEach(function (y) { list.push(y.getAttribute('data-year')); });
   list.sort().reverse();
@@ -127,7 +122,6 @@ tags:
   show(sel.value);
   toolbar.hidden = false;
   sel.addEventListener('change', function () { show(sel.value); });
-
   var box = root.querySelector('.eg-lightbox');
   var big = box.querySelector('img');
   root.querySelectorAll('.eg-slide img').forEach(function (img) {
@@ -137,7 +131,6 @@ tags:
 })();
 </script>
 </div>
-
 
 **This page showcases images from various events in which Semantic Climate has either participated or organized.**
 
