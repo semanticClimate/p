@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-16T11:52:45Z</updated>
+	<updated>2026-12-17T06:49:09Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -605,7 +605,7 @@
   object-fit: contain;
   object-position: center;
   display: block;
-  background: #e5d7f1;
+  background: #f5f5f5;
   padding: 5px;
   box-sizing: border-box;
 }
