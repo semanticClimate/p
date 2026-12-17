@@ -11,52 +11,143 @@ tags:
 
 **This page showcases images from various events in which Semantic Climate has either participated or organized.**
 
-<div class="event-gallery">
-<style>
-.event-gallery { --eg-accent: #1b7f5c; --eg-border: rgba(128,128,128,.25); --eg-muted: rgba(128,128,128,.9); margin: 1.5rem 0; }
-.event-gallery .eg-intro { font-size: 1.05rem; line-height: 1.6; padding: 1rem 1.25rem; border-left: 4px solid var(--eg-accent); background: rgba(27,127,92,.07); border-radius: 0 8px 8px 0; margin-bottom: 2.5rem; }
-.event-gallery .eg-event { margin-bottom: 3.5rem; }
-.event-gallery .eg-event h2 { margin: 0 0 .6rem; font-size: 1.5rem; line-height: 1.3; border: 0; padding: 0; }
-.event-gallery .eg-meta { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.1rem; }
-.event-gallery .eg-badge { font-size: .85rem; padding: .25rem .75rem; border-radius: 999px; border: 1px solid var(--eg-border); color: var(--eg-muted); white-space: nowrap; }
-.event-gallery .eg-badge.eg-date { background: var(--eg-accent); border-color: var(--eg-accent); color: #fff; }
-.event-gallery .eg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
-.event-gallery .eg-grid figure { margin: 0; overflow: hidden; border-radius: 12px; border: 1px solid var(--eg-border); box-shadow: 0 2px 10px rgba(0,0,0,.08); background: rgba(128,128,128,.08); }
-.event-gallery .eg-grid img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; cursor: zoom-in; transition: transform .35s ease; }
-.event-gallery .eg-grid figure:hover img { transform: scale(1.05); }
-.event-gallery .eg-grid figure.eg-wide { grid-column: 1 / -1; }
-.event-gallery .eg-grid figure.eg-wide img { aspect-ratio: 16 / 7; }
-.event-gallery figcaption { font-size: .85rem; padding: .5rem .75rem; color: var(--eg-muted); }
-.event-gallery .eg-lightbox { border: 0; padding: 0; background: transparent; max-width: 95vw; max-height: 95vh; }
-.event-gallery .eg-lightbox::backdrop { background: rgba(0,0,0,.85); }
-.event-gallery .eg-lightbox img { max-width: 95vw; max-height: 90vh; border-radius: 8px; display: block; margin: auto; }
-@media (max-width: 600px) { .event-gallery .eg-grid { grid-template-columns: 1fr; } .event-gallery .eg-grid figure.eg-wide img { aspect-ratio: 4 / 3; } }
-</style>
-<p class="eg-intro">This page showcases images from various events in which <strong>Semantic Climate</strong> has either participated or organized.</p>
-<section class="eg-event" id="ncc-2026">
-<h2>National Climate Conclave 2026: From Dialogue to Implementation</h2>
-<div class="eg-meta">
-<span class="eg-badge eg-date">26 – 27 November 2026</span>
-<span class="eg-badge">📍 The Leela Palace, New Delhi</span>
-</div>
-<div class="eg-grid">
-<figure class="eg-wide"><img loading="lazy" alt="National Climate Conclave 2026" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'></figure>
-<figure><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}'></figure>
-<figure><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}'></figure>
-</div>
-</section>
-<dialog class="eg-lightbox"><img alt=""></dialog>
-<script>
-(function () {
-  var root = document.querySelector('.event-gallery');
-  var box = root.querySelector('.eg-lightbox');
-  var big = box.querySelector('img');
-  root.querySelectorAll('.eg-grid img').forEach(function (img) {
-    img.addEventListener('click', function () { big.src = img.src; big.alt = img.alt; box.showModal(); });
-  });
-  box.addEventListener('click', function () { box.close(); });
-})();
-</script>
+<link rel="stylesheet" href='{{ "/css/event-highlights.css" | url }}'>
+
+<div class="event-highlights-page">
+
+  <!-- HERO SECTION -->
+
+  <section class="eh-hero">
+    <span class="eh-eyebrow">SEMANTICCLIMATE COMMUNITY</span>
+
+    <h1>Events & Highlights</h1>
+
+    <p>
+      Connecting people, sharing knowledge and advancing open science
+      through conferences, workshops, hackathons and community engagement.
+    </p>
+
+    <div class="eh-hero-tags">
+      <span>Conferences</span>
+      <span>Workshops</span>
+      <span>Hackathons</span>
+      <span>Outreach</span>
+    </div>
+  </section>
+
+  <!-- INTRODUCTION -->
+
+  <section class="eh-intro">
+    <p>
+      Explore moments from events in which semanticClimate has participated,
+      organised or contributed to, bringing together researchers,
+      developers and communities working towards open and accessible science.
+    </p>
+  </section>
+
+  <!-- 2026 EVENTS -->
+
+  <!-- EVENT 1: NATIONAL CLIMATE CONCLAVE -->
+
+  <section class="eh-event">
+
+    <div class="eh-event-header">
+
+      <div>
+        <span class="eh-category">CONFERENCE</span>
+
+        <h2>National Climate Conclave 2026</h2>
+
+        <p class="eh-event-subtitle">
+          From Dialogue to Implementation
+        </p>
+      </div>
+
+      <div class="eh-event-meta">
+        <span>26–27 November 2026</span>
+        <span>New Delhi, India</span>
+      </div>
+
+    </div>
+
+    <div class="eh-gallery eh-gallery-featured">
+
+      <figure class="eh-photo eh-photo-main">
+        <img
+          src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'
+          alt="National Climate Conclave 2026"
+          loading="lazy">
+      </figure>
+
+      <figure class="eh-photo">
+        <img
+          src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}'
+          alt="Participants at National Climate Conclave 2026"
+          loading="lazy">
+      </figure>
+
+      <figure class="eh-photo">
+        <img
+          src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}'
+          alt="National Climate Conclave 2026 event highlights"
+          loading="lazy">
+      </figure>
+
+    </div>
+
+  </section>
+
+  <!-- =========================================
+       TEMPLATE FOR ADDING MORE EVENTS
+
+  <section class="eh-event">
+
+    <div class="eh-event-header">
+
+      <div>
+        <span class="eh-category">WORKSHOP</span>
+        <h2>Event Name 2026</h2>
+        <p class="eh-event-subtitle">
+          Short event description
+        </p>
+      </div>
+
+      <div class="eh-event-meta">
+        <span>Event dates</span>
+        <span>City, Country</span>
+      </div>
+
+    </div>
+
+    <div class="eh-gallery eh-gallery-featured">
+
+      <figure class="eh-photo eh-photo-main">
+        <img
+          src='{{ "/static/img/events2026/photo1.jpg" | url }}'
+          alt="Event photograph"
+          loading="lazy">
+      </figure>
+
+      <figure class="eh-photo">
+        <img
+          src='{{ "/static/img/events2026/photo2.jpg" | url }}'
+          alt="Event participants"
+          loading="lazy">
+      </figure>
+
+      <figure class="eh-photo">
+        <img
+          src='{{ "/static/img/events2026/photo3.jpg" | url }}'
+          alt="Event activities"
+          loading="lazy">
+      </figure>
+
+    </div>
+
+  </section>
+
+  ========================================= -->
+
 </div>
 
 
