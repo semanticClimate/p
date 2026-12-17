@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-17T10:28:41Z</updated>
+	<updated>2026-12-17T11:11:14Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -7751,7 +7751,7 @@ cd myproject
 .event-gallery .eg-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; border: 1px solid var(--eg-border); border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
 .event-gallery .eg-track::-webkit-scrollbar { display: none; }
 .event-gallery .eg-slide { flex: 0 0 100%; scroll-snap-align: center; margin: 0; }
-.event-gallery .eg-slide img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; cursor: zoom-in; }
+.event-gallery .eg-slide img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: rgba(128,128,128,.12); cursor: zoom-in; }
 .event-gallery .eg-slide figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: .75rem 1rem; border-top: 1px solid var(--eg-border); font-size: .95rem; }
 .event-gallery .eg-badge { font-size: .8rem; padding: .15rem .65rem; border-radius: 999px; border: 1px solid var(--eg-border); color: var(--eg-muted); white-space: nowrap; }
 .event-gallery .eg-badge.eg-date { background: var(--eg-accent); border-color: var(--eg-accent); color: #fff; }
@@ -7766,6 +7766,12 @@ cd myproject
 .event-gallery .eg-lightbox { border: 0; padding: 0; background: transparent; max-width: 95vw; max-height: 95vh; }
 .event-gallery .eg-lightbox::backdrop { background: rgba(0,0,0,.85); }
 .event-gallery .eg-lightbox img { max-width: 95vw; max-height: 90vh; border-radius: 8px; display: block; margin: auto; }
+.event-gallery .eg-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .85rem; }
+.event-gallery .eg-head strong { flex: 1 0 100%; font-size: 1.25rem; line-height: 1.3; }
+.event-gallery .eg-headed .eg-slide figcaption { display: none; }
+.event-gallery .eg-headed .eg-btn { top: 50%; }
+.event-gallery .eg-more { margin-left: auto; font-size: .85rem; font-weight: 600; color: var(--eg-accent); text-decoration: none; white-space: nowrap; }
+.event-gallery .eg-more:hover { text-decoration: underline; }
 @media (max-width: 600px) { .event-gallery .eg-slide img { aspect-ratio: 4 / 3; } .event-gallery .eg-btn { width: 34px; height: 34px; top: 36%; } }
 &lt;/style&gt;
 &lt;p class=&quot;eg-intro&quot;&gt;This page showcases images from various events in which &lt;strong&gt;Semantic Climate&lt;/strong&gt; has either participated or organized.&lt;/p&gt;
@@ -7775,11 +7781,34 @@ cd myproject
 &lt;/div&gt;
 &lt;section class=&quot;eg-year&quot; data-year=&quot;2026&quot;&gt;
 &lt;h2&gt;2026&lt;/h2&gt;
+&lt;div class=&quot;eg-head&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
 &lt;div class=&quot;eg-carousel&quot;&gt;
 &lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;2026 event pictures&quot;&gt;
-&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026&quot; src=&quot;/p/static/img/events2026/ncc2026_p1.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026: From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 session&quot; src=&quot;/p/static/img/events2026/ncc2026_p2.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026: From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p3.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026: From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;📍 The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p1.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;a class=&quot;eg-more&quot; href=&quot;https://semanticclimate.github.io/p/en/events/InCoB2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Read more →&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026&quot; src=&quot;/p/static/img/events2026/ncc2026_p1.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 session&quot; src=&quot;/p/static/img/events2026/ncc2026_p2.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p3.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p4.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p5.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/div&gt;
+&lt;span class=&quot;eg-count&quot;&gt;&lt;/span&gt;
+&lt;button class=&quot;eg-btn eg-prev&quot; type=&quot;button&quot; aria-label=&quot;Previous picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M15 6l-6 6 6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;button class=&quot;eg-btn eg-next&quot; type=&quot;button&quot; aria-label=&quot;Next picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M9 6l6 6-6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class=&quot;eg-year&quot; data-year=&quot;2025&quot;&gt;
+&lt;h2&gt;2025&lt;/h2&gt;
+&lt;div class=&quot;eg-head&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;eg-carousel&quot;&gt;
+&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;2026 event pictures&quot;&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic1.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 session&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic8.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic3.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic4.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic5.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic7.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic2.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic9.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;/div&gt;
 &lt;span class=&quot;eg-count&quot;&gt;&lt;/span&gt;
 &lt;button class=&quot;eg-btn eg-prev&quot; type=&quot;button&quot; aria-label=&quot;Previous picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M15 6l-6 6 6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
