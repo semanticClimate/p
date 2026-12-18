@@ -9,8 +9,6 @@ tags:
   - COP27
 ---
 
-# Join the #semanticClimate Community
-
 ## Open Science. Open Knowledge. Collaborative Discovery.
 
 **semanticClimate (sC)** is an open-source initiative developing tools and resources to make scientific knowledge more accessible, discoverable and reusable. We work at the intersection of scientific literature mining, knowledge extraction, semantic technologies and knowledge graphs, with applications in climate science, biodiversity and environmental research.
@@ -19,7 +17,7 @@ We welcome researchers, students, developers, data scientists, science communica
 
 ## Our Journey: From openVirus to semanticClimate
 
-semanticClimate was co-founded by **Dr. Gitanjali Yadav (BRIC-NIPGR, New Delhi, India) and Prof. Peter Murray-Rust (University of Cambridge, London, UK)**, originally as *openVirus*, with its first projects addressing COVID-19.
+semanticClimate was founded by **Dr. Gitanjali Yadav (BRIC-NIPGR, New Delhi, India) and Prof. Peter Murray-Rust (University of Cambridge, London, UK)**, originally as *openVirus*, with its first projects addressing COVID-19.
 
 During its first six years, the initiative focused on providing a learning-by-doing environment for medium-term interns, mainly in India. Through intensive practical sessions in Python, HTML and document semantics, interns developed computational skills and worked towards academic dissertations. We also collaborated on longer-term projects with students in Germany.
 
@@ -93,7 +91,7 @@ Tell us about your background, interests and how you would like to contribute.
 
 ### [semanticClimate GitHub Project](https://github.com/semanticClimate)
 
-## Join as Volunteer!
+### Join as Volunteer!
 
 <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!">Introduce yourself</a> to us, and we'll introduce you to the world of difference you can make — given the right opportunity!
 

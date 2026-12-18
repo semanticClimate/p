@@ -46,6 +46,7 @@ tags:
 .event-gallery .eg-headed .eg-btn { top: 50%; }
 .event-gallery .eg-more { margin-left: auto; font-size: .85rem; font-weight: 600; color: var(--eg-accent); text-decoration: none; white-space: nowrap; }
 .event-gallery .eg-more:hover { text-decoration: underline; }
+.event-gallery .eg-event { margin-bottom: 2.5rem; }
 @media (max-width: 600px) { .event-gallery .eg-slide img { aspect-ratio: 4 / 3; } .event-gallery .eg-btn { width: 34px; height: 34px; top: 36%; } }
 </style>
 <p class="eg-intro">This page showcases images from various events in which <strong>semanticClimate</strong> has either participated or organized.</p>
@@ -55,9 +56,10 @@ tags:
 </div>
 <section class="eg-year" data-year="2026">
 <h2>2026</h2>
+<div class="eg-event">
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
-<div class="eg-track" tabindex="0" aria-label="2026 event pictures">
+<div class="eg-track" tabindex="0" aria-label="National Climate Conclave 2026 pictures">
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
@@ -68,12 +70,11 @@ tags:
 <button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
-</section>
-<section class="eg-year" data-year="2025">
-<h2>2025</h2>
+</div>
+<div class="eg-event">
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
-<div class="eg-track" tabindex="0" aria-label="2026 event pictures">
+<div class="eg-track" tabindex="0" aria-label="Second event pictures">
 <figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic1.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/InCoB2026/" target="_blank" rel="noopener">Read more →</a></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic8.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic3.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
@@ -86,6 +87,7 @@ tags:
 <span class="eg-count"></span>
 <button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
 </div>
 </section>
 <dialog class="eg-lightbox"><img alt=""></dialog>
