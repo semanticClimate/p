@@ -8,57 +8,113 @@ eleventyNavigation:
   order: 2
 ---
 
-**#SemanticClimate** focuses on semantifying climate data and resources to make climate knowledge open, machine-readable, and actionable. Our Idea is to help scientists, policymakers, and communities respond more effectively to climate change, but more importantly, our aim is to create Youth Knowledge Champions, so that together, we can take Climate Action to each and every citizen in the world.
+## Making Scientific Knowledge Open, Accessible and Interconnected
 
-### Our Approach
+**semanticClimate** (sC) is an international open-science initiative dedicated to liberating scientific knowledge through open-source software, semantic technologies and collaborative research.
 
-We work by creating, distributing and using software.
+Originally established as openVirus in March 2020, the initiative was co-founded by Dr. Gitanjali Yadav (BRIC-NIPGR, New Delhi, India) and Prof. Peter Murray-Rust (University of Cambridge, London, UK), with its first projects addressing COVID-19. It subsequently evolved into semanticClimate, expanding its focus to climate science, biodiversity, environmental research and scientific knowledge discovery.
+
+Our vision is to transform scientific publications, reports and other documentary resources into structured, machine-readable and interconnected knowledge that can be discovered, explored and reused by everyone.
+
+## Our Mission
+
+Scientific knowledge is expanding rapidly, but much of it remains distributed across publications, reports, datasets and digital repositories.
+
+We aim to bridge this gap by:
+
+- Making scholarly scientific knowledge accessible and reusable.
+
+- Developing open-source tools for scientific literature mining and knowledge extraction.
+
+- Transforming unstructured documents into semantic resources and knowledge graphs.
+
+- Connecting scientific concepts with open knowledge platforms such as Wikipedia and Wikidata.
+
+- Supporting open science, reproducible research and knowledge equity.
+
+- Reducing the knowledge divide between the Global North and Global South.
+
+## Our Approach
+
+We work through the development, application and dissemination of open-source software and open-data resources.
 
 We are involved in making climate knowledge semantic and by semantic we mean there's a 
 formal structure to the documents or other informations in which specific terms are linked to definitions particularly in Wikimedia such as Wikidata or Wikipedia. These documents are described as a [five-star document](https://en.wikipedia.org/wiki/Linked_data) in [Tim Berners-Lee's approach](https://en.wikipedia.org/wiki/Tim_Berners-Lee). That is it's open, it's semantic, and it can be embedded in the linked open data graph of the world of which Wikidata is the epitome with about 100 million nodes in that. 
 
-### How do we work?
+Our approach combines:
 
-We work as an online team with a group of interns probably every 2 or 6 months, with frequent sessions on Zoom, underpinned with Slack and daily commits to repositories on Github following ONS philosophy (commit immediately for the whole world to see, “no insider knowledge”). The primary recording medium is Github repositories for programs, documents, discourse.
+- **Scientific Literature Mining:** Retrieving and organising open-access scientific publications.
 
-The interns come in with a lot of different backgrounds, not knowing what Python is, and some people come in with a huge amount of knowledge. We work very much by, communal activity, so people will help each other to do things.
+- **Text Mining and Knowledge Extraction:** Identifying scientific concepts, terminology and relationships.
 
-We are driven by two main goals:
+- **Semantic Enrichment:** Connecting concepts with definitions, external resources and supporting evidence.
 
-- To make climate knowledge accessible to as many people as possible
-- To show the semantic approach and how it works
+- **Knowledge Graphs:** Representing relationships between scientific concepts and enabling knowledge discovery.
+
+- **Open Knowledge Resources:** Developing encyclopedias, glossaries, dictionaries and machine-readable scientific documents.
+
+We believe scientific documents should be more than readable text. They should be structured, semantic, traceable and reusable.
+
+## Our Open-Source Toolkit
+
+We develop reusable Python libraries and tools that support different stages of scientific knowledge extraction and organisation.
+
+- **[pygetpapers](https://github.com/petermr/pygetpapers)** : Search and retrieve open-access scientific literature. it is used to query and analyse the current Open scientific literature in bulk. All material was automatically downloaded as JATS XML which are machine readable.  
+
+- **[amilib](https://github.com/petermr/amilib)** : Document processing, conversion, annotation and semantic utilities.
+
+- **[docanalysis](https://github.com/petermr/docanalysis)** : Scientific document analysis and information extraction. It is used for analyzing a collection of articles and extracting information like plant species, locations, chemical compounds, drugs, diseases etc. using dictionaries and these were written by two of our earliest interns. 
   
-The complete package (documents, software, learning protocols) is aimed at several demographics (young people, retired people, those with English as Second Language (ESL)). 
+- **[txt2phrases](https://github.com/semanticClimate/txt2phrases)** : Document processing and keyphrase extraction.
 
+- **[semantic_corpus](https://github.com/semanticClimate/semantic_corpus)** : Create and manage scientific literature corpora.
 
-### The tools we utilize and are actively working on developing.
+- **[encyclopedia](https://github.com/semanticClimate/encyclopedia)** : Develop structured knowledge resources enriched with open knowledge sources.
 
-Our work at semanticClimate is mainly around the tool set for the content retrieval, creating what we call a corpus or mini corpus of IPCC reports and then some amplification of that. 
-
-Our codes are developed in Python and we demonstrate via colab notebook/Jupyter notebook.
-
-Here are three programs called: 
-- [pygetpapers](https://github.com/petermr/pygetpapers) which reads the scientific literature automatically and it is used to query and analyse the current Open scientific literature in bulk. All material was automatically downloaded as JATS XML which are machine readable.  
-  
-- [docanalysis](https://github.com/petermr/docanalysis) / NER: for analyzing a collection of articles and extracting information like plant species, locations, chemical compounds, drugs, diseases etc. using dictionaries and these were written by two of our earliest interns. 
-  
-[pygetpapers](https://github.com/petermr/pygetpapers) from Ayush Garg when he's still at school. 
-
-[docanalysis](https://github.com/petermr/docanalysis) from Shweata Hegde who did this while an undergraduate. 
-
-and the third tool a library of utilities called 
-
-- [amilib](https://github.com/petermr/amilib) is written by Peter Murray-Rust, which deals with a lot of the integrase and conversion and so on. The tool is used for finding, cleaning, converting, searching, republishing legacy documents (PDF, PNG, etc.) and creating encyclopedia from the keywords.
+These tools can be combined into workflows that transform scientific literature into searchable corpora, semantic encyclopedias and interactive knowledge graphs.
 
 ![toolkits]({{ '/static/img/events_all/semantic_graph.png' | url }})
 
-## Objectives
+## Our Community and Collaboration
 
-- The ultimate goal is to take the IPCC material and automatically convert it into a standard normalized semantic form. 
+Since 2020, semanticClimate has provided a learning-by-doing environment for interns and early-career researchers, particularly in India. Through practical learning, collaborative projects and shared software development, contributors have helped build our tools and resources.
 
-- We use HTML as final product and then label it, build dictionaries which are term base on this and label as much as we can. 
+In 2026, we are entering a new phase, increasingly focused on an international, volunteer-led community.
 
-- We build knowledge graphs out of that, start to find patterns in the knowledge graphs using machine learning methods. 
+We encourage contributors to develop their own ideas, lead small projects, improve our technology and participate in collaborative research and outreach.
+
+Our activities include workshops, scientific conferences, open-source collaborations and publications. We have engaged with communities and events including FSCI, CODATA, Knowledge Graphs, NYIT and OKFN.
+
+We welcome collaborations with universities, research institutions, non-profit organisations and open-science communities worldwide.
+
+## Our Principles
+
+Our work is guided by a commitment to:
+
+- **Open Source and Open Data:** Sharing software and resources under open licences, including Apache 2.0 and CC BY where appropriate.
+
+- **Reusability:** Building modular tools and libraries that others can independently use and extend.
+
+- **Transparency:** Making methods, code, documentation and scientific sources accessible.
+
+- **Evidence-based Knowledge:** Ensuring documentary content is semantic, traceable and properly sourced.
+
+- **Responsible Technology:** Favouring reproducible computational approaches and avoiding unnecessary dependence on generative AI.
+
+- **Knowledge Equity:** Encouraging participation and reducing barriers to scientific knowledge.
+
+- **Collaborative Science:** Supporting contributions from researchers, students, volunteers and open-knowledge communities.
+
+
+## Looking Ahead
+
+After six years of developing open-source tools, resources and collaborative practices, semanticClimate is evolving towards a more distributed and volunteer-driven model.
+
+Our ambition is to build an open ecosystem where individuals and organisations can use our toolkit, develop independent projects and contribute to shared scientific knowledge resources.
+
+We believe that scientific knowledge should not remain locked in documents or isolated repositories. It should be open, connected, reusable and accessible to everyone.
+
+**Our vision is simple: liberate scientific knowledge for the benefit of everyone.**
 
 ### semantic resources
 
@@ -72,29 +128,17 @@ Analysis of 75 chapters of the UN Intergovernmental Panel on Climate Change. The
 
 [semantic IPCC reports](https://github.com/petermr/amilib/tree/main/test/resources/ipcc/cleaned_content)
 
-### scientific literature corpus: 
+## Courses:
 
-This is created with `pygetpapers` where we use any keywords to search scientific literatures from the open access journals in the machine-readable form.
+- ### [FSCI 2026](https://semanticclimate.github.io/p/en/past-events/FSCI2026/) 
 
-### encyclopedia – IPCC:
-
-`amilib` has a tool for rapidly converting a list of words to a dictionary and looking up the terms in Wikipedia.
-
-### encyclopedia Climate Academy: 
-
-The encyclopedia has been created from the list of climate words and phrases extracted from the very informative book “Climate Academy”.
-
-### Climate Knowledge Graph: 
-
-The Climate Knowledge Graph (CKG) is an R&D project to make a knowledge graph of the open access parts of the 10,000 page IPCC Sixth Assessment Report (AR6) corpus.
-
-### Courses:
-
-### FSCI 2025: 
+- ### FSCI 2025: 
 
 The three days course has been organized on the topic “AI — Assisted Literature Review on Open Access Repositories: Including Image and Object Detection”. 
-- [CLICK HERE to read in detail](https://semanticclimate.github.io/p/en/events/FSCI2025/)
-- [GitHub repository](https://github.com/semanticClimate/assisted-literature-review)
+  - [CLICK HERE to read in detail](https://semanticclimate.github.io/p/en/events/FSCI2025/)
+  - [GitHub repository](https://github.com/semanticClimate/assisted-literature-review)
+
+- ### [InCoB 2026](https://semanticclimate.github.io/p/en/events/InCoB2026/)
 
 ### sC tools and open literature: 
 
@@ -107,7 +151,7 @@ The semantic tools have been applied to do automated literature review in [many 
 ![workflow]({{ '/static/img/events_all/corpus_workflow.png' | url }})
 
 - #### Creating semantic encyclopedia 
-- 
+
 A comprehensive toolset for extracting and analyzing keywords from scientific documents, with a focus on climate change research and IPCC reports.
 
 It consists of two main subprojects that work together to process scientific documents and extract meaningful insights:
@@ -121,13 +165,13 @@ It consists of two main subprojects that work together to process scientific doc
 
 ![workflow]({{ '/static/img/events_all/dict_sC.png' | url }})
 
+## Connect with Us
 
-# Connect with semanticClimate
-
-- [**Website :**](https://semanticclimate.github.io/p/en/) Our HomePage
-- [**Email-id :**](semanticclimate@gmail.com) <semanticclimate@gmail.com>
-- [**GitHub URL**](https://github.com/petermr/semanticClimate)
-- [**X (Formerly Twitter) :**](https://twitter.com/semanticClimate) #semanticClimate
+- **Email:** [semanticclimate@gmail.com](semanticclimate@gmail.com)
+- **GitHub:** [github.com/semanticClimate](https://github.com/semanticClimate)
+- **Website:** [https://semanticclimate.github.io/p/en/](https://semanticclimate.github.io/p/en/)
+- **LinkedIn:** [semanticClimate](https://www.linkedin.com/company/semanticclimate/)
 - [**YouTube Channel**](https://www.youtube.com/channel/UCtsjF_DOMiCoZlZV3BzuAsg)
-- [**Volunteer with us using This Form! :**](https://forms.gle/YaMs9GBKXropVoS4A)
-- [**LinkedIn:**](https://www.linkedin.com/company/semanticclimate/)
+- **X:** @semanticClimate
+
+Interested in contributing? Visit our [Volunteer/Intern page](https://semanticclimate.github.io/p/en/posts/volunteers-wanted/) to explore opportunities to collaborate with us.

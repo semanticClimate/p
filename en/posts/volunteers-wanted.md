@@ -9,70 +9,91 @@ tags:
   - COP27
 ---
 
-## Planet-saving information is a terrible thing to waste
+# Join the #semanticClimate Community
 
-If we are to hold any hope of mitigating the effects of [greenhouse gas emissions](https://www.wikidata.org/wiki/Q112192791) on our planet and its inhabitants, we must ensure that the latest scientific, technical and socio-economic knowledge on climate change is not just widely available, but immediately comprehensible to politicians, industrialists, educators, citizens, and scientists alike.
+## Open Science. Open Knowledge. Collaborative Discovery.
 
-Our most important and up-to-date resource, the [UN IPCC AR6 Climate Assessment Report](https://www.ipcc.ch/assessment-report/ar6/), is a **50-chapter, 10,000 page monster** filled to the brim with climate-science information and data...and all of it trapped in the [inflexible PDF format](https://wiki.c2.com/?PdfSucks).
+**semanticClimate (sC)** is an open-source initiative developing tools and resources to make scientific knowledge more accessible, discoverable and reusable. We work at the intersection of scientific literature mining, knowledge extraction, semantic technologies and knowledge graphs, with applications in climate science, biodiversity and environmental research.
 
-## **The medium is the monkey wrench**
+We welcome researchers, students, developers, data scientists, science communicators and open-knowledge enthusiasts to join our growing international community.
 
-As if the sheer volume and complexity of the information weren't enough, the [PDF format](https://wiki.c2.com/?PdfSucks) itself throws a spanner in the works:
+## Our Journey: From openVirus to semanticClimate
 
-1. **Meaning is lost in the haze of acronyms, abbreviations and scientific jargon** densely populating these important documents. These documents set a very high bar for comprehension (and therefore, attention) from policy makers that should be championing the cause — let alone the coalition of willing laypeople needed to implement meaningful changes on a global scale. Throughout this document and others like it, such terms must be understandable, [in situ](https://www.wikidata.org/wiki/Q216681).
-2. **An untapped wealth of knowledge remains buried in the document's rich text, charts, graphs and images**. It must therefore be made machine-readable so that it can be mined, extracted, and exported to new and potentially planet-saving uses.
+semanticClimate was co-founded by **Dr. Gitanjali Yadav (BRIC-NIPGR, New Delhi, India) and Prof. Peter Murray-Rust (University of Cambridge, London, UK)**, originally as *openVirus*, with its first projects addressing COVID-19.
 
-We need to not only remove these obstacles, we need to create entirely new possibilities! 
-And that's where **YOU** come into the picture!
-<br>
-<br>
+During its first six years, the initiative focused on providing a learning-by-doing environment for medium-term interns, mainly in India. Through intensive practical sessions in Python, HTML and document semantics, interns developed computational skills and worked towards academic dissertations. We also collaborated on longer-term projects with students in Germany.
 
-# The _#semanticClimate_ task force needs YOU!!
+Our early goals were to:
 
-[#semanticClimate](https://semanticclimate.github.io/p/en/) is an industrious, international, multi-talented group of young scientists of diverse fields. Together, we are developing a FREE open-access [toolkit](https://semanticclimate.github.io/p/en/tools/) that releases climate-related knowledge from PDF prison.
+- Liberate scholarly scientific knowledge for the benefit of everyone.
+- Develop missing open-source protocols, resources and software.
+- Build an international framework for collaborative learning and community self-help.
 
-## **OUR** MISSION
+## A New Chapter: Growing a Volunteer Community
 
-We transform and enrich climate-related documents to make them understandable, useful, and accessible to anyone and everyone— be they citizens, scientists, or policy-makers.
+In 2026, semanticClimate is entering a new phase. Our toolkit has matured, and the intensive learning sessions that characterised our early years are no longer necessary.
 
-## **YOUR** MISSION _(should you choose to accept it...)_
+We are now actively inviting volunteers to:
 
-**Join us! Apply your skills!** Be a part of building and enhancing powerful new tools that take information and transforms it into new, structured, filtered, and actionable knowledge!
+- Pursue their own ideas and interests using our tools and community.
+- Contribute to technology development, often through independent subprojects.
+- Explore applications in climate, biodiversity and other scientific domains.
+- Help grow an international community, particularly in the Global South.
 
-**In alpha-tests, our toolkit is successfully:**
+We encourage independent thinking, shared learning and community-driven development.
 
-- **converting PDFs** into editable and accessible HTML, XML, and CSV;
-- **extracting important keywords and concepts** from the text (including named entities, scientific terms, acronyms, and abbreviations);
-- **creating specialized dictionaries and glossaries** linking those terms to wikidata entries containing their definition; and,
-- **semantically enriching the converted HTML with annotations linked to the wikidata** so that anyone can simply click on, or mouse-over an unknown term to learn their meaning, thus making comprehension of these critically important documents available to everyone — even machines!
+## How We Work
 
-**_And this is just the beginning!_** Imagine what will be possible with **YOU** on our team!
-<br>
-<br>
+**Flexible collaboration:** We understand that volunteers have professional and personal commitments. We therefore favour small, meaningful projects that are not mission-critical, have no rigid timelines and can progress at an individual's own pace.
 
-# Looking for a meaningful challenge?
+**Events and outreach:** We participate in conferences, workshops and open-science communities, including FSCI, CODATA, UK-KG, KGCommunity, NYIT and OKFN. Contributions often include short talks, demonstrations, workshops and videos, developed in planned bursts of activity.
 
-## Join our coding crew!
+**Open scientific publishing:** We support Open Access publishing, favour Diamond Open Access wherever possible, and challenge pay-to-publish models. We encourage younger members and newcomers to lead publications and presentations. We value meaningful contributions over Impact Factors and H-indexes.
 
-**We're looking for smart-thinking, enthusiastic interns/volunteers** keen on helping us transform climate science and policy information into action.
+## Our Open-Source Philosophy
 
-**We're looking for:**
+semanticClimate has deliberately developed without core funding, relying substantially on voluntary contributions and in-kind institutional support from NIPGR, New Delhi. We have also undertaken occasional funded events and subprojects and welcome collaborations with organisations such as TIB Germany.
 
-- <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!">**CODERS**</a> skilled in python, HTML
-- <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!">**CLIMATE SCIENTISTS**</a>
-- <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!">**TERMINOLGISTS** and **ONTOLOGISTS**</a>
-- <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!">**TRANSLATORS**</a>
-- <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!"> **WIKIMEDIANS**</a>
-- <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!"> **WEBSITE DEVELOPERS**</a> who can build and maintain (mainly static) sites
-- <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!">**COMMUNICATIONS PLATFORM ARCHITECTS/MANAGERS**</a> to help develop and attract people to interrelated networks of communities and facilitate participation.
+Our guiding principles are:
+
+- **Open Source and Open Data:** Using open licences such as Apache 2.0 and CC BY.
+- **Reusability:** Developing tools as reusable libraries and components wherever possible.
+- **Semantic and sourced knowledge:** Ensuring documentary resources are structured, traceable and connected to their evidence.
+- **Responsible technology:** Favouring transparent, reproducible approaches and avoiding unnecessary dependence on generative AI.
+- **Community ownership:** Encouraging independent reuse, adaptation and collaborative development.
+
+## Who Can Contribute?
+
+We welcome people from diverse backgrounds, including:
+
+- **Developers** interested in Python, NLP, web technologies and data visualisation.
+- **Researchers** in climate science, biodiversity, ecology and environmental studies.
+- **Knowledge graph and Semantic Web enthusiasts**.
+- **Science writers, communicators and translators**.
+- **Students and early-career researchers** interested in open science.
+
+You can contribute to scientific literature mining, knowledge extraction, knowledge graphs, encyclopedias, documentation, software development, outreach and educational resources.
+
+## Looking Ahead
+
+We believe semanticClimate is at a turning point, evolving towards an increasingly volunteer-led community, potentially working with established non-profit organisations and open-science institutions.
+
+Our aim is not to build a team working on a single project, but to enable individuals and organisations to develop their own ideas using shared tools, resources and principles.
 
 ## Contact us!
 
-- #### Email id: semanticclimate@gmail.com
-- #### X : https://x.com/semanticClimate
-- #### LinkedIn: https://www.linkedin.com/company/semanticclimate/
+Have an idea, a research interest or a passion for open-source science? We would love to hear from you.
 
-### Join as Volunteer!
+Tell us about your background, interests and how you would like to contribute.
+
+- **GitHub:** [github.com/semanticClimate](https://github.com/semanticClimate)
+- **Website:** [https://semanticclimate.github.io/p/en/](https://semanticclimate.github.io/p/en/)
+- **LinkedIn:** [semanticClimate](https://www.linkedin.com/company/semanticclimate/)
+- [**YouTube Channel**](https://www.youtube.com/channel/UCtsjF_DOMiCoZlZV3BzuAsg)
+
+### [semanticClimate GitHub Project](https://github.com/semanticClimate)
+
+## Join as Volunteer!
 
 <a href="mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&body=I want to volunteer for the #semanticClimate task force!">Introduce yourself</a> to us, and we'll introduce you to the world of difference you can make — given the right opportunity!
 
@@ -80,9 +101,16 @@ We transform and enrich climate-related documents to make them understandable, u
 
 ### Join as an Intern!
 
-#### **The internship requires a minimum duration of 12 weeks, with daily sessions lasting 1-2 hours on weekdays.**
+#### **The internship requires a minimum duration of 12 weeks.**
 
 <a href="mailto:semanticclimate+intern@gmail.com?subject=I want to be a #semanticClimate Intern!&body=I want to do internship and contribute to the climate knowledge!">Introduce yourself</a> to us, and we'll introduce you to the world of difference you can make — given the right opportunity!
 
 ## <a href="mailto:semanticclimate+intern@gmail.com?subject=I want to be a #semanticClimate Intern!&body=I want to do internship and contribute to the climate knowledge!">**Just click here to begin as an Intern.**</a>
+
+**We want to make it easier for everyone to create, connect and share scientific knowledge.**
+
+**Join us in building an open, collaborative and globally accessible scientific knowledge ecosystem!**
+
+*Open knowledge. Open tools. Shared discovery.*
+
 

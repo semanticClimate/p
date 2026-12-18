@@ -48,7 +48,7 @@ tags:
 .event-gallery .eg-more:hover { text-decoration: underline; }
 @media (max-width: 600px) { .event-gallery .eg-slide img { aspect-ratio: 4 / 3; } .event-gallery .eg-btn { width: 34px; height: 34px; top: 36%; } }
 </style>
-<p class="eg-intro">This page showcases images from various events in which <strong>Semantic Climate</strong> has either participated or organized.</p>
+<p class="eg-intro">This page showcases images from various events in which <strong>semanticClimate</strong> has either participated or organized.</p>
 <div class="eg-toolbar" hidden>
 <label for="eg-year-select">Year</label>
 <select id="eg-year-select" class="eg-year-select"></select>
@@ -58,8 +58,7 @@ tags:
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
 <div class="eg-track" tabindex="0" aria-label="2026 event pictures">
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/InCoB2026/" target="_blank" rel="noopener">Read more →</a></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p4.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
@@ -75,14 +74,14 @@ tags:
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
 <div class="eg-track" tabindex="0" aria-label="2026 event pictures">
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026" src='{{ "/static/img/events2026/InCoB2026_pic1.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/InCoB2026_pic8.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic3.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic4.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic5.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic7.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic2.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
-<figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/InCoB2026_pic9.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026</strong><span class="eg-badge eg-date">26 – 27 November 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic1.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/InCoB2026/" target="_blank" rel="noopener">Read more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic8.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic3.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic4.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic5.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic7.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic2.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="InCoB 2026" src='{{ "/static/img/events2026/InCoB2026_pic9.jpg" | url }}'><figcaption><strong>InCoB-ISCB-APAC 2026</strong><span class="eg-badge eg-date">14 – 17 September 2026</span><span class="eg-badge">Penang, Malaysia</span></figcaption></figure>
 </div>
 <span class="eg-count"></span>
 <button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
@@ -93,85 +92,9 @@ tags:
 <script src='{{ "/static/js/event-gallery.js" | url }}' defer></script>
 </div>
 
-**This page showcases images from various events in which Semantic Climate has either participated or organized.**
 
-### National Climate Conclave 2026 (From Dialogue to Implementation) | 26 - 27 November 2026 | The Leela Palace New Delhi
 
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}' width="500" height="300">
-    </td>
-  </tr>   
-</table>
 
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}' width="500" height="300">
-    </td>
-    <td>
-      <img src='{{ "/static/img/events2026/ncc2026_p3.jpg" | url }}' width="500" height="300">
-    </td>
-  </tr>   
-</table>
-
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/ncc2026_p4.jpg" | url }}' width="500" height="300">
-    </td>
-    <td>
-      <img src='{{ "/static/img/events2026/ncc2026_p5.jpg" | url }}' width="500" height="300">
-    </td>
-  </tr>   
-</table>
-
-### InCoB-ISCB-APAC 2026 | 14–17 September 2026 | Penang, Malaysia | [Read about event](https://semanticclimate.github.io/p/en/events/InCoB2026/)
-
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic1.jpg" | url }}' width="500" height="300">
-    </td>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic8.jpg" | url }}' width="500" height="300">
-    </td>
-  </tr>   
-</table>
-
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic3.jpg" | url }}' width="500" height="300">
-    </td>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic4.jpg" | url }}' width="500" height="300">
-    </td>
-  </tr>   
-</table>
-
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic5.jpg" | url }}' width="500" height="300">
-    </td>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic7.jpg" | url }}' width="500" height="300">
-    </td>
-  </tr>   
-</table>
-
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic2.jpg" | url }}' width="500" height="300">
-    </td>
-    <td>
-      <img src='{{ "/static/img/events2026/InCoB2026_pic9.jpg" | url }}' width="500" height="300">
-    </td>
-  </tr>   
-</table>
 
 ### FSCI 2026 | E01_AI-Assisted Literature Review | July 27-31, 2026 | [See more](https://semanticclimate.github.io/p/en/events/FSCI2026/)
 
