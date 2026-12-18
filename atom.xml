@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-18T06:05:25Z</updated>
+	<updated>2026-12-18T08:39:14Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -7772,6 +7772,7 @@ cd myproject
 .event-gallery .eg-headed .eg-btn { top: 50%; }
 .event-gallery .eg-more { margin-left: auto; font-size: .85rem; font-weight: 600; color: var(--eg-accent); text-decoration: none; white-space: nowrap; }
 .event-gallery .eg-more:hover { text-decoration: underline; }
+.event-gallery .eg-event { margin-bottom: 2.5rem; }
 @media (max-width: 600px) { .event-gallery .eg-slide img { aspect-ratio: 4 / 3; } .event-gallery .eg-btn { width: 34px; height: 34px; top: 36%; } }
 &lt;/style&gt;
 &lt;p class=&quot;eg-intro&quot;&gt;This page showcases images from various events in which &lt;strong&gt;semanticClimate&lt;/strong&gt; has either participated or organized.&lt;/p&gt;
@@ -7781,9 +7782,10 @@ cd myproject
 &lt;/div&gt;
 &lt;section class=&quot;eg-year&quot; data-year=&quot;2026&quot;&gt;
 &lt;h2&gt;2026&lt;/h2&gt;
+&lt;div class=&quot;eg-event&quot;&gt;
 &lt;div class=&quot;eg-head&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
 &lt;div class=&quot;eg-carousel&quot;&gt;
-&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;2026 event pictures&quot;&gt;
+&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;National Climate Conclave 2026 pictures&quot;&gt;
 &lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p1.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 session&quot; src=&quot;/p/static/img/events2026/ncc2026_p2.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;National Climate Conclave 2026 audience&quot; src=&quot;/p/static/img/events2026/ncc2026_p3.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;National Climate Conclave 2026 : From Dialogue to Implementation&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;26 – 27 November 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;The Leela Palace, New Delhi&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
@@ -7794,12 +7796,11 @@ cd myproject
 &lt;button class=&quot;eg-btn eg-prev&quot; type=&quot;button&quot; aria-label=&quot;Previous picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M15 6l-6 6 6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
 &lt;button class=&quot;eg-btn eg-next&quot; type=&quot;button&quot; aria-label=&quot;Next picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M9 6l6 6-6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
 &lt;/div&gt;
-&lt;/section&gt;
-&lt;section class=&quot;eg-year&quot; data-year=&quot;2025&quot;&gt;
-&lt;h2&gt;2025&lt;/h2&gt;
+&lt;/div&gt;
+&lt;div class=&quot;eg-event&quot;&gt;
 &lt;div class=&quot;eg-head&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
 &lt;div class=&quot;eg-carousel&quot;&gt;
-&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;2026 event pictures&quot;&gt;
+&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;Second event pictures&quot;&gt;
 &lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;InCoB 2026&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic1.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;InCoB-ISCB-APAC 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;14 – 17 September 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;Penang, Malaysia&lt;/span&gt;&lt;a class=&quot;eg-more&quot; href=&quot;https://semanticclimate.github.io/p/en/events/InCoB2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Read more →&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;InCoB 2026&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic8.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;InCoB-ISCB-APAC 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;14 – 17 September 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;Penang, Malaysia&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;InCoB 2026&quot; src=&quot;/p/static/img/events2026/InCoB2026_pic3.jpg&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;InCoB-ISCB-APAC 2026&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;14 – 17 September 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;Penang, Malaysia&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
@@ -7812,6 +7813,7 @@ cd myproject
 &lt;span class=&quot;eg-count&quot;&gt;&lt;/span&gt;
 &lt;button class=&quot;eg-btn eg-prev&quot; type=&quot;button&quot; aria-label=&quot;Previous picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M15 6l-6 6 6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
 &lt;button class=&quot;eg-btn eg-next&quot; type=&quot;button&quot; aria-label=&quot;Next picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M9 6l6 6-6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;/div&gt;
 &lt;/div&gt;
 &lt;/section&gt;
 &lt;dialog class=&quot;eg-lightbox&quot;&gt;&lt;img alt=&quot;&quot; /&gt;&lt;/dialog&gt;
@@ -9256,12 +9258,11 @@ Also the LLMs are run by closed, opaque companies. They almost certainly build i
 		<link href="/p/en/posts/volunteers-wanted/"/>
 		<updated>2022-11-07T00:00:00Z</updated>
 		<id>/p/en/posts/volunteers-wanted/</id>
-		<content type="html">&lt;h1&gt;Join the #semanticClimate Community&lt;/h1&gt;
-&lt;h2&gt;Open Science. Open Knowledge. Collaborative Discovery.&lt;/h2&gt;
+		<content type="html">&lt;h2&gt;Open Science. Open Knowledge. Collaborative Discovery.&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;semanticClimate (sC)&lt;/strong&gt; is an open-source initiative developing tools and resources to make scientific knowledge more accessible, discoverable and reusable. We work at the intersection of scientific literature mining, knowledge extraction, semantic technologies and knowledge graphs, with applications in climate science, biodiversity and environmental research.&lt;/p&gt;
 &lt;p&gt;We welcome researchers, students, developers, data scientists, science communicators and open-knowledge enthusiasts to join our growing international community.&lt;/p&gt;
 &lt;h2&gt;Our Journey: From openVirus to semanticClimate&lt;/h2&gt;
-&lt;p&gt;semanticClimate was co-founded by &lt;strong&gt;Dr. Gitanjali Yadav (BRIC-NIPGR, New Delhi, India) and Prof. Peter Murray-Rust (University of Cambridge, London, UK)&lt;/strong&gt;, originally as &lt;em&gt;openVirus&lt;/em&gt;, with its first projects addressing COVID-19.&lt;/p&gt;
+&lt;p&gt;semanticClimate was founded by &lt;strong&gt;Dr. Gitanjali Yadav (BRIC-NIPGR, New Delhi, India) and Prof. Peter Murray-Rust (University of Cambridge, London, UK)&lt;/strong&gt;, originally as &lt;em&gt;openVirus&lt;/em&gt;, with its first projects addressing COVID-19.&lt;/p&gt;
 &lt;p&gt;During its first six years, the initiative focused on providing a learning-by-doing environment for medium-term interns, mainly in India. Through intensive practical sessions in Python, HTML and document semantics, interns developed computational skills and worked towards academic dissertations. We also collaborated on longer-term projects with students in Germany.&lt;/p&gt;
 &lt;p&gt;Our early goals were to:&lt;/p&gt;
 &lt;ul&gt;
@@ -9316,7 +9317,7 @@ Also the LLMs are run by closed, opaque companies. They almost certainly build i
 &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/channel/UCtsjF_DOMiCoZlZV3BzuAsg&quot;&gt;&lt;strong&gt;YouTube Channel&lt;/strong&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;&lt;a href=&quot;https://github.com/semanticClimate&quot;&gt;semanticClimate GitHub Project&lt;/a&gt;&lt;/h3&gt;
-&lt;h2&gt;Join as Volunteer!&lt;/h2&gt;
+&lt;h3&gt;Join as Volunteer!&lt;/h3&gt;
 &lt;p&gt;&lt;a href=&quot;mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&amp;body=I want to volunteer for the #semanticClimate task force!&quot;&gt;Introduce yourself&lt;/a&gt; to us, and we&#39;ll introduce you to the world of difference you can make — given the right opportunity!&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;mailto:semanticclimate+volunteer@gmail.com?subject=I want to be a #semanticClimate Volunteer!&amp;body=I want to volunteer for the #semanticClimate task force!&quot;&gt;&lt;strong&gt;Just click here to begin as Volunteer.&lt;/strong&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;h3&gt;Join as an Intern!&lt;/h3&gt;
