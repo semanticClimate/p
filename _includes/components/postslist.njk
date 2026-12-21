@@ -52,18 +52,18 @@
 .post-card {
   display: flex;
   flex-direction: column;
-  background: #DFF7F3;
-  border: 1px solid #B8E8DF;
+  background: #D9EDFF;
+  border: 1px solid #C2DDF5;
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 3px 8px rgba(0, 90, 80, 0.08);
+  box-shadow: 0 3px 10px rgba(30, 60, 90, 0.07);
   transition: all 0.25s ease;
 }
 
 .post-card:hover {
-  background: #B8EEE5;
-  border-color: #69CFC0;
-  box-shadow: 0 8px 20px rgba(0, 90, 80, 0.15);
+  background: #C9E4FC;
+  border-color: #A8CFEF;
+  box-shadow: 0 8px 20px rgba(30, 60, 90, 0.13);
   transform: translateY(-4px);
 }
 
@@ -83,7 +83,7 @@
 .post-card__media {
   display: block;
   aspect-ratio: 3 / 2;
-  background: #fff;
+  background: #D9EDFF;
   overflow: hidden;
 }
 
@@ -92,12 +92,12 @@
   height: 100%;
   object-fit: contain;
   display: block;
-  background: #fff;
+  background: #D9EDFF;
   transition: transform 0.25s ease;
 }
 
 .post-card:hover .post-card__media img {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
 
 .post-card__title {
@@ -105,35 +105,35 @@
   font-size: 1.15rem;
   line-height: 1.3;
   font-weight: 700;
-  color: #172B2A;
+  color:  #000000;
 }
 
 .post-card__title a {
-  color: #172B2A;
+  color:  #000000;
   text-decoration: none;
   font-weight: inherit;
 }
 
 .post-card__title a:hover {
-  color: #007F78;
+  color: #245B85;
   text-decoration: underline;
 }
 
 .post-card__summary {
   margin: 0 0 0.5rem;
   font-size: 0.9rem;
-  line-height: 1.45;
+  line-height: 1.65;
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  color: #354C49;
+  color: #222222;
 }
 
 .post-card__meta {
   margin: 0 0 0.5rem;
-  font-size: 0.8rem;
-  color: #536C67;
+  font-size: 0.82rem;
+  color: #444444;
 }
 
 .post-card__tags {
@@ -149,19 +149,19 @@
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 500;
-  color: #005F58;
-  background: #B8EEE5;
+  color: #000000;
+  background: #F0F0F0;
   padding: 4px 10px;
-  border-radius: 6px;
-  border: 1px solid #91DCCE;
+  border-radius: 5px;
+  border: 1px solid #DDDDDD;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .post-card__tag:hover {
-  color: #FFFFFF;
-  background: #007F78;
-  border-color: #007F78;
+  color: #000000;
+  background: #D5D5D5;
+  border-color: #C5C5C5;
   text-decoration: none;
 }
 
@@ -186,33 +186,30 @@
   padding: 0.4rem 0.7rem;
   font: inherit;
   font-size: 0.9rem;
-  color: #005F58;
-  background: #FFFFFF;
-  border: 1px solid #91DCCE;
+  color: #000000;
+  background: #F0F0F0;
+  border: 1px solid #D5D5D5;
   border-radius: 6px;
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
 .post-pager button:hover:not(:disabled) {
-  color: #FFFFFF;
-  background: #007F78;
-  border-color: #007F78;
+  color: #000000;
+  background: #C9E4FC;
+  border-color: #91BFE5;
 }
 
 .post-pager button[aria-current="page"] {
-  background: #005F58;
-  border-color: #005F58;
+  background: #245B85;
+  border-color: #245B85;
   color: #FFFFFF;
   font-weight: 700;
 }
 
 .post-pager button:disabled {
-  color: #9CAFA9;
-  background: #F1F7F5;
-  border-color: #DCEAE6;
-  cursor: default;
-  opacity: 0.7;
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 </style>
 
