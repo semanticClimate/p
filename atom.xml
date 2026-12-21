@@ -5,7 +5,7 @@
 	
 	<link href="/p/atom.xml" rel="self"/>
 	<link href=""/>
-	<updated>2026-12-18T08:39:14Z</updated>
+	<updated>2026-12-21T05:09:40Z</updated>
 	<id>https://semanticclimate.github.io/</id>
 	<author>
 		<name>#semanticClimate</name>
@@ -7815,18 +7815,24 @@ cd myproject
 &lt;button class=&quot;eg-btn eg-next&quot; type=&quot;button&quot; aria-label=&quot;Next picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M9 6l6 6-6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
 &lt;/div&gt;
 &lt;/div&gt;
+&lt;div class=&quot;eg-event&quot;&gt;
+&lt;div class=&quot;eg-head&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;eg-carousel&quot;&gt;
+&lt;div class=&quot;eg-track&quot; tabindex=&quot;0&quot; aria-label=&quot;Second event pictures&quot;&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;FSCI 2026&quot; src=&quot;/p/static/img/events2026/plenary_session4.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;FSCI 2026 | E01_AI-Assisted Literature Review&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;27 – 31 July 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;Online&lt;/span&gt;&lt;a class=&quot;eg-more&quot; href=&quot;https://semanticclimate.github.io/p/en/past-events/FSCI2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Read more →&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;FSCI 2026&quot; src=&quot;/p/static/img/events2026/plenary_session1.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;FSCI 2026 | E01_AI-Assisted Literature Review&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;27 – 31 July 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;Online&lt;/span&gt;&lt;a class=&quot;eg-more&quot; href=&quot;https://semanticclimate.github.io/p/en/past-events/FSCI2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;See more →&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;FSCI 2026&quot; src=&quot;/p/static/img/events2026/plenary_session2.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;FSCI 2026 | E01_AI-Assisted Literature Review&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;27 – 31 July 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;Online&lt;/span&gt;&lt;a class=&quot;eg-more&quot; href=&quot;https://semanticclimate.github.io/p/en/past-events/FSCI2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;See more →&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure class=&quot;eg-slide&quot;&gt;&lt;img loading=&quot;lazy&quot; alt=&quot;FSCI 2026&quot; src=&quot;/p/static/img/events2026/plenary_session3.png&quot; /&gt;&lt;figcaption&gt;&lt;strong&gt;FSCI 2026 | E01_AI-Assisted Literature Review&lt;/strong&gt;&lt;span class=&quot;eg-badge eg-date&quot;&gt;27 – 31 July 2026&lt;/span&gt;&lt;span class=&quot;eg-badge&quot;&gt;Online&lt;/span&gt;&lt;a class=&quot;eg-more&quot; href=&quot;https://semanticclimate.github.io/p/en/past-events/FSCI2026/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;See more →&lt;/a&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;/div&gt;
+&lt;span class=&quot;eg-count&quot;&gt;&lt;/span&gt;
+&lt;button class=&quot;eg-btn eg-prev&quot; type=&quot;button&quot; aria-label=&quot;Previous picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M15 6l-6 6 6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;button class=&quot;eg-btn eg-next&quot; type=&quot;button&quot; aria-label=&quot;Next picture&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M9 6l6 6-6 6&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
 &lt;/section&gt;
 &lt;dialog class=&quot;eg-lightbox&quot;&gt;&lt;img alt=&quot;&quot; /&gt;&lt;/dialog&gt;
 &lt;script src=&quot;/p/static/js/event-gallery.js&quot; defer=&quot;&quot;&gt;&lt;/script&gt;
 &lt;/div&gt;
-&lt;h3&gt;FSCI 2026 | E01_AI-Assisted Literature Review | July 27-31, 2026 | &lt;a href=&quot;https://semanticclimate.github.io/p/en/events/FSCI2026/&quot;&gt;See more&lt;/a&gt;&lt;/h3&gt;
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td&gt;
-      &lt;img src=&quot;/p/static/img/events2026/plenary_session4.png&quot; width=&quot;500&quot; height=&quot;100&quot; /&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
 &lt;h3&gt;CODATA India Workshop on Liberation, Extraction &amp;amp; Reuse of Data | March 24-27, 2026 | &lt;a href=&quot;../../posts/biodiv2026_pics/&quot;&gt;See more&lt;/a&gt;&lt;/h3&gt;
 &lt;table&gt;
   &lt;tr&gt;
