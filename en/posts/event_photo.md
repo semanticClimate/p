@@ -71,6 +71,7 @@ tags:
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 </div>
+
 <div class="eg-event">
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
@@ -89,11 +90,12 @@ tags:
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 </div>
+
 <div class="eg-event">
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
 <div class="eg-track" tabindex="0" aria-label="Second event pictures">
-<figure class="eg-slide"><img loading="lazy" alt="FSCI 2026" src='{{ "/static/img/events2026/plenary_session4.png" | url }}'><figcaption><strong>FSCI 2026 | E01_AI-Assisted Literature Review</strong><span class="eg-badge eg-date">27 – 31 July 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/FSCI2026/" target="_blank" rel="noopener">Read more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="FSCI 2026" src='{{ "/static/img/events2026/plenary_session4.png" | url }}'><figcaption><strong>FSCI 2026 | E01_AI-Assisted Literature Review</strong><span class="eg-badge eg-date">27 – 31 July 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/FSCI2026/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="FSCI 2026" src='{{ "/static/img/events2026/plenary_session1.png" | url }}'><figcaption><strong>FSCI 2026 | E01_AI-Assisted Literature Review</strong><span class="eg-badge eg-date">27 – 31 July 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/FSCI2026/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="FSCI 2026" src='{{ "/static/img/events2026/plenary_session2.png" | url }}'><figcaption><strong>FSCI 2026 | E01_AI-Assisted Literature Review</strong><span class="eg-badge eg-date">27 – 31 July 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/FSCI2026/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="FSCI 2026" src='{{ "/static/img/events2026/plenary_session3.png" | url }}'><figcaption><strong>FSCI 2026 | E01_AI-Assisted Literature Review</strong><span class="eg-badge eg-date">27 – 31 July 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/FSCI2026/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
@@ -103,54 +105,112 @@ tags:
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 </div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="Second event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/day1_inaug1.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/day1_inaug2.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/day1_inaug3.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/biodiv_p1.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/biodiv_p5.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/biodiv_p10.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/biodiv_p16.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="CODATA-PLAZI 2026" src='{{ "/static/img/events2026/biodiv_p17.png" | url }}'><figcaption><strong>CODATA India Workshop on Liberation, Extraction & Reuse of Data</strong><span class="eg-badge eg-date">24 - 27 March 2026</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/biodiv2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="Second event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Structural Biology 2026" src='{{ "/static/img/events2026/Jan28_w1.png" | url }}'><figcaption><strong>FAIR and Reproducible Structural Biology</strong><span class="eg-badge eg-date">28 January 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/bioAIJan2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Structural Biology 2026" src='{{ "/static/img/events2026/Jan28_w2.png" | url }}'><figcaption><strong>FAIR and Reproducible Structural Biology</strong><span class="eg-badge eg-date">28 January 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/bioAIJan2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Structural Biology 2026" src='{{ "/static/img/events2026/Jan28_w3.png" | url }}'><figcaption><strong>FAIR and Reproducible Structural Biology</strong><span class="eg-badge eg-date">28 January 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/bioAIJan2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="Second event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-1.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-2.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-10.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-11.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-12.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-14.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-15.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
 </section>
+
+<section class="eg-year" data-year="2025">
+<h2>2025</h2>
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="OAW 2025 pictures">
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p1.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p2.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p4.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p6.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p7.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p8.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p9.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p10.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/Oct24_p11.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p1_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p2_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p3_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p4_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p5_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p6_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p7_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="OAW 2025" src='{{ "/static/img/events_all/p8_oaw25.jpg" | url }}'><figcaption><strong>Open Access Week 2025 | Introduction and demonstration of tool for corpus creation</strong><span class="eg-badge eg-date">20 - 26 October 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/oaw2025/" target="_blank" rel="noopener">Read about event →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+</section>
+
+<section class="eg-year" data-year="2024">
+<h2>2024</h2>
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="National Climate Conclave 2026 pictures">
+<figure class="eg-slide"><img loading="lazy" alt="BIF-DD-2026" src='{{ "/static/img/events_all/ACBR_ALR-1.jpg" | url }}'><figcaption><strong>13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026</strong><span class="eg-badge eg-date">16 January 2026</span><span class="eg-badge">ACBR, University of Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ACBR_event/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+</section>
+
+
 <dialog class="eg-lightbox"><img alt=""></dialog>
 <script src='{{ "/static/js/event-gallery.js" | url }}' defer></script>
 </div>
 
 
 
-
-
-
-
-### CODATA India Workshop on Liberation, Extraction & Reuse of Data | March 24-27, 2026 | [See more](../../posts/biodiv2026_pics/)
-
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/day1_inaug1.png" | url }}' width="500" height="100">
-    </td>
-  </tr>
-</table>
-
-### FAIR and Reproducible Structural Biology | Jan 28, 2026 | [See more](../../posts/bioAIJan2026_pics/)
-
-<table>
-  <tr>
-    <td>
-      <img src='{{ "/static/img/events2026/Jan28_w1.png" | url }}' width="500" height="100">
-    </td>
-  </tr>
-</table>
-
-### 13th Workshop on Bioinformatics and Drug Design | BIF-DD-2026 | [See more](../../posts/ACBR_event/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/events_all/ACBR_ALR-1.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/events_all/ACBR_ALR-2.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### Open Access Week Day 2_Introduction and demonstration of tool for corpus creation | [See more](../../posts/photoDay2_OAW25/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/events_all/Oct24_p5.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/events_all/Oct24_p9.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
 
 ### Open Access Week 2025 Day 1_Introduction of Semantic Encyclopedia [See More](../../posts/photo_OAW2025/)
 
