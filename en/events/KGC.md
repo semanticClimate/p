@@ -57,6 +57,33 @@ Registration and livestream details: [https://luma.com/irzpof4k?tk=WD50Fh](https
 
 **Organised by:** KGC and UK Knowledge Graphs.
 
+### Recording of Encore Talks
+
+- (6:07) Ernesto Jiménez-Ruiz and Valentina Tamma on UK Knowledge Graphs and how to get involved
+- (18:01) Peter Murray-Rust on climate knowledge graphs for everyone
+- (33:36) Erwin Folmer with a sneak peek at his KGC 2027 talk on neuro-symbolic AI in government
+- (47:17) Beatriz Esteves on bridging law and technology for trustworthy data sharing 
+
+<div style="display: flex; gap: 24px; margin-bottom: 24px; flex-wrap: wrap;">
+
+  <!-- Session info -->
+  <div style="flex: 1; min-width: 240px; max-width: 300px;">
+    <a href="https://www.youtube.com/watch?v=ZSoyD8-M188" target="_blank" style="position: relative; display: block;">
+      <img src="https://img.youtube.com/vi/ZSoyD8-M188/hqdefault.jpg"
+           alt="Launch workshop"
+           style="width: 100%; height: auto; border-radius: 6px;">
+      <span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+                   background:rgba(0,0,0,0.6); border-radius:50%;
+                   width:48px; height:48px; display:flex;
+                   align-items:center; justify-content:center;
+                   color:#fff; font-size:20px;">▶</span>
+    </a>
+    <p style="margin-top:8px; font-size:0.95rem;">
+      <strong>UK Knowledge Graphs x KGC : </strong> Encore Talks from the 2026 Symposium.
+    </p>
+  </div>
+</div>
+
 ### Acknowledgements
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;align-items:start;">
