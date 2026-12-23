@@ -79,6 +79,12 @@ Aruna Asaf Ali Marg
 
 New Delhi-110067
 
+## Event Report
+- ### [CLICK HERE](https://semanticclimate.github.io/p/en/posts/bioAI_workshop_event_report/)
+
+## Event Pictures
+- ### [CLICK HERE](https://semanticclimate.github.io/p/en/posts/bioai_research/)
+
 
 
 
