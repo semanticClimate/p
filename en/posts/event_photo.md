@@ -388,13 +388,263 @@ tags:
 
 <section class="eg-year" data-year="2024">
 <h2>2024</h2>
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="TTWW 2024" src='{{ "/static/img/TTWW_pic2.png" | url }}'><figcaption><strong>The Tech We Want Online Summit 2024</strong><span class="eg-badge eg-date">17 - 18 October, 2024</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ttww2024/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="TTWW 2024" src='{{ "/static/img/TTWW_pic4.png" | url }}'><figcaption><strong>The Tech We Want Online Summit 2024</strong><span class="eg-badge eg-date">17 - 18 October, 2024</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ttww2024/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="TTWW 2024" src='{{ "/static/img/TTWW_pic5.png" | url }}'><figcaption><strong>The Tech We Want Online Summit 2024</strong><span class="eg-badge eg-date">17 - 18 October, 2024</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ttww2024/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="TTWW 2024" src='{{ "/static/img/Parijat_session_3.jpg" | url }}'><figcaption><strong>The Tech We Want Online Summit 2024</strong><span class="eg-badge eg-date">17 - 18 October, 2024</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ttww2024/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="TTWW 2024" src='{{ "/static/img/Parijat_session_8.jpg" | url }}'><figcaption><strong>The Tech We Want Online Summit 2024</strong><span class="eg-badge eg-date">17 - 18 October, 2024</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/ttww2024/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
 
 <div class="eg-event">
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
 <div class="eg-track" tabindex="0" aria-label="event pictures">
-<figure class="eg-slide"><img loading="lazy" alt="Structural Biology 2026" src='{{ "/static/img/events2026/Jan28_w1.png" | url }}'><figcaption><strong>FAIR and Reproducible Structural Biology</strong><span class="eg-badge eg-date">28 January 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/bioAIJan2026_pics/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Gender Champions" src='{{ "/static/img/photo/stem_2.jpg" | url }}'><figcaption><strong>Gender Champions | STEMinists Unite!</strong><span class="eg-badge eg-date">22 May, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/steminists/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Gender Champions" src='{{ "/static/img/photo/stem_3.jpg" | url }}'><figcaption><strong>Gender Champions | STEMinists Unite!</strong><span class="eg-badge eg-date">22 May, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/steminists/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Gender Champions" src='{{ "/static/img/photo/stem_4.jpg" | url }}'><figcaption><strong>Gender Champions | STEMinists Unite!</strong><span class="eg-badge eg-date">22 May, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/steminists/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Gender Champions" src='{{ "/static/img/photo/stem_9.jpg" | url }}'><figcaption><strong>Gender Champions | STEMinists Unite!</strong><span class="eg-badge eg-date">22 May, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/steminists/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Gender Champions" src='{{ "/static/img/photo/stem_11.jpg" | url }}'><figcaption><strong>Gender Champions | STEMinists Unite!</strong><span class="eg-badge eg-date">22 May, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/steminists/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Gender Champions" src='{{ "/static/img/photo/stem_14.jpg" | url }}'><figcaption><strong>Gender Champions | STEMinists Unite!</strong><span class="eg-badge eg-date">22 May, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/steminists/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Gender Champions" src='{{ "/static/img/photo/stem_16.jpg" | url }}'><figcaption><strong>Gender Champions | STEMinists Unite!</strong><span class="eg-badge eg-date">22 May, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/steminists/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
 
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Prashikshan" src='{{ "/static/img/photo/GNDU_9.jpg" | url }}'><figcaption><strong>PRASHIKSHAN | Sharpening Lab Skills for Budding Biologists</strong><span class="eg-badge eg-date">18 - 24 March, 2024</span><span class="eg-badge">GNDU, Amritsar, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/karyashala_GNDU/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Prashikshan" src='{{ "/static/img/photo/GNDU_7.jpg" | url }}'><figcaption><strong>PRASHIKSHAN | Sharpening Lab Skills for Budding Biologists</strong><span class="eg-badge eg-date">18 - 24 March, 2024</span><span class="eg-badge">GNDU, Amritsar, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/karyashala_GNDU/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Prashikshan" src='{{ "/static/img/photo/GNDU_10.jpg" | url }}'><figcaption><strong>PRASHIKSHAN | Sharpening Lab Skills for Budding Biologists</strong><span class="eg-badge eg-date">18 - 24 March, 2024</span><span class="eg-badge">GNDU, Amritsar, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/karyashala_GNDU/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Prashikshan" src='{{ "/static/img/photo/GNDU_11.jpg" | url }}'><figcaption><strong>PRASHIKSHAN | Sharpening Lab Skills for Budding Biologists</strong><span class="eg-badge eg-date">18 - 24 March, 2024</span><span class="eg-badge">GNDU, Amritsar, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/karyashala_GNDU/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="AI in education" src='{{ "/static/img/photo/Hamdard_pic2.jpg" | url }}'><figcaption><strong>National Conclave on “Artificial Intelligence in Education</strong><span class="eg-badge eg-date">29 February, 2024</span><span class="eg-badge">JAMIA HAMDARD UNIVERSITY, INDIA</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/hamdard_allpic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in education" src='{{ "/static/img/photo/Hamdard_pic5.jpg" | url }}'><figcaption><strong>National Conclave on “Artificial Intelligence in Education</strong><span class="eg-badge eg-date">29 February, 2024</span><span class="eg-badge">JAMIA HAMDARD UNIVERSITY, INDIA</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/hamdard_allpic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in education" src='{{ "/static/img/photo/Hamdard_pic7.jpg" | url }}'><figcaption><strong>National Conclave on “Artificial Intelligence in Education</strong><span class="eg-badge eg-date">29 February, 2024</span><span class="eg-badge">JAMIA HAMDARD UNIVERSITY, INDIA</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/hamdard_allpic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in education" src='{{ "/static/img/photo/Hamdard_pic14.jpg" | url }}'><figcaption><strong>National Conclave on “Artificial Intelligence in Education</strong><span class="eg-badge eg-date">29 February, 2024</span><span class="eg-badge">JAMIA HAMDARD UNIVERSITY, INDIA</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/hamdard_allpic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in education" src='{{ "/static/img/photo/Hamdard_pic15.jpg" | url }}'><figcaption><strong>National Conclave on “Artificial Intelligence in Education</strong><span class="eg-badge eg-date">29 February, 2024</span><span class="eg-badge">JAMIA HAMDARD UNIVERSITY, INDIA</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/hamdard_allpic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="AI in Biology" src='{{ "/static/img/photo/arsd1.jpg" | url }}'><figcaption><strong>National Seminar on "AI in Biological Sciences"</strong><span class="eg-badge eg-date">28 February, 2024</span><span class="eg-badge">ARSD College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/arsd_DU/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in Biology" src='{{ "/static/img/photo/arsd2.jpg" | url }}'><figcaption><strong>National Seminar on "AI in Biological Sciences"</strong><span class="eg-badge eg-date">28 February, 2024</span><span class="eg-badge">ARSD College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/arsd_DU/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in Biology" src='{{ "/static/img/photo/arsd3.jpg" | url }}'><figcaption><strong>National Seminar on "AI in Biological Sciences"</strong><span class="eg-badge eg-date">28 February, 2024</span><span class="eg-badge">ARSD College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/arsd_DU/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in Biology" src='{{ "/static/img/photo/arsd4.jpg" | url }}'><figcaption><strong>National Seminar on "AI in Biological Sciences"</strong><span class="eg-badge eg-date">28 February, 2024</span><span class="eg-badge">ARSD College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/arsd_DU/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in Biology" src='{{ "/static/img/photo/arsd9.jpg" | url }}'><figcaption><strong>National Seminar on "AI in Biological Sciences"</strong><span class="eg-badge eg-date">28 February, 2024</span><span class="eg-badge">ARSD College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/arsd_DU/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI in Biology" src='{{ "/static/img/photo/arsd10.jpg" | url }}'><figcaption><strong>National Seminar on "AI in Biological Sciences"</strong><span class="eg-badge eg-date">28 February, 2024</span><span class="eg-badge">ARSD College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/arsd_DU/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Open Knowledge" src='{{ "/static/img/photo/Hansraj_DU5.jpg" | url }}'><figcaption><strong>Unlocking Innovative Solutions</strong><span class="eg-badge eg-date">28 February, 2024 (3:00 p.m.- 5:00 p.m. IST)</span><span class="eg-badge">Hansraj College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/DU_Hansraj_pic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Open Knowledge" src='{{ "/static/img/photo/Hansraj_DU6.jpg" | url }}'><figcaption><strong>Unlocking Innovative Solutions</strong><span class="eg-badge eg-date">28 February, 2024 (3:00 p.m.- 5:00 p.m. IST)</span><span class="eg-badge">Hansraj College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/DU_Hansraj_pic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Open Knowledge" src='{{ "/static/img/photo/Hansraj_DU7.jpg" | url }}'><figcaption><strong>Unlocking Innovative Solutions</strong><span class="eg-badge eg-date">28 February, 2024 (3:00 p.m.- 5:00 p.m. IST)</span><span class="eg-badge">Hansraj College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/DU_Hansraj_pic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Open Knowledge" src='{{ "/static/img/photo/Hansraj_DU8.jpg" | url }}'><figcaption><strong>Unlocking Innovative Solutions</strong><span class="eg-badge eg-date">28 February, 2024 (3:00 p.m.- 5:00 p.m. IST)</span><span class="eg-badge">Hansraj College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/DU_Hansraj_pic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Open Knowledge" src='{{ "/static/img/photo/Hansraj_DU9.jpg" | url }}'><figcaption><strong>Unlocking Innovative Solutions</strong><span class="eg-badge eg-date">28 February, 2024 (3:00 p.m.- 5:00 p.m. IST)</span><span class="eg-badge">Hansraj College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/DU_Hansraj_pic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Open Knowledge" src='{{ "/static/img/photo/Hansraj_DU10.jpg" | url }}'><figcaption><strong>Unlocking Innovative Solutions</strong><span class="eg-badge eg-date">28 February, 2024 (3:00 p.m.- 5:00 p.m. IST)</span><span class="eg-badge">Hansraj College, Delhi University, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/DU_Hansraj_pic/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Workshop" src='{{ "/static/img/photo/NIPGR_workshop1.jpg" | url }}'><figcaption><strong>Hands-On Workshop on Data Mining and Semantification</strong><span class="eg-badge eg-date">26 February, 2024 (3:00 p.m.- 6:30 p.m. IST)</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/NIPGR_workshop/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Workshop" src='{{ "/static/img/photo/NIPGR_workshop8.jpg" | url }}'><figcaption><strong>Hands-On Workshop on Data Mining and Semantification</strong><span class="eg-badge eg-date">26 February, 2024 (3:00 p.m.- 6:30 p.m. IST)</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/NIPGR_workshop/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Workshop" src='{{ "/static/img/photo/NIPGR_workshop9.jpg" | url }}'><figcaption><strong>Hands-On Workshop on Data Mining and Semantification</strong><span class="eg-badge eg-date">26 February, 2024 (3:00 p.m.- 6:30 p.m. IST)</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/NIPGR_workshop/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Workshop" src='{{ "/static/img/photo/NIPGR_workshop10.jpg" | url }}'><figcaption><strong>Hands-On Workshop on Data Mining and Semantification</strong><span class="eg-badge eg-date">26 February, 2024 (3:00 p.m.- 6:30 p.m. IST)</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/NIPGR_workshop/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Workshop" src='{{ "/static/img/photo/NIPGR_workshop12.jpg" | url }}'><figcaption><strong>Hands-On Workshop on Data Mining and Semantification</strong><span class="eg-badge eg-date">26 February, 2024 (3:00 p.m.- 6:30 p.m. IST)</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/NIPGR_workshop/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/pre_hack_pic1.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/mriirs_inaug4.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/mriirs_inaug5.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/mriirs_hack1.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/mriirs_hack3.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/pre_hack_pic4.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/mriirs_hack14.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon" src='{{ "/static/img/photo/mriirs_hack15.jpg" | url }}'><figcaption><strong>The Climate Knowledge Hunt Hackathon!</strong><span class="eg-badge eg-date">26 - 27 February, 2024</span><span class="eg-badge">MRIIRS, Faridabad, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_knowledge_hunt_Feb24/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Reunion" src='{{ "/static/img/photo/alumni7.jpg" | url }}'><figcaption><strong>Alumni_Reunion 2024</strong><span class="eg-badge eg-date">25 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/sc_alumni_NIPGR/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Reunion" src='{{ "/static/img/photo/alumni13.jpg" | url }}'><figcaption><strong>Alumni_Reunion 2024</strong><span class="eg-badge eg-date">25 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/sc_alumni_NIPGR/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Reunion" src='{{ "/static/img/photo/alumni9.jpg" | url }}'><figcaption><strong>Alumni_Reunion 2024</strong><span class="eg-badge eg-date">25 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/sc_alumni_NIPGR/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Reunion" src='{{ "/static/img/photo/alumni11.jpg" | url }}'><figcaption><strong>Alumni_Reunion 2024</strong><span class="eg-badge eg-date">25 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/sc_alumni_NIPGR/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon6.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon8.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon11.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon13.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon14.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon15.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon16.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon17.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon19.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon20.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon27.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="AI for Climate" src='{{ "/static/img/photo/crdf_datathon28.jpg" | url }}'><figcaption><strong>AI for Climate | A Data Mining Workshop</strong><span class="eg-badge eg-date">24 February, 2024</span><span class="eg-badge">CRDF, Ahmedabad, Gujarat, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/datathon_CRDF/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Meeting" src='{{ "/static/img/photo/BHC_1.jpg" | url }}'><figcaption><strong>Discussion Meeting with UKRI, British Council</strong><span class="eg-badge eg-date">22 February, 2024</span><span class="eg-badge">British High Commission New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_BHC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Meeting" src='{{ "/static/img/photo/BHC_2.jpg" | url }}'><figcaption><strong>Discussion Meeting with UKRI, British Council</strong><span class="eg-badge eg-date">22 February, 2024</span><span class="eg-badge">British High Commission New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_BHC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Meeting" src='{{ "/static/img/photo/BHC_6.jpg" | url }}'><figcaption><strong>Discussion Meeting with UKRI, British Council</strong><span class="eg-badge eg-date">22 February, 2024</span><span class="eg-badge">British High Commission New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_BHC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Meeting" src='{{ "/static/img/photo/BHC_7.jpg" | url }}'><figcaption><strong>Discussion Meeting with UKRI, British Council</strong><span class="eg-badge eg-date">22 February, 2024</span><span class="eg-badge">British High Commission New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_BHC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/divine_dale3.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/divine_dale4.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/divine_dale19.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/sec_school2.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/sec_school13.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/sec_school14.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/sec_school5.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/sec_school6.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Education" src='{{ "/static/img/photo/sec_school7.jpg" | url }}'><figcaption><strong>Rural Outreach in Haryana Villages (Climate Education)</strong><span class="eg-badge eg-date">21 February, 2024</span><span class="eg-badge">Haryana, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/outreach_village/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses1.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses2.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses5.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses6.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses10.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses13.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses14.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses19.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses20.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Knowledge" src='{{ "/static/img/photo/garden_five_senses21.jpg" | url }}'><figcaption><strong>Youth Interaction about climate action</strong><span class="eg-badge eg-date">19 February, 2024</span><span class="eg-badge">The Garden of Five Senses, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/garden_senses/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_2.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_3.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_7.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_9.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_12.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_18.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_19.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_20.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Biodiversity" src='{{ "/static/img/photo/Dheerpur_27.jpg" | url }}'><figcaption><strong>Biodiversity Field Trip | Dheerpur Wetland park</strong><span class="eg-badge eg-date">17 February, 2024</span><span class="eg-badge">Dheerpur Wetlands, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/wetland_Dheerpur/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Indo-Swiss meeting" src='{{ "/static/img/photo/Indo_S11.jpg" | url }}'><figcaption><strong>Swedish-India Center of Excellence for Sustainable Society/City</strong><span class="eg-badge eg-date">16 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_IndoSW/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Indo-Swiss meeting" src='{{ "/static/img/photo/Indo_S2.jpg" | url }}'><figcaption><strong>Swedish-India Center of Excellence for Sustainable Society/City</strong><span class="eg-badge eg-date">16 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_IndoSW/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Indo-Swiss meeting" src='{{ "/static/img/photo/Indo_S9.jpg" | url }}'><figcaption><strong>Swedish-India Center of Excellence for Sustainable Society/City</strong><span class="eg-badge eg-date">16 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_IndoSW/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Indo-Swiss meeting" src='{{ "/static/img/photo/Indo_S7.jpg" | url }}'><figcaption><strong>Swedish-India Center of Excellence for Sustainable Society/City</strong><span class="eg-badge eg-date">16 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_IndoSW/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Indo-Swiss meeting" src='{{ "/static/img/photo/Indo_S13.jpg" | url }}'><figcaption><strong>Swedish-India Center of Excellence for Sustainable Society/City</strong><span class="eg-badge eg-date">16 February, 2024</span><span class="eg-badge">BRIC-NIPGR, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/meet_IndoSW/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
 </div>
 <span class="eg-count"></span>
 <button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
@@ -409,262 +659,31 @@ tags:
 <div class="eg-event">
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
-<div class="eg-track" tabindex="0" aria-label="Climate Quest 2026 pictures">
-<figure class="eg-slide"><img loading="lazy" alt="Climate Quest 2026" src='{{ "/static/img/events_all/school_E20.jpg" | url }}'><figcaption><strong>Climate Quest | Building Balance Together</strong><span class="eg-badge eg-date">27 August 2026</span><span class="eg-badge">St. Mary's School, Safdarjung Enclave, New Delhi, India</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate_school/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
-
+<div class="eg-track" tabindex="0" aria-label="event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/registration.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/hack_inaugural.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/intro_session2.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/hybrid_session.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/hack_participants1.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/hack_participants2.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/team_members.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/hack_labmembers1.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/tool_install1.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/hack_session4.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/game_session2.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="Climate Hackathon 2023" src='{{ "/static/img/certificate_disrtibution3.jpg" | url }}'><figcaption><strong>Climate Knowledge Hunt Hackathon Summer Edition 2023</strong><span class="eg-badge eg-date">19 May, 2023</span><span class="eg-badge">BRIC-NII, New Delhi, India (Hybrid)</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/past-events/climate-knowledge-hunt-may/" target="_blank" rel="noopener">Read about the event →</a></figcaption></figure>
 </div>
 <span class="eg-count"></span>
 <button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
 <button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 </div>
+
 </section>
-
-
 <dialog class="eg-lightbox"><img alt=""></dialog>
 <script src='{{ "/static/js/event-gallery.js" | url }}' defer></script>
 </div>
 
 
-
-
-
-### AI-Assisted Literature Review at Wildlife Institute of India, Dehradun, India | [see more](../../posts/wii_ALR/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/events_all/WII_pic14.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/events_all/WII_pic21.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/events_all/WII_pic1.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/events_all/WII_pic3.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### International Day of Women and Girls in Science, 11 February 2025 at NIPGR | [see more](../../posts/wisDay/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/events_all/UKRI_pic3.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/events_all/UKRI_pic4.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### Computational Biology Conference 2025, 19-21 February 2025 at RCB | [see more](../../posts/cbcevent2025/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/events_all/cbc_pic3.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/events_all/cbc_pic6.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### Hands-on workshop on BioAI for Research, 21-23 January 2025 at NIPGR | [see more](../../posts/bioai_research/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/bioai_pic5.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/bioai_pic6.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/bioai_pic8.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/bioai_pic9.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-
-### Swedish-India Center of Excellence for Sustainable Society/City | [see more](../../posts/meet_IndoSW/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/SI_meeting4.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/SI_meeting1.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/SI_meeting5.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/SI_meeting6.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/SI_meeting2.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/SI_meeting3.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### Biodiversity Field Trip | [see more](../../posts/wetland_Dheerpur/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/wetland_pic1.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/wetland_pic5.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/wetland_pic2.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/wetland_pic6.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/wetland_pic4.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/wetland_pic10.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/wetland_pic8.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/wetland_pic9.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### Youth Interaction about climate action at Garden of Five Senses, Delhi | [see more](../../posts/garden_senses/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/outreach_pic1.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/outreach_pic3.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### National Conclave on AI and Ethics, IIC New Delhi
-
-<table>
-  <tr>
-    <td><img src='{{ "/static/img/photo/AI_ethics6.jpg" | url }}' width="500" height="300"></td>
-    <td><img src='{{ "/static/img/photo/AI_ethics4.jpg" | url }}' width="500" height="300"></td>
-  </tr>   
-</table>
-
-<table>
-  <tr>
-    <td><img src='{{ "/static/img/photo/AI_ethics3.jpg" | url }}' width="500" height="300"></td>
-    <td><img src='{{ "/static/img/photo/AI_ethics7.jpg" | url }}' width="500" height="300"></td>
-  </tr>   
-</table>
-
-### Rural School Outreach (Haryana) | Climate Education | [see more](../../posts/outreach_village/)
-
-<table>
-  <tr>
-    <td><img src='{{ "/static/img/photo/sec_school11.jpg" | url }}' width="500" height="300"></td>
-    <td><img src='{{ "/static/img/photo/divine_dale13.jpg" | url }}' width="500" height="300"></td>
-  </tr>   
-</table>
-
-### UKRI, British Council discussion meeting | [see more](../../posts/meet_BHC/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/BHC_pic3.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/BHC_pic1.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### A Data Mining Workshop at CRDF, Gujarat | [see more](../../posts/CRDF24/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/crdf_pic1.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/crdf_pic2.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/crdf_pic3.jpg" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/crdf_pic4.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### semanticClimate Alumni Reunion | [see more](../../posts/sc_alumni_NIPGR/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/alumni1.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/alumni5.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/alumni3.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/alumni4.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/alumni2.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/alumni6.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### Text and data mining workshop at NIPGR, New Delhi | [see more](../../posts/nipgr_workshop/)
-
-<table>
-  <tr>
-    <td><img src='{{ "/static/img/photo/NIPGR_workshop5.jpg" | url }}' width="500" height="300"></td>
-    <td><img src='{{ "/static/img/photo/NIPGR_workshop7.jpg" | url }}' width="500" height="300"></td>
-  </tr>   
-</table>
-
-### MRIIRS Hackathon_February 26-27, 2024 | [see more](../../posts/feb_hack_session/)
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/feb_hack1.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/feb_hack4.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-<table>
-<tr>
-<td><img src='{{ "/static/img/photo/feb_hack5.JPG" | url }}' width="500" height="300"></td>
-<td><img src='{{ "/static/img/photo/feb_hack6.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### National Seminar on "AI in Biological Sciences" || February 28, 2024 | [see more](../../posts/arsd_DU/)
-
-<table>
-<tr>
-  <td><img src='{{ "/static/img/photo/arsd7.jpg" | url }}' width="500" height="300"></td>
-  <td><img src='{{ "/static/img/photo/arsd8.jpg" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
-
-### Unlocking Innovative Solutions | Hansraj College, DU | [see more](../../posts/DU_Hansraj_pic/)
-
-<table>
-  <tr>
-    <td><img src='{{ "/static/img/photo/Hansraj_DU9.jpg" | url }}' width="500" height="300"></td>
-    <td><img src='{{ "/static/img/photo/Hansraj_DU13.jpg" | url }}' width="500" height="300"></td>
-  </tr>   
-</table>
-
-### National Conclave on “Artificial Intelligence in Education” | Jamia Hamdard University | [see more](../../posts/hamdard_allpic/)
-
-<table>
-<tr>
-  <td><img src='{{ "/static/img/photo/Hamdard_pic11.JPG" | url }}' width="500" height="300"></td>
-  <td><img src='{{ "/static/img/photo/Hamdard_pic12.JPG" | url }}' width="500" height="300"></td>
-</tr>   
-</table>
 
 
