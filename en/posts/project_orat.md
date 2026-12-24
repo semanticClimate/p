@@ -274,7 +274,7 @@ Built on a curated set of authoritative climate resources, it answers questions 
   </a>
 
   <a href="https://semanticclimate.github.io/p/en/posts/NCC2026_report/" class="content-card">
-    <img src='{{ "/static/img/events2026/semantic_corpus_architecture.png" | url }}'
+    <img src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'
          alt="NCC 2026">
     <div class="content-card-body">
       <h3>National Climate Conclave 2026</h3>
