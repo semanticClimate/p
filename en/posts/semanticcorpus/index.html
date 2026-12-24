@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>semantic_corpus | from open repositories to climate knowledge | #semanticClimate</title>
+  <meta name="description" content="Open tools to build, review and understand research corpora, including the Global South">
+
+  <link rel="shortcut icon" href="/p/static/img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/p/static/css/main.css" media="all">
+  <link rel="stylesheet" href="/p/static/css/overrides.css" media="all">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+  <style>
+    .hero {background: url(/p/static/img/hero-background.jpg)
+    no-repeat}
+  </style>
+</head>
+<body>
+  
+<nav class="navbar">
+  <div class="navbar__inner">
+    <a class="navbar__logo" href="/p/">
+    <img src='/p/static/img/logo.png' alt="#semanticClimate Logo" />
+    </a>
+
+    <div class="navbar__mobile-options">
+      
+      <button class="navbar__button navbar__hamburger" aria-expanded="false" aria-label="toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#333333">
+          <path d="M0 0h24v24H0z" fill="none"/>
+          <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="navbar__links">
+      
+        <a class="text-[#0088be] navbar__link " href="/p/en/">
+          Home
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/about/">
+          About
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/events/">
+          Events
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/posts/">
+          Blog
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/team/">
+          Team
+        </a>
+        <a class="text-[#0088be] navbar__link " href="/p/en/tools/">
+          Tools
+        </a>
+      <a class="text-[#0088be] navbar__link" href='/p/en/posts/resources/'>Resources</a>
+      <a class="text-[#0088be] navbar__link" href='/p/en/posts/event_photo/'>Gallery</a>
+      <a class="text-[#0088be] navbar__link" style="font-weight: bold" href='/p/en/posts/volunteers-wanted'>Join!</a>
+
+
+    </div>
+  </div>
+
+  <div class="navbar__mobile-links">
+    
+      <a class="navbar__mobile-link " href="/p/en/">
+        Home
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/about/">
+        About
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/events/">
+        Events
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/posts/">
+        Blog
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/team/">
+        Team
+      </a>
+      <a class="navbar__mobile-link " href="/p/en/tools/">
+        Tools
+      </a>
+      <a class="navbar__mobile-link" href='/p/en/posts/resources/'>Resources</a>
+      <a class="navbar__mobile-link" href='/p/en/posts/event_photo/'>Gallery</a>
+      <a class="navbar__mobile-link" style="font-weight: bold" href='/p/en/posts/volunteers-wanted'>Join!</a>
+  </div>
+
+</nav>
+
+  
+<div class="container">
+  <h1>semantic_corpus | from open repositories to climate knowledge</h1>
+  
+    
+      <div class="post-meta">
+        <time>24 Dec, 2026</time>
+        <span class="post-author">by Larisa Beni and Renu Kumari</span>
+      </div>
+    
+  
+    
+  
+    
+  
+
+  <p><em>Open tools to build, review and understand research corpora, including the Global South</em></p>
+<h2>Why this project</h2>
+<p>Much of the research produced in Latin America, India and the wider Global South is already open access, but it is hard to find and to use. It is spread across dozens of repositories such as <strong>SciELO</strong> and <strong>CONICET Digital</strong>, each with its own website, metadata and file formats, and much of it is not in English. Global, English-dominated indexes rarely reach it, so this knowledge is often missing from the conversation, including the one on climate.</p>
+<p><strong>semantic_corpus</strong> is the #semanticClimate toolkit for that problem. It takes a researcher from a single query to a well-kept corpus, helps them decide which papers matter, and turns the texts into semantic content: key terms linked to Wikidata, a knowledge graph and wiki pages. Because a Wikidata identifier is the same in every language, a thesis in Spanish and a report in English can meet on the same concept.</p>
+<h2>Architecture</h2>
+<p><img src="/static/img/events2026/semantic_corpus_architecture.png" alt="Architecture of semantic_corpus"></p>
+<p><em>Figure 1. Overview of semantic_corpus. Documents come from open repositories or local files, are kept in one corpus, and then feed three groups of tools: review, semantic enrichment and export. A single pipeline command chains the steps.</em></p>
+<h2>What is in the toolkit</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Harvest</strong></td>
+<td>Search one open repository with a single query and download its documents; every source gets the same metadata fields. 13 adapters, many for Latin American and Indian repositories.</td>
+</tr>
+<tr>
+<td><strong>Ingestion</strong></td>
+<td>Bring in PDFs you already have, pygetpapers downloads or earlier query results.</td>
+</tr>
+<tr>
+<td><strong>Corpus</strong></td>
+<td>Keep everything in a BagIt-packaged folder with checksums; convert PDF and XML to HTML with Docling; extract and validate metadata.</td>
+</tr>
+<tr>
+<td><strong>Review</strong></td>
+<td>Screen papers in a review table (include / review / exclude) with relevance scores, paper clustering and a PRISMA-style flow of the screening.</td>
+</tr>
+<tr>
+<td><strong>Semantic</strong></td>
+<td>Extract key phrases, group them, link terms to Wikipedia and Wikidata (encyclopedia), view a paper–term knowledge graph and publish one MediaWiki page per term.</td>
+</tr>
+<tr>
+<td><strong>Export</strong></td>
+<td>Produce a chatbot-ready manifest and a MediaWiki XML file that any wiki can import.</td>
+</tr>
+<tr>
+<td><strong>Pipeline &amp; monitoring</strong></td>
+<td>Run all steps with one command (<code>pipeline run</code>); a small dashboard checks that repositories are online.</td>
+</tr>
+</tbody>
+</table>
+<h2>An example: climate change in SciELO</h2>
+<p>A single command searched SciELO for Spanish-language articles on <em>cambio climático</em>:</p>
+<pre><code class="language-bash">pipeline run --query &quot;cambio climático&quot; --repository scielo --limit 10
+</code></pre>
+<p>It collected 10 articles, extracted their key terms and linked them to Wikidata. Figure 2 shows one of the resulting pages: <em>Desarrollo sostenible</em> (sustainable development, <a href="https://www.wikidata.org/wiki/Q131201">Q131201</a>), with the Wikipedia article, the Wikidata item and the three articles of the corpus that use the term.</p>
+<p><img src="/static/img/events2026/mediawiki_desarrollo_sostenible.png" alt="MediaWiki page &quot;Desarrollo sostenible&quot; generated by the pipeline"></p>
+<p><em>Figure 2. A MediaWiki page generated by the pipeline from the SciELO corpus (HTML preview of the exported page).</em></p>
+<h2>What comes next</h2>
+<p>We are working on adding new repositories more easily, splitting documents into text blocks with one wiki page per document, and annotating those blocks with Wikidata concepts to feed the #semanticClimate knowledge graph and chatbot. Papers describing the tools are in preparation for the Journal of Open Source Software.</p>
+<p>The code is open: <strong><a href="https://github.com/semanticClimate/semantic_corpus">github.com/semanticClimate/semantic_corpus</a></strong>. Anyone can help, by testing a repository from their own country, reporting a problem or adding a new source.</p>
+<p><strong>Knowledge is a public good, and a public good should include everyone.</strong></p>
+<h3>Blog written by:</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;">
+  <div>
+    <img src='/p/static/img/members/Larisa_Beni.png'
+         alt="Larisa Beni"
+         style="width:140px;height:140px;border-radius:50%;object-fit:cover;">
+    <p><strong>Larisa Beni</strong><br>Volunteer at semanticClimate and affiliated with Universidad Austral, Argentina</p>
+  </div>
+  <div>
+    <img src='/p/static/img/events2026/renu_p1.png'
+         alt="RK"
+         style="width:140px;height:140px;border-radius:50%;object-fit:cover;">
+    <p><strong>Renu Kumari</strong><br>#semanticClimate; BRIC-National Institute of Plant Genome Research (BRIC-NIPGR), New Delhi, India</p>
+  </div>
+</div>  
+<h3>Acknowledgements</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;align-items:start;">
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='/p/static/img/events2026/codata_logo.png'
+           alt="CODATA"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>CODATA (Committee on Data of the International Science Council)</p>
+  </div>
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='/p/static/img/events2026/semantic_logo.png'
+           alt="semanticClimate"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>semanticClimate</p>
+  </div>
+  <div>
+    <div style="height:120px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px solid #e5e5e5;border-radius:10px;background:#fff;">
+      <img src='/p/static/img/events2026/NIPGR-logo.png'
+           alt="BRIC-NIPGR"
+           style="max-width:100%;max-height:100%;object-fit:contain;">
+    </div>
+    <p>BRIC- National Institute of Plant Genome Research (BRIC-NIPGR), India</p>
+  </div>
+</div>
+
+
+  
+    <div class="card__tags">
+      
+        
+      
+        
+          <a href="/p/en/tags/semanticclimate"/>semanticclimate</a>
+        
+      
+        
+          <a href="/p/en/tags/outreach"/>outreach</a>
+        
+      
+    </div>
+  
+  <br>
+  <a href="javascript:history.back()">&larr; Back</a>
+</div>
+  <footer class="footer">
+  <p>
+    <a href=/p/en/gdpr/>Privacy Policy & GDPR</a> | 
+    <a href=/p/en/imprint/>Imprint</a> | 
+    <a href=/p/en/about/>About</a> | 
+    <a target="_blank" href="https://semanticclimate.github.io/p/en/about/">Contact</a> | 
+    <a target="_blank" href="https://github.com/petermr/semanticClimate/blob/main/LICENSE">Licensing - Apache License 2.0</a> | 
+    Follow us on <a target="_blank" href = "https://github.com/semanticClimate"> GitHub </a> |
+    <a target="_blank" href = "https://x.com/semanticClimate"> X (Twitter) </a> |
+    <a target="_blank" href="https://www.linkedin.com/company/semanticclimate/"> LinkedIn </a>
+
+    </p>
+</footer>
+
+  <script>
+    const ham = document.querySelector('.navbar__hamburger')
+    const menu = document.querySelector('.navbar__mobile-links')
+    const darkToggleButtons = document.querySelectorAll('.dark-toggle')
+
+    function changeDarkToggleBtnIcon () {
+      darkToggleButtons.forEach(btn => {
+        if (btn.querySelector('img').src.indexOf('/static/img/moon.svg') !== -1) {
+          btn.querySelector('img').src = "/p/static/img/sun.svg"
+        } else {
+          btn.querySelector('img').src = "/p/static/img/moon.svg"
+        }
+      })
+    }
+
+    if (
+      localStorage.prefsDark === 'true' || 
+      (
+        window.matchMedia && 
+        window.matchMedia('(prefers-color-scheme: dark)').matches && 
+        localStorage.prefsDark !== 'false')
+      ) {
+      document.body.classList.add('dark')
+      changeDarkToggleBtnIcon()
+    }
+
+    ham.addEventListener('click', () => {
+      menu.classList.toggle('navbar__mobile-links--open')
+
+      let prevState = JSON.parse(ham.getAttribute('aria-expanded'))
+      ham.setAttribute('aria-expanded', !prevState)
+    })
+
+    darkToggleButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        changeDarkToggleBtnIcon()
+
+        if (document.body.classList.contains('dark')) {
+          document.body.classList.remove('dark')
+          localStorage.prefsDark = 'false'
+        } else {
+          document.body.classList.add('dark')
+          localStorage.prefsDark = 'true'
+        }
+
+      })
+    })
+  </script>
+</body>
+</html>
