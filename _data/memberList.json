@@ -1,7 +1,7 @@
 [
     {
         "name": "Abhishek Prasad",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "Abhi_pandora",
         "github": "IamAbhishek22",
         "affiliation": "National Institute of Plant Genome Research",
@@ -586,7 +586,7 @@
     },
     {
         "name": "Gargee Saun",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "@saungargee",
         "github": "easyforgargee",
         "affiliation": "Student",
@@ -638,7 +638,7 @@
     },
     {
         "name": "Harshul Raj Surana",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "@harshul_24",
         "github": "Harshul-24",
         "affiliation": "IISER Bhopal",
@@ -716,7 +716,7 @@
     },
     {
         "name": "Kavin R V",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "@R19163",
         "github": "KavinRV",
         "affiliation": "Indian Institute of Science Education and Research, Bhopal",
@@ -781,7 +781,7 @@
     },
     {
         "name": "Pavithra Avula",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "@pavithra_avula",
         "github": "pavithraavula",
         "affiliation": "Vignan\u00e2\u0080\u0099s foundation for science technology and research ",
@@ -885,7 +885,7 @@
     },
     {
         "name": "Rishi Venkatasubramanian",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "@Contorsionist",
         "github": "rishi109",
         "affiliation": "Indian Institute of Science Education and Research Bhopal",
@@ -924,7 +924,7 @@
     },
     {
         "name": "Shashank Singh",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "@ssingh_46",
         "github": "beginner46",
         "affiliation": "IISER-Bhopal",
@@ -937,7 +937,7 @@
     },
     {
         "name": "Shubham Love",
-        "status": "volunteer",
+        "status": "intern",
         "twitter": "@haevyre",
         "github": "ProbablyShubham",
         "affiliation": "University School of Biotechnology, Guru Gobind Singh Indraprastha University",
@@ -956,7 +956,7 @@
         "affiliation": "Regional Institute of Education, Mysuru",
         "interests": "I study a combination of Chemistry, Botany, Zoology and Education. I'm a beginner at programming and know basics of Python, xml, SQL, Version Control (Git) and Markdown. Apart from that, I'm also interested in science communication and outreach, and management. ",
         "start": 1622498400000.0,
-        "end": 1630447200000.0,
+        "end": "",
         "image": "Shweata_N_Hegde.jpg",
         "email": "shweata.hegde@gmail.com",
         "link": ""
@@ -969,7 +969,7 @@
         "affiliation": "National Institute of Plant Genome Research, New Delhi",
         "interests": "I am currently involved in the curation of extensive datasets related to phytochemical dynamics. Proficient in data management, mining and statistical analysis with a strong background in programming.",
         "start": 1662026412000.0,
-        "end": 1675184412000.0,
+        "end": "",
         "image": "priti1.jpg",
         "email": "Priti@nipgr.ac.in",
         "link": ""
@@ -982,7 +982,7 @@
         "affiliation": "National Institute of Plant Genome Research, New Delhi",
         "interests": "Invasion Genomics",
         "start": 1662026412000.0,
-        "end": 1672506012000.0,
+        "end": "",
         "image": "mandeep.jpg",
         "email": "mandeepumra@nipgr.ac.in",
         "link": ""
