@@ -59,6 +59,22 @@ tags:
 <div class="eg-event">
 <div class="eg-head" aria-live="polite"></div>
 <div class="eg-carousel">
+<div class="eg-track" tabindex="0" aria-label="Event pictures">
+<figure class="eg-slide"><img loading="lazy" alt="KGC 2026" src='{{ "/static/img/events2026/KGC2026_p1.png" | url }}'><figcaption><strong>semanticClimate at UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium</strong><span class="eg-badge eg-date">16 December, 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/KGC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="KGC 2026" src='{{ "/static/img/events2026/KGC2026_p2.png" | url }}'><figcaption><strong>semanticClimate at UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium</strong><span class="eg-badge eg-date">16 December, 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/KGC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="KGC 2026" src='{{ "/static/img/events2026/KGC2026_p3.png" | url }}'><figcaption><strong>semanticClimate at UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium</strong><span class="eg-badge eg-date">16 December, 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/KGC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="KGC 2026" src='{{ "/static/img/events2026/KGC2026_p4.png" | url }}'><figcaption><strong>semanticClimate at UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium</strong><span class="eg-badge eg-date">16 December, 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/KGC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+<figure class="eg-slide"><img loading="lazy" alt="KGC 2026" src='{{ "/static/img/events2026/KGC2026_p5.png" | url }}'><figcaption><strong>semanticClimate at UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium</strong><span class="eg-badge eg-date">16 December, 2026</span><span class="eg-badge">Online</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/events/KGC/" target="_blank" rel="noopener">See more →</a></figcaption></figure>
+</div>
+<span class="eg-count"></span>
+<button class="eg-btn eg-prev" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="eg-btn eg-next" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+
+<div class="eg-event">
+<div class="eg-head" aria-live="polite"></div>
+<div class="eg-carousel">
 <div class="eg-track" tabindex="0" aria-label="National Climate Conclave 2026 pictures">
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 audience" src='{{ "/static/img/events2026/ncc2026_p1.png" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November, 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/NCC2026_report/" target="_blank" rel="noopener">Read more →</a></figcaption></figure>
 <figure class="eg-slide"><img loading="lazy" alt="National Climate Conclave 2026 session" src='{{ "/static/img/events2026/ncc2026_p2.jpg" | url }}'><figcaption><strong>National Climate Conclave 2026 : From Dialogue to Implementation</strong><span class="eg-badge eg-date">26 – 27 November, 2026</span><span class="eg-badge">The Leela Palace, New Delhi</span><a class="eg-more" href="https://semanticclimate.github.io/p/en/posts/NCC2026_report/" target="_blank" rel="noopener">Read more →</a></figcaption></figure>
