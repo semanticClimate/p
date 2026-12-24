@@ -1,15 +1,15 @@
 ---
-title: Climate Knowledge Graphs for Everyone | Prof. Peter Murray-Rust
+title: semanticClimate at UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium
 date: 2026-12-16
 featured: true
-description: semanticClimate at UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium
+description: Climate Knowledge Graphs for Everyone | Prof. Peter Murray-Rust
 image: /static/img/events2026/KGC_pic1.jpg  
 tags:
   - semanticclimate
   - outreach
 ---
 
-## Event Details
+## Event Details 
 
 - **Date:** 16 December 2026  
 - **Event:** UK Knowledge Graphs x KGC: Encore Talks from the 2026 Symposium  
