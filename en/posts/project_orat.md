@@ -229,6 +229,7 @@ Built on a curated set of authoritative climate resources, it answers questions 
 - November 13, 2026| [semanticClimate at the UK Knowledge Graphs Symposium 2026](https://semanticclimate.github.io/p/en/events/UK-KG2026/)
 - November 26-27, 2026 | [National Climate Conclave 2026](https://semanticclimate.github.io/p/en/posts/NCC2026_report/)
 - December 07, 2026 | [ClimateKG | A Launch Workshop](https://semanticclimate.github.io/p/en/events/kg-climate/)
+- December 16, 2016 | [UK Knowledge Graphs x KGC | Encore Talks from the 2026 Symposium](https://semanticclimate.github.io/p/en/events/KGC/)
 
 ## January 16, 2026
 
@@ -237,6 +238,169 @@ Built on a curated set of authoritative climate resources, it answers questions 
     - organizes hands-on session on AI for Literature Reviews (Case Study: Drug Discovery)
   
 - [Blog](https://semanticclimate.github.io/p/en/posts/BIFDD_report/)
+
+### Related Content
+
+<div class="related-content">
+
+  <a href="https://semanticclimate.github.io/p/en/posts/pollen/" class="content-card">
+    <img src='{{ "/static/img/events2026/pollen_p3.png" | url }}'
+         alt="Pollen data">
+    <div class="content-card-body">
+      <h3>FAIR Pollen Data for Biodiversity Research</h3>
+      <p>Developing FAIR pollen data resources for understanding biodiversity patterns, reconstructing environmental histories and investigating ecosystem responses to climate change.</p>
+      <span>Read the blog →</span>
+    </div>
+  </a>
+
+  <a href="https://semanticclimate.github.io/p/en/posts/RAISE/" class="content-card">
+    <img src='{{ "/static/img/events2026/CODATA-tG_p1.png" | url }}'
+         alt="RAISE">
+    <div class="content-card-body">
+      <h3>Research Assessment Intelligence & Semantic Extraction | RAISE</h3>
+      <p>An open-source GraphRAG pipeline designed to transform documents into searchable, structured and interconnected research knowledge.</p>
+      <span>Read the blog →</span>
+    </div>
+  </a>
+
+  <a href="https://semanticclimate.github.io/p/en/posts/semanticcorpus/" class="content-card">
+    <img src='{{ "/static/img/events2026/semantic_corpus_architecture.png" | url }}'
+         alt="semantic_corpus">
+    <div class="content-card-body">
+      <h3>semantic_corpus | from open repositories to climate knowledge</h3>
+      <p>Open tools to build, review and understand research corpora, including the Global South.</p>
+      <span>Read the blog →</span>
+    </div>
+  </a>
+
+  <a href="https://semanticclimate.github.io/p/en/posts/NCC2026_report/" class="content-card">
+    <img src='{{ "/static/img/events2026/semantic_corpus_architecture.png" | url }}'
+         alt="NCC 2026">
+    <div class="content-card-body">
+      <h3>National Climate Conclave 2026</h3>
+      <p>Governance. Innovation. Resilience.</p>
+      <span>Read the blog →</span>
+    </div>
+  </a>
+  
+  <a href="https://semanticclimate.github.io/p/en/posts/cabot-course/" class="content-card">
+    <img src='{{ "/static/img/events2026/cabot1.jpg" | url }}'
+         alt="CABot">
+    <div class="content-card-body">
+      <h3>Climate Academy Chatbot Course</h3>
+      <p>Read course material to learn the development of responsible Climate Chatbot based on trusted climate source.</p>
+      <span>Read the blog →</span>
+    </div>
+  </a>
+  
+  <a href="https://semanticclimate.github.io/p/en/posts/chatbot_blog/" class="content-card">
+    <img src='{{ "/static/img/events2026/cabot_p4.png" | url }}'
+         alt="CABot">
+    <div class="content-card-body">
+      <h3>Climate Chatbot Blog</h3>
+      <p>Read about the development of CABot and trusted climate information.</p>
+      <span>Read the blog →</span>
+    </div>
+  </a>
+
+  <a href="https://www.youtube.com/watch?v=hpWuPjwypko" class="content-card">
+    <img src='{{ "/static/img/events2026/climate_chatbot_p1.png" | url }}'
+         alt="CABot Climate Chatbot">
+    <div class="content-card-body">
+      <h3>Launch of CABot: Climate Chatbot</h3>
+      <p>Watch the launch event of CABot, the semanticClimate climate chatbot.</p>
+      <span>Explore CABot →</span>
+    </div>
+  </a>
+
+</div>
+
+<style>
+.related-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+  align-items: stretch;
+}
+
+.content-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+  background: #daf8fc;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.content-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  background: #f5f5f5;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.content-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+}
+
+.content-card-body h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.content-card-body p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 15px;
+  flex-grow: 1;
+}
+
+.content-card-body span {
+  display: block;
+  margin-top: auto;
+  font-weight: 600;
+  color: #004c6d;
+}
+
+
+@media (max-width: 768px) {
+  .related-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .related-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .related-content {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 
 ## Event Pictures
 
